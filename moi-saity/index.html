@@ -36,6 +36,7 @@ header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-betw
 .meta{color:var(--mut);font-size:14px}
 .badge{flex:none;font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px;background:rgba(20,184,196,.15);color:var(--acc)}
 .badge.client{background:rgba(52,211,153,.14);color:var(--ok)}
+.badge.razbor{background:rgba(167,139,250,.16);color:#C4B5FD}
 .badge.mine{background:rgba(251,191,36,.14);color:var(--warn)}
 .url{font-size:13px;color:var(--mut);word-break:break-all;background:var(--bg2);border-radius:9px;padding:8px 10px}
 .note{font-size:14px;color:#C9D7E8}
@@ -64,7 +65,7 @@ header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-betw
 </div>
 <script>
 {
-// ===== СПИСОК САЙТОВ (новое добавлять сюда) =====
+// ===== СПИСОК САЙТОВ (новое добавлять сюда). k: mine | client | demo | razbor =====
 const S=[
  {t:'Tamam: сайт студии',k:'mine',city:'Баку',niche:'Студия',url:'https://tamam-site.tamam.workers.dev/',note:'Ссылка для шапки Instagram и Telegram.'},
  {t:'İgid Barbershop: основной',k:'client',city:'Гусар',niche:'Барбершоп',url:'https://igid-barbershop.tamam.workers.dev/',note:'Без WhatsApp: запись в 3 шага + помощник. AZ/RU.'},
@@ -72,9 +73,9 @@ const S=[
  {t:'Котлы: Мастерская на Джабраилова',k:'demo',city:'Махачкала',niche:'Котлы',url:'https://tamam-demos.tamam.workers.dev/kotly-mahachkala/',note:'Живой котёл, проверка, коды ошибок, калькулятор.'},
  {t:'Котлы: GAZ MASTER',k:'demo',city:'Нальчик',niche:'Котлы',url:'https://tamam-demos.tamam.workers.dev/gaz-master/',note:'Копия демо котлов, данные из 2ГИС, выезд 24/7 по КБР.'},
  {t:'Котлы и кондиционеры: Мир климата',k:'demo',city:'Черкесск',niche:'Котлы',url:'https://tamam-demos.tamam.workers.dev/mir-klimata/',note:'Копия демо котлов под Черкесск.'},
- {t:'Разбор: Мир климата',k:'demo',city:'Черкесск',niche:'Разбор',url:'https://tamam-demos.tamam.workers.dev/razbor-mir-klimata/',note:'Вордстат и 2ГИС: сколько ищут и где теряются клиенты.'}
+ {t:'Разбор: Мир климата',k:'razbor',city:'Черкесск',niche:'Разбор',url:'https://tamam-demos.tamam.workers.dev/razbor-mir-klimata/',note:'Вордстат и 2ГИС: сколько ищут и где теряются клиенты.'}
 ];
-const K={all:'Все',mine:'Мои',client:'Клиенты',demo:'Демо лидам'},BL={mine:'Моё',client:'Клиент',demo:'Демо'};
+const K={all:'Все',mine:'Мои',client:'Клиенты',demo:'Демо лидам',razbor:'Разборы'},BL={mine:'Моё',client:'Клиент',demo:'Демо',razbor:'Разбор'};
 let cur='all';const $=s=>document.querySelector(s);
 const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function tabs(){$('#tabs').innerHTML=Object.keys(K).map(k=>`<button class="tab${cur===k?' on':''}" data-k="${k}">${K[k]}<b>${k==='all'?S.length:S.filter(x=>x.k===k).length}</b></button>`).join('');
