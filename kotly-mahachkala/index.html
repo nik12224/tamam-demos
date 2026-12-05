@@ -1,0 +1,1066 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ремонт газовых котлов в Махачкале · Мастерская на Джабраилова</title>
+<meta name="description" content="Ремонт и обслуживание газовых котлов в Махачкале. Диагностика, расшифровка кодов ошибок, выезд мастера. Рассчитайте стоимость онлайн и напишите в WhatsApp.">
+<meta property="og:title" content="Ремонт газовых котлов в Махачкале">
+<meta property="og:description" content="Котёл не греет? Узнайте стоимость ремонта за минуту и вызовите мастера.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314161C'/%3E%3Cpath d='M32 10c4 9 14 14 14 27a14 14 0 0 1-28 0c0-7 4-11 7-14 0 5 3 8 6 8-2-7 0-14 1-21z' fill='%23FF6B2C'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@500;600;700;800&family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"HVACBusiness","name":"Мастерская по ремонту котлов","address":{"@type":"PostalAddress","streetAddress":"ул. Джабраилова, 1","addressLocality":"Махачкала","addressCountry":"RU"},"telephone":"+79286724097","areaServed":"Махачкала","priceRange":"от 1000 ₽"}
+</script>
+<style>
+/* Шрифты: Exo 2 (заголовки, техника) + Onest (текст). Занято: демо «Котлы».
+   Идея: «тёплый дом зимой» — графитовый фон, живое пламя, холодно → тепло. */
+:root{
+  --bg:#0F1115;--bg2:#14171D;--card:#191D25;--card2:#1F2430;--line:#2A303C;
+  --ink:#F3F4F6;--mut:#A6ADBA;--dim:#7C8494;
+  --flame:#FF6B2C;--flame2:#FFB547;--ice:#5CC8F2;--ok:#3DD68C;--wa:#25D366;--red:#FF5A5A;
+  --r:18px;--r2:12px;--sh:0 20px 60px #0008;
+  --fh:"Exo 2",system-ui,sans-serif;--fb:"Onest",system-ui,sans-serif;
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--fb);overflow-x:clip}
+h1,h2,h3{font-family:var(--fh);line-height:1.08;margin:0;letter-spacing:-.01em}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.sec{padding:clamp(64px,9vw,128px) 0}
+.eyebrow{color:var(--flame2);font-weight:600;font-size:14px;margin-bottom:12px;display:flex;align-items:center;gap:8px}
+.h2{font-size:clamp(30px,4.6vw,48px);font-weight:800;margin-bottom:14px}
+.lead{color:var(--mut);font-size:18px;max-width:640px;margin:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:14px;border:1px solid var(--line);background:var(--card);font-weight:600;cursor:pointer;text-decoration:none;transition:transform .15s,background .2s,border-color .2s}
+.btn:hover{border-color:var(--flame)}.btn:active{transform:scale(.97)}
+.btn.fire{background:linear-gradient(135deg,var(--flame),#FF8A3D);border:0;color:#1A0C04;box-shadow:0 10px 30px #ff6b2c55}
+.btn.fire:hover{box-shadow:0 14px 40px #ff6b2c88}
+.btn.wa{background:var(--wa);border:0;color:#062E16}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+
+/* ===== Ховеры и микроанимации ===== */
+.btn{position:relative;overflow:hidden;isolation:isolate}
+.btn::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,#ffffff40 50%,transparent 70%);transform:translateX(-120%);transition:transform .7s ease;z-index:-1}
+.btn:hover{transform:translateY(-2px)}.btn:hover::after{transform:translateX(120%)}
+.btn.wa:hover{box-shadow:0 12px 30px #25d36655}
+.nav a{position:relative}.nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;border-radius:2px;background:linear-gradient(90deg,var(--flame),var(--flame2));transform:scaleX(0);transform-origin:left;transition:transform .3s ease}
+.nav a:hover::after{transform:scaleX(1)}
+.logo i{transition:transform .4s cubic-bezier(.3,1.6,.5,1),border-color .3s}.logo:hover i{transform:rotate(-8deg) scale(1.1);border-color:var(--flame)}
+.opt{transition:transform .15s,border-color .2s,background .2s,box-shadow .2s}.opt:hover{transform:translateY(-2px);box-shadow:0 6px 16px #0006}
+.opt.on{animation:optOn .35s cubic-bezier(.3,1.6,.5,1)}@keyframes optOn{0%{transform:scale(.92)}100%{transform:scale(1)}}
+.price.bump{animation:bump .45s cubic-bezier(.3,1.6,.5,1)}@keyframes bump{0%{transform:scale(.9);opacity:.5}100%{transform:none;opacity:1}}
+.eres>*{animation:eIn .45s ease both}.eres>*:nth-child(2){animation-delay:.05s}.eres>*:nth-child(3){animation-delay:.1s}.eres>*:nth-child(4){animation-delay:.15s}.eres>*:nth-child(5){animation-delay:.2s}
+@keyframes eIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.chips button{transition:all .2s}.chips button:hover{transform:translateY(-2px);background:#ff6b2c14}
+.sc{position:relative;overflow:hidden}
+.sc::before{content:"";position:absolute;inset:-1px;border-radius:inherit;background:radial-gradient(400px circle at var(--mx,50%) var(--my,0%),#ff6b2c22,transparent 45%);opacity:0;transition:opacity .3s;pointer-events:none}
+.sc:hover::before{opacity:1}.sc:hover{box-shadow:0 18px 40px #0007}
+.sc .ic{transition:transform .4s cubic-bezier(.3,1.6,.5,1),background .3s}.sc:hover .ic{transform:rotate(-12deg) scale(1.12);background:#ff6b2c33}
+.sc .pr{transition:letter-spacing .3s}.sc:hover .pr{letter-spacing:.02em}
+.st,.rc{transition:transform .25s,border-color .25s,box-shadow .25s}.st:hover,.rc:hover{transform:translateY(-4px);border-color:#ff6b2c55;box-shadow:0 16px 36px #0007}
+.st::before{transition:color .3s,transform .4s}.st:hover::before{color:var(--flame);transform:translateX(4px)}
+.faq details{transition:border-color .25s,background .25s}.faq details:hover{border-color:#ff6b2c55;background:var(--card2)}
+.faq details>p{overflow:hidden}
+.mnav.on{animation:mIn .3s ease}@keyframes mIn{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+.mnav a{transition:padding .2s,color .2s}.mnav a:hover{padding-left:10px;color:var(--flame2)}
+.fab-chat{transition:transform .25s cubic-bezier(.3,1.6,.5,1)}.fab-chat:hover{transform:scale(1.08) rotate(-6deg)}
+.fab-wa{transition:transform .25s cubic-bezier(.3,1.6,.5,1)}.fab-wa:hover{transform:scale(1.1)}
+.qr button{transition:all .2s}.qr button:hover{transform:translateY(-1px);background:#ff6b2c14}
+.therm,.badge-err{transition:transform .3s}.boiler-box:hover .therm{transform:translateY(-4px)}.boiler-box:hover .badge-err{transform:translateY(4px)}
+</style>
+</head>
+<body>
+
+<!-- ===== Демо-плашка ===== -->
+<style>
+.demo-bar{background:linear-gradient(90deg,#2a1608,#1a1d24);border-bottom:1px solid #3a2414;font-size:13px;color:#FFD3B5;text-align:center;padding:8px 14px}
+.demo-bar b{color:#fff}
+</style>
+<div class="demo-bar">Демо-версия сайта, собрана студией <a href="https://tamam-site.tamam.workers.dev/" target="_blank" rel="noopener" style="color:#fff;font-weight:700">Tamam</a> специально для вас. Цены и тексты примерные, заменим на ваши.</div>
+
+<!-- ===== Шапка ===== -->
+<style>
+.top{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid #ffffff0d}
+.top-in{display:flex;align-items:center;gap:20px;height:68px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--fh);font-weight:800;font-size:18px;line-height:1.1}
+.logo small{display:block;font:500 12px var(--fb);color:var(--mut)}
+.logo i{width:38px;height:38px;border-radius:11px;background:var(--card2);display:grid;place-items:center;border:1px solid var(--line)}
+.nav{display:flex;gap:26px;margin-left:auto}
+.nav a{text-decoration:none;color:var(--mut);font-size:15px}.nav a:hover{color:var(--ink)}
+.top .btn{min-height:44px;padding:0 18px;font-size:15px}
+.burger{display:none;margin-left:auto;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:var(--card);cursor:pointer;position:relative}
+.burger span{position:absolute;left:12px;width:20px;height:2px;border-radius:2px;background:var(--ink);transition:transform .25s,opacity .2s,top .25s}
+.burger span:nth-child(1){top:15px}.burger span:nth-child(2){top:21px}.burger span:nth-child(3){top:27px}
+.burger[aria-expanded=true] span:nth-child(1){top:21px;transform:rotate(45deg)}
+.burger[aria-expanded=true] span:nth-child(2){opacity:0}
+.burger[aria-expanded=true] span:nth-child(3){top:21px;transform:rotate(-45deg)}
+.mnav{display:none;flex-direction:column;padding:8px 20px 20px;gap:4px;border-bottom:1px solid var(--line);background:var(--bg2)}
+.mnav.on{display:flex}
+.mnav a{padding:14px 4px;text-decoration:none;font-size:17px;border-bottom:1px solid #ffffff0a}
+@media(max-width:900px){.nav,.top .tcall{display:none}.burger{display:block}}
+</style>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="logo" href="#top"><i><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2c1.5 3.5 5.5 5.5 5.5 10.5a5.5 5.5 0 0 1-11 0c0-2.8 1.6-4.4 2.8-5.6 0 2 1.2 3.2 2.4 3.2-.8-2.8 0-5.5.3-8.1z" fill="var(--flame)"/></svg></i><span>Мастерская котлов<small>Махачкала · Джабраилова, 1</small></span></a>
+    <nav class="nav" aria-label="Разделы"><a href="#calc">Калькулятор</a><a href="#check">Проверка</a><a href="#errors">Коды ошибок</a><a href="#services">Услуги</a><a href="#faq">Вопросы</a></nav>
+    <a class="btn wa tcall" data-wa="Здравствуйте! Нужен мастер по котлу." href="#">Написать</a>
+    <button class="burger" id="burger" aria-label="Меню" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+  <nav class="mnav" id="mnav" aria-label="Меню"><a href="#calc">Калькулятор стоимости</a><a href="#check">Проверка котла</a><a href="#errors">Коды ошибок</a><a href="#services">Услуги и цены</a><a href="#how">Как работаем</a><a href="#faq">Вопросы</a><a href="#contacts">Контакты</a></nav>
+</header>
+
+<!-- ===== Первый экран ===== -->
+<style>
+.hero{position:relative;padding:clamp(48px,7vw,96px) 0 clamp(56px,7vw,100px);overflow:hidden}
+.hero::before{content:"";position:absolute;inset:-20% -10% auto auto;width:720px;height:720px;background:radial-gradient(circle,#ff6b2c2e,transparent 60%);pointer-events:none}
+.hero-g{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:48px;align-items:center}
+.live{display:inline-flex;align-items:center;gap:8px;background:#3dd68c14;border:1px solid #3dd68c40;color:#9BF0C4;border-radius:99px;padding:6px 14px;font-size:14px;margin-bottom:22px}
+.live i{width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 0 #3dd68c;animation:pulse 1.8s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 #3dd68c99}70%{box-shadow:0 0 0 10px #3dd68c00}100%{box-shadow:0 0 0 0 #3dd68c00}}
+.hero h1{font-size:clamp(38px,5vw,62px);font-weight:800;text-wrap:balance}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--flame),var(--flame2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--mut);font-size:clamp(17px,2vw,20px);margin:20px 0 30px;max-width:560px}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap}
+.facts{display:flex;gap:28px;flex-wrap:wrap;margin-top:34px;color:var(--mut);font-size:14px}
+.facts b{display:block;font-family:var(--fh);font-size:26px;color:var(--ink)}
+/* котёл */
+.boiler-box{position:relative;aspect-ratio:1/1;max-width:500px;margin-left:auto;width:100%}
+.therm{position:absolute;right:0;top:8%;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 16px;box-shadow:var(--sh);font-size:13px;color:var(--mut);z-index:2}
+.therm b{display:block;font-family:var(--fh);font-size:30px;color:var(--ink);transition:color .5s}
+.heroPow{position:absolute;right:0;bottom:4%;z-index:3;display:flex;align-items:center;gap:8px;height:42px;padding:0 16px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--mut);font-weight:600;font-size:14px;cursor:pointer;box-shadow:var(--sh);transition:all .25s}
+.heroPow:hover{transform:translateY(-2px);border-color:var(--flame)}.heroPow.on{color:#9BF0C4;border-color:#3dd68c55}.heroPow svg{transition:transform .3s}.heroPow:hover svg{transform:rotate(90deg)}
+.badge-err{position:absolute;left:0;bottom:12%;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 16px;box-shadow:var(--sh);font-size:13px;z-index:2;max-width:220px}
+.badge-err b{color:var(--ok)}
+@media(max-width:900px){.hero-g{grid-template-columns:minmax(0,1fr)}.boiler-box{max-width:360px;margin:24px auto 0}.therm{top:-2%;right:-2%;padding:8px 12px}.therm b{font-size:22px}.badge-err{left:-2%;padding:8px 12px}}
+</style>
+<section class="hero" id="top">
+  <div class="wrap hero-g">
+    <div>
+      <div class="live"><i></i>Мастер на связи · принимаем заявки</div>
+      <h1>Котёл не греет?<br><em>Вернём тепло</em> в&nbsp;дом</h1>
+      <p>Ремонт и обслуживание газовых котлов в Махачкале. Рассчитайте стоимость за минуту, расшифруйте код ошибки и сразу напишите мастеру.</p>
+      <div class="hero-cta"><a class="btn fire" href="#calc">Рассчитать стоимость</a><button class="btn" type="button" data-open-chat>Спросить помощника</button></div>
+      <div class="facts"><div><b>5,0 ★</b>рейтинг в 2ГИС</div><div><b>Все марки</b>Navien, Baxi, Ariston…</div><div><b>Гарантия</b>на работу</div></div>
+    </div>
+    <div class="boiler-box"><canvas id="fire" class="fire" aria-hidden="true"></canvas>
+      <div class="therm">Температура в доме<b id="temp">14°</b></div><button class="heroPow on" id="heroPow" type="button" aria-label="Выключить котёл"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 3v8"/><path d="M6.3 7.3a8 8 0 1 0 11.4 0"/></svg><span>Выключить</span></button>
+      <svg viewBox="0 0 400 400" width="100%" height="100%" aria-hidden="true">
+        <defs>
+          <linearGradient id="bd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2B313D"/><stop offset="1" stop-color="#1A1E26"/></linearGradient>
+          <linearGradient id="fl" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FF6B2C"/><stop offset=".6" stop-color="#FFB547"/><stop offset="1" stop-color="#FFE7A8"/></linearGradient>
+          <radialGradient id="gl" cx=".5" cy=".7" r=".5"><stop offset="0" stop-color="#FF6B2C" stop-opacity=".55"/><stop offset="1" stop-color="#FF6B2C" stop-opacity="0"/></radialGradient>
+        </defs>
+        <rect x="95" y="40" width="210" height="300" rx="26" fill="url(#bd)" stroke="#3A4250" stroke-width="2"/>
+        <rect x="120" y="70" width="160" height="58" rx="12" fill="#0E1116" stroke="#2F3643"/>
+        <text x="200" y="108" text-anchor="middle" font-family="Exo 2" font-size="28" font-weight="700" fill="#5CC8F2" id="disp">E1</text>
+        <circle cx="140" cy="156" r="10" fill="#0E1116" stroke="#3A4250"/><circle cx="200" cy="156" r="10" fill="#0E1116" stroke="#3A4250"/><circle cx="260" cy="156" r="10" fill="#0E1116" stroke="#3A4250"/>
+        <rect x="135" y="190" width="130" height="120" rx="16" fill="#0B0D11"/>
+        <ellipse cx="200" cy="270" rx="90" ry="60" fill="url(#gl)" class="glow"/>
+        <rect x="145" y="296" width="110" height="8" rx="3" fill="#3A4250"/>
+        <rect x="150" y="340" width="12" height="44" rx="4" fill="#3A4250"/><rect x="194" y="340" width="12" height="44" rx="4" fill="#1B3A4A"/><rect x="238" y="340" width="12" height="44" rx="4" fill="#4A2412"/><line class="flow cold" x1="200" y1="384" x2="200" y2="342"/><line class="flow hot" x1="244" y1="342" x2="244" y2="384"/>
+      </svg>
+      <div class="badge-err" id="badgeErr">Ошибка <b>E1</b> расшифрована<br><span style="color:var(--mut)">Мастер выехал</span></div>
+    </div>
+  </div>
+</section>
+<style>
+.fire{position:absolute;left:33.75%;top:47.5%;width:32.5%;height:30%;z-index:1;border-radius:6%;opacity:0;transition:opacity 1.6s ease}
+.fire.on{opacity:1}
+.boiler-box svg{position:relative;z-index:0}
+.flow{stroke-width:5;stroke-linecap:round;stroke-dasharray:6 10;opacity:0;transition:opacity 1s}
+.flow.on{opacity:1;animation:flow 1.2s linear infinite}
+.flow.cold{stroke:#5CC8F2}.flow.hot{stroke:#FF8A3D}
+@keyframes flow{to{stroke-dashoffset:-32}}
+.glow{opacity:0;transition:opacity 1.6s}.glow.on{opacity:1;animation:glowp 2.4s ease-in-out infinite}
+@keyframes glowp{0%,100%{opacity:.75}50%{opacity:1}}
+</style>
+
+<!-- ===== Калькулятор ===== -->
+<style>
+.calc{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:24px;margin-top:40px}
+.cbox,.cres{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:clamp(20px,3vw,32px)}
+.q{margin-bottom:24px}.q:last-child{margin-bottom:0}
+.q>span{display:block;font-weight:600;margin-bottom:10px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opt{min-height:44px;padding:0 16px;border-radius:12px;border:1px solid var(--line);background:var(--bg2);cursor:pointer;font-size:15px;transition:all .15s}
+.opt:hover{border-color:var(--flame2)}
+.opt.on{background:#ff6b2c1f;border-color:var(--flame);color:#FFD3B5}
+.cres{position:sticky;top:90px;align-self:start;background:linear-gradient(160deg,#21170f,var(--card) 55%)}
+.cres small{color:var(--mut)}
+.price{font-family:var(--fh);font-size:clamp(40px,6vw,56px);font-weight:800;line-height:1;margin:10px 0 6px}
+.price span{color:var(--flame2)}
+.cres ul{list-style:none;padding:0;margin:18px 0 22px;color:var(--mut);font-size:15px}
+.cres li{display:flex;gap:10px;padding:6px 0;border-bottom:1px dashed #ffffff12}
+.cres li::before{content:"✓";color:var(--ok)}
+.cres .btn{width:100%}
+.note{font-size:13px;color:var(--dim);margin-top:12px}
+@media(max-width:900px){.calc{grid-template-columns:minmax(0,1fr)}.cres{position:static}}
+</style>
+<section class="sec" id="calc" style="background:var(--bg2)">
+  <div class="wrap">
+    <div class="eyebrow reveal">Калькулятор стоимости</div>
+    <h2 class="h2 reveal">Узнайте цену за 30 секунд</h2>
+    <p class="lead reveal">Отметьте, что случилось. Калькулятор посчитает примерную стоимость, а заявка с деталями сразу уйдёт мастеру в WhatsApp.</p>
+    <div class="calc">
+      <div class="cbox reveal">
+        <div class="q"><span>Что случилось?</span><div class="opts" data-g="prob">
+          <button class="opt on" data-v="Не греет / не включается" data-p="2500">Не греет</button>
+          <button class="opt" data-v="Нет горячей воды" data-p="2000">Нет горячей воды</button>
+          <button class="opt" data-v="Горит ошибка" data-p="1500">Горит ошибка</button>
+          <button class="opt" data-v="Шумит / стучит" data-p="2000">Шумит</button>
+          <button class="opt" data-v="Течёт вода" data-p="2500">Течёт</button>
+          <button class="opt" data-v="Плановое обслуживание / чистка" data-p="3000">Чистка / ТО</button>
+        </div></div>
+        <div class="q"><span>Тип котла</span><div class="opts" data-g="type">
+          <button class="opt on" data-v="Настенный двухконтурный" data-k="1">Настенный двухконтурный</button>
+          <button class="opt" data-v="Настенный одноконтурный" data-k="0.95">Одноконтурный</button>
+          <button class="opt" data-v="Напольный" data-k="1.25">Напольный</button>
+          <button class="opt" data-v="Конденсационный" data-k="1.4">Конденсационный</button>
+        </div></div>
+        <div class="q"><span>Марка</span><div class="opts" data-g="brand">
+          <button class="opt on" data-v="Navien" data-k="1">Navien</button><button class="opt" data-v="Baxi" data-k="1.05">Baxi</button><button class="opt" data-v="Ariston" data-k="1.05">Ariston</button><button class="opt" data-v="Vaillant" data-k="1.15">Vaillant</button><button class="opt" data-v="Bosch" data-k="1.1">Bosch</button><button class="opt" data-v="Другая" data-k="1">Другая</button>
+        </div></div>
+        <div class="q"><span>Когда нужен мастер?</span><div class="opts" data-g="when">
+          <button class="opt on" data-v="Сегодня" data-a="500">Сегодня</button><button class="opt" data-v="Завтра" data-a="0">Завтра</button><button class="opt" data-v="Срочно, в течение 2 часов" data-a="1000">Срочно</button>
+        </div></div>
+      </div>
+      <div class="cres reveal">
+        <small>Примерная стоимость работ</small>
+        <div class="price" id="price">от <span>3 000</span> ₽</div>
+        <small id="psub">Диагностика входит в стоимость ремонта</small>
+        <ul id="plist"></ul>
+        <a class="btn wa" id="calcSend" href="#">Отправить заявку в WhatsApp</a>
+        <div class="note">Цены в демо примерные. Точную стоимость мастер назовёт после диагностики, запчасти оплачиваются отдельно.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== АРХИВ: котёл-схема v1 (04.12, тёмный корпус, окошко пламени). Полная рабочая версия: файл demo-kotly-v1-schema.html. Чтобы вернуть: заменить svg в #bx на этот и вернуть его стили/JS =====
+<svg viewBox="0 0 520 540" aria-label="Схема котла">
+          <defs>
+            <linearGradient id="cbd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3A4252"/><stop offset=".5" stop-color="#2A303C"/><stop offset="1" stop-color="#1B1F28"/></linearGradient>
+            <linearGradient id="cside" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1A1E26"/><stop offset="1" stop-color="#11141A"/></linearGradient>
+            <linearGradient id="ctop" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#3A4252"/><stop offset="1" stop-color="#4A5466"/></linearGradient>
+            <linearGradient id="cfl" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#3B82F6"/><stop offset=".35" stop-color="#5CC8F2"/><stop offset=".6" stop-color="#FFB547"/><stop offset="1" stop-color="#FF6B2C" stop-opacity=".2"/></linearGradient>
+            <linearGradient id="pipeG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000" stop-opacity=".35"/><stop offset=".35" stop-color="#fff" stop-opacity=".18"/><stop offset="1" stop-color="#000" stop-opacity=".4"/></linearGradient>
+            <linearGradient id="chimG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C9D0DB"/><stop offset=".5" stop-color="#8E97A6"/><stop offset="1" stop-color="#5F6877"/></linearGradient>
+            <linearGradient id="radG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#C7CDD6"/><stop offset=".5" stop-color="#EEF1F5"/><stop offset="1" stop-color="#A9B0BB"/></linearGradient>
+            <radialGradient id="wallSh" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#000" stop-opacity=".5"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+          </defs>
+          
+          <ellipse cx="250" cy="250" rx="150" ry="200" fill="url(#wallSh)"/>
+          
+          <path d="M230 64 V30 Q230 18 242 18 H508" stroke="url(#chimG)" stroke-width="28" fill="none" stroke-linecap="butt"/>
+          <path d="M230 64 V30 Q230 18 242 18 H508" stroke="#20252E" stroke-width="12" fill="none"/>
+          <path class="smoke" d="M230 64 V30 Q230 18 242 18 H508" stroke="#9AA3B2" stroke-width="4" fill="none" stroke-dasharray="3 12" stroke-linecap="round"/>
+          <path class="air" d="M508 7 H242 Q219 7 219 30 V64" stroke="#5CC8F2" stroke-width="2.5" fill="none" stroke-dasharray="2 10" stroke-linecap="round"/>
+          <path class="air" d="M508 29 H245 Q241 29 241 33 V64" stroke="#5CC8F2" stroke-width="2.5" fill="none" stroke-dasharray="2 10" stroke-linecap="round"/>
+          <rect x="500" y="0" width="16" height="36" rx="3" fill="#6B7383"/><g id="cIce"><rect x="486" y="2" width="30" height="34" rx="6" fill="#E6F4FF" opacity=".9"/><path d="M490 36 l3 8 l3 -8 M500 36 l3 10 l3 -10 M509 36 l2 6 l2 -6" fill="#E6F4FF"/></g>
+          
+          <g id="cRad">
+            <rect x="18" y="228" width="98" height="136" rx="10" fill="#0000"/>
+            <g fill="url(#radG)"><rect x="20" y="230" width="13" height="132" rx="6"/><rect x="36" y="230" width="13" height="132" rx="6"/><rect x="52" y="230" width="13" height="132" rx="6"/><rect x="68" y="230" width="13" height="132" rx="6"/><rect x="84" y="230" width="13" height="132" rx="6"/><rect x="100" y="230" width="13" height="132" rx="6"/></g>
+            <rect id="radWarm" x="20" y="230" width="93" height="132" rx="6" fill="#FF6B2C" opacity="0"/>
+            <circle cx="114" cy="238" r="4" fill="#E0B020"/>
+          </g>
+          <path d="M167 500 V512 H62 V364" stroke="#7a3a16" stroke-width="9" fill="none" stroke-linejoin="round"/>
+          <path d="M307 500 V524 H38 V364" stroke="#3B4555" stroke-width="9" fill="none" stroke-linejoin="round"/>
+          
+          <g id="cBody">
+            <path d="M150 64 L170 52 H352 L332 64 Z" fill="url(#ctop)"/>
+            <path d="M332 64 L352 52 V384 L332 398 Z" fill="url(#cside)"/>
+            <rect x="130" y="64" width="202" height="334" rx="22" fill="url(#cbd)" stroke="#4A5466" stroke-width="1.5"/>
+            <rect x="140" y="76" width="10" height="310" rx="5" fill="#fff" opacity=".05"/>
+            <rect x="148" y="90" width="166" height="54" rx="12" fill="#090B10" stroke="#2F3643"/>
+            <rect x="152" y="94" width="158" height="14" rx="7" fill="#fff" opacity=".04"/>
+            <text id="cDisp" x="231" y="128" text-anchor="middle" font-family="Exo 2" font-size="27" font-weight="700" fill="#3DD68C">22°</text>
+            <circle cx="180" cy="184" r="27" fill="#090B10" stroke="#4A5466" stroke-width="2"/>
+            <path d="M161 199 A22 22 0 0 1 166 168" stroke="#FF5A5A" stroke-width="5" fill="none"/>
+            <path d="M168 166 A22 22 0 0 1 197 169" stroke="#3DD68C" stroke-width="5" fill="none"/>
+            <path d="M199 171 A22 22 0 0 1 201 196" stroke="#FFB547" stroke-width="5" fill="none"/>
+            <line id="cNeedle" x1="180" y1="184" x2="180" y2="164" stroke="#F3F4F6" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="180" cy="184" r="4" fill="#F3F4F6"/>
+            <text x="180" y="226" text-anchor="middle" font-size="11" fill="#7C8494">бар</text>
+            <circle cx="262" cy="184" r="11" fill="#090B10" stroke="#4A5466"/><circle cx="296" cy="184" r="11" fill="#090B10" stroke="#4A5466"/>
+            <circle cx="262" cy="184" r="3" fill="#3DD68C" id="cLed"/>
+            <rect x="164" y="236" width="134" height="98" rx="16" fill="#05070A" stroke="#1E232C"/>
+            <rect x="182" y="316" width="98" height="7" rx="3" fill="#3A4250"/>
+            <g id="cFlames" transform="translate(31,26)">
+              <path d="M160 290c-6 0-9-5-8-10 1-4 4-6 4-10 3 3 3 6 2 8 2-1 3-3 3-6 4 4 7 8 6 12-1 4-4 6-7 6z" fill="url(#cfl)"/>
+              <path d="M180 290c-7 0-11-6-10-12 1-5 5-7 5-12 4 4 4 7 3 10 2-1 4-4 3-7 5 5 8 9 7 14-1 4-4 7-8 7z" fill="url(#cfl)"/>
+              <path d="M200 290c-8 0-12-7-11-14 1-6 6-8 6-14 4 4 4 8 3 11 3-1 4-5 4-8 6 5 9 11 8 16-1 5-5 9-10 9z" fill="url(#cfl)"/>
+              <path d="M220 290c-7 0-11-6-10-12 1-5 5-7 5-12 4 4 4 7 3 10 2-1 4-4 3-7 5 5 8 9 7 14-1 4-4 7-8 7z" fill="url(#cfl)"/>
+              <path d="M240 290c-6 0-9-5-8-10 1-4 4-6 4-10 3 3 3 6 2 8 2-1 3-3 3-6 4 4 7 8 6 12-1 4-4 6-7 6z" fill="url(#cfl)"/>
+            </g>
+            
+            <circle cx="316" cy="378" r="7" fill="#D13B3B" stroke="#7a1d1d"/>
+            <path d="M316 385 V470" stroke="#5a6372" stroke-width="3" fill="none"/>
+          </g>
+          
+          <g>
+            <rect x="160" y="398" width="14" height="104" rx="4" fill="#7a3a16"/><rect x="160" y="398" width="14" height="104" rx="4" fill="url(#pipeG)"/>
+            <rect x="195" y="398" width="14" height="104" rx="4" fill="#8a3f14"/><rect x="195" y="398" width="14" height="104" rx="4" fill="url(#pipeG)"/>
+            <rect x="224" y="398" width="14" height="104" rx="4" fill="#8A7014"/><rect x="224" y="398" width="14" height="104" rx="4" fill="url(#pipeG)"/>
+            <rect x="258" y="398" width="14" height="104" rx="4" fill="#1F4A60"/><rect x="258" y="398" width="14" height="104" rx="4" fill="url(#pipeG)"/>
+            <rect x="300" y="398" width="14" height="104" rx="4" fill="#3B4555"/><rect x="300" y="398" width="14" height="104" rx="4" fill="url(#pipeG)"/>
+            <line class="flow hot2" x1="167" y1="404" x2="167" y2="498"/><line class="flow cold2" x1="265" y1="498" x2="265" y2="404"/>
+          </g>
+          
+          <g id="cValve"><rect x="208" y="440" width="46" height="12" rx="6" fill="#F2C12E"/><rect x="208" y="440" width="46" height="5" rx="3" fill="#fff" opacity=".25"/></g>
+          <circle cx="231" cy="446" r="6" fill="#8a6a10"/>
+          
+          <rect x="272" y="472" width="28" height="9" rx="4" fill="#2A5B73"/>
+          <g id="cMake"><rect x="278" y="460" width="16" height="9" rx="4" fill="#3B9AE1"/></g>
+          <circle cx="286" cy="476" r="3.5" fill="#1d4a63"/>
+          <circle id="cDrip" cx="265" cy="410" r="4" fill="#5CC8F2"/>
+          
+          <path d="M352 300 C405 300 405 334 440 334" stroke="#5A6475" stroke-width="5" fill="none" stroke-linecap="round"/>
+          <rect x="440" y="314" width="44" height="40" rx="9" fill="#DCE1E8" stroke="#AEB5C0"/>
+          <circle cx="454" cy="336" r="3.5" fill="#6B7383"/><circle cx="470" cy="336" r="3.5" fill="#6B7383"/>
+          <circle id="cPow" cx="476" cy="321" r="3" fill="#3DD68C"/>
+          
+          <text x="231" y="535" text-anchor="middle" font-size="11" fill="#E0B020">газ</text>
+          <text x="66" y="220" text-anchor="middle" font-size="11" fill="#7C8494">радиатор</text>
+          <text x="462" y="372" text-anchor="middle" font-size="11" fill="#7C8494">220 В</text>
+          <text x="400" y="52" text-anchor="middle" font-size="11" fill="#7C8494">воздух / дым</text>
+          
+          <rect class="hs" data-spot="chimney" x="206" y="0" width="306" height="38" rx="14"/>
+          <rect class="hs" data-spot="disp" x="142" y="84" width="178" height="66" rx="16"/>
+          <circle class="hs" data-spot="mano" cx="180" cy="186" r="36"/>
+          <rect class="hs" data-spot="body" x="246" y="168" width="66" height="32" rx="14"/>
+          <rect class="hs" data-spot="flame" x="156" y="228" width="150" height="114" rx="20"/>
+          <circle class="hs" data-spot="safety" cx="316" cy="378" r="17"/>
+          <rect class="hs" data-spot="pipes" x="150" y="398" width="174" height="18" rx="9"/>
+          <rect class="hs" data-spot="gas" x="200" y="428" width="62" height="36" rx="14"/>
+          <rect class="hs" data-spot="makeup" x="268" y="452" width="40" height="34" rx="12"/>
+          <rect class="hs" data-spot="radiator" x="12" y="224" width="108" height="146" rx="14"/>
+          <rect class="hs" data-spot="power" x="430" y="306" width="64" height="56" rx="14"/>
+        </svg>
+===== конец архива ===== -->
+<!-- ===== Интерактивная проверка котла ===== -->
+<style>
+.chk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;margin-top:40px;align-items:start}
+.bx{position:relative;background:radial-gradient(circle at 50% 40%,#1d2230,var(--card) 70%);border:1px solid var(--line);border-radius:var(--r);padding:20px;min-height:460px}
+.bx svg{width:100%;height:auto;display:block;max-height:600px}
+#cMake{transform-box:view-box;transform-origin:286px 464px;transition:transform .6s cubic-bezier(.3,1.4,.5,1)}
+.smoke{animation:smk 1.6s linear infinite}.air{animation:air 2s linear infinite}
+@keyframes smk{to{stroke-dashoffset:-30}}@keyframes air{to{stroke-dashoffset:-24}}
+.off .smoke{animation:none;opacity:.2}
+#radWarm{transition:opacity 1.2s}
+@keyframes radp{50%{opacity:.4}}
+.bx .flow{stroke-width:4;stroke-linecap:round;stroke-dasharray:5 9;opacity:.9;animation:flow 1.2s linear infinite}
+.bx .hot2{stroke:#FF8A3D}.bx .cold2{stroke:#5CC8F2}.off .hot2{opacity:.15;animation:none}
+#cPow,#cLed{transition:fill .3s}
+.bx .hs{cursor:pointer;fill:transparent;stroke:transparent;stroke-width:3;transition:stroke .2s}
+.bx .hs:hover{stroke:#ffb54788}
+.bx .hs.act{stroke:var(--flame2);animation:ring 1.4s ease-in-out infinite}
+@keyframes ring{0%,100%{stroke-opacity:1;stroke-width:3}50%{stroke-opacity:.35;stroke-width:7}}
+.tip{position:absolute;z-index:3;max-width:250px;background:var(--bg);border:1px solid var(--flame);border-radius:14px;padding:12px 14px;font-size:14px;box-shadow:var(--sh);opacity:0;transform:translateY(6px) scale(.97);pointer-events:none;transition:opacity .25s,transform .25s}
+.tip.on{opacity:1;transform:none;pointer-events:auto}
+.tip b{display:block;margin-bottom:4px;color:var(--flame2)}
+.tip p{margin:0;color:var(--mut)}
+.bx-hint{position:absolute;left:20px;top:16px;font-size:13px;color:var(--dim);display:flex;gap:8px;align-items:center}
+.bx-hint i{width:10px;height:10px;border-radius:50%;border:2px solid var(--flame2);animation:ring 1.4s infinite}
+/* состояния котла */
+#cFlames{display:none}
+#cFront{transition:opacity .7s ease}#cInside{opacity:0;transition:opacity .7s ease}
+.xray #cFront{opacity:.12}.xray #cInside{opacity:1}
+.fire2{opacity:0}.xray:not(.off) .fire2{opacity:1}
+.hs.ins{pointer-events:none}.xray .hs.ins{pointer-events:auto}
+#cFan{transform-box:view-box;transform-origin:231px 104px;animation:spin .6s linear infinite}.off #cFan{animation-duration:3s}
+@keyframes spin{to{transform:rotate(360deg)}}
+#cFlIcon{transition:opacity .4s}.off #cFlIcon{opacity:.12}
+.warn{position:relative;z-index:2;display:flex;gap:12px;align-items:flex-start;background:#14171D;border:0 solid var(--line);border-left:4px solid var(--ice);border-radius:14px;padding:0 14px;font-size:14px;max-height:0;overflow:hidden;opacity:0;transform:translateY(8px);transition:max-height .45s cubic-bezier(.2,.8,.2,1),opacity .3s,transform .35s,padding .35s,margin .35s}
+.warn.on{max-height:240px;opacity:1;transform:none;padding:12px 14px;margin-top:10px;border-width:1px 1px 1px 4px}
+.warn.warnl{border-left-color:var(--flame2)}.warn.danger{border-left-color:var(--red);background:#2a0f12f5}
+.warn i{font-style:normal;font-size:20px;line-height:1.2;flex:none;width:26px}.warn b{display:block;margin-bottom:2px}.warn p{margin:0;color:var(--mut)}
+.warn button{margin-left:auto;flex:none;width:30px;height:30px;border-radius:8px;border:1px solid var(--line);background:transparent;color:var(--mut);cursor:pointer}
+#cIce{opacity:0;transition:opacity .5s}.chim #cIce{opacity:1}
+#cVent{opacity:0}.vent #cVent{animation:vent .5s ease-in infinite}
+@keyframes vent{0%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(40px)}}
+.chim .smoke{animation-play-state:paused;stroke:#FF5A5A}
+.xbtn{position:absolute;left:16px;top:42px;z-index:4;min-height:40px;padding:0 14px;font-size:14px;background:var(--bg2)}
+.xray .xbtn{background:#2a1608;border-color:var(--flame);color:#FFD3B5}
+.svgw{position:relative}
+.fire2{position:absolute;z-index:1;left:32.7%;top:40.4%;width:24%;height:16%;border-radius:10px;pointer-events:none;transition:opacity .8s}.off .fire2{opacity:0}
+#cFlames path{transform-origin:200px 290px;transform-box:view-box;animation:flick 1.2s ease-in-out infinite alternate}
+#cFlames path:nth-child(2n){animation-duration:1.5s;animation-direction:alternate-reverse}
+#cNeedle{transform-box:view-box;transform-origin:302px 347px;transition:transform 1.2s cubic-bezier(.3,1.4,.5,1)}
+#cValve{transform-box:view-box;transform-origin:231px 446px;transition:transform .6s cubic-bezier(.3,1.4,.5,1)}
+#cDrip{opacity:0}.leak #cDrip{opacity:1;animation:drip 1.4s ease-in infinite}
+@keyframes drip{0%{transform:translateY(0);opacity:0}10%{opacity:1}100%{transform:translateY(46px);opacity:0}}
+.noise #cBody{animation:shake .18s linear infinite}
+@keyframes shake{0%,100%{transform:translate(0,0)}25%{transform:translate(1.5px,-1px)}75%{transform:translate(-1.5px,1px)}}
+#cDisp{transition:fill .4s}.blink #cDisp{animation:blk 1s steps(2) infinite}
+@keyframes blk{50%{opacity:.15}}
+/* правая панель */
+.pn{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:clamp(20px,3vw,30px)}
+.syms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:14px 0 22px}
+.sym{display:flex;align-items:center;gap:10px;min-height:52px;padding:0 14px;border-radius:14px;border:1px solid var(--line);background:var(--bg2);cursor:pointer;text-align:left;font-size:15px;transition:transform .15s,border-color .2s,background .2s}
+.sym:hover{transform:translateY(-2px);border-color:var(--flame2)}
+.sym.on{border-color:var(--flame);background:#ff6b2c1f}
+.sym.gas{grid-column:1/-1;border-color:#ff5a5a55;color:#FFB4B4}
+.sym em{font-style:normal;font-size:20px}
+.stepc{border-top:1px solid var(--line);padding-top:20px;min-height:220px}
+.dots{display:flex;gap:6px;margin-bottom:14px}.dots i{flex:1;height:5px;border-radius:3px;background:var(--line);transition:background .3s}.dots i.done{background:var(--flame)}.dots i.cur{background:var(--flame2)}
+.stepc small{color:var(--dim)}
+.stepc h3{font-size:21px;margin:6px 0 8px}
+.stepc p{color:var(--mut);margin:0 0 18px}
+.yn{display:flex;gap:10px;flex-wrap:wrap}.yn .btn{flex:1;min-width:120px}
+.yes{border-color:#3dd68c66}.yes:hover{border-color:var(--ok)}
+.res{border-radius:14px;padding:18px;margin-bottom:14px;animation:eIn .45s ease both}
+.res.self{background:#3dd68c14;border:1px solid #3dd68c44}.res.master{background:#ff6b2c14;border:1px solid #ff6b2c55}.res.danger{background:#ff5a5a1a;border:1px solid #ff5a5a66}
+.res b{display:block;font-family:var(--fh);font-size:19px;margin-bottom:6px}
+.res p{margin:0;color:var(--mut)}
+.log{list-style:none;padding:0;margin:0 0 16px;font-size:14px;color:var(--mut)}
+.log li{padding:4px 0;display:flex;gap:8px}.log li span{flex:none}
+.stepc>*{animation:eIn .4s ease both}
+@media(max-width:900px){.xbtn{left:auto;right:12px;top:8px;min-height:34px;font-size:13px}.chk{grid-template-columns:minmax(0,1fr)}.bx{min-height:0;padding:48px 12px 8px;position:sticky;top:72px;z-index:2;background:#191D25f2;backdrop-filter:blur(8px)}.bx svg{max-height:38vh}.bx .tip{position:static;display:none;max-width:none;margin-top:8px;font-size:13.5px;padding:10px 12px;transform:none}.bx .tip.on{display:block;animation:eIn .3s ease}.bx svg{max-height:32vh}}
+@media(max-width:420px){.syms{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="check">
+  <div class="wrap">
+    <div class="eyebrow reveal">Проверка котла за минуту</div>
+    <h2 class="h2 reveal">Что с котлом? Разберёмся вместе</h2>
+    <p class="lead reveal">Нажмите на любую часть котла, чтобы узнать, на что смотреть. Или выберите, что случилось, и пройдите короткую проверку. Котёл подскажет, куда глядеть, а результат можно сразу отправить мастеру.</p>
+    <div class="chk">
+      <div class="bx reveal" id="bx">
+        <div class="svgw"><canvas id="fire2" class="fire2" aria-hidden="true"></canvas><svg viewBox="0 0 520 540" aria-label="Схема котла">
+          <defs>
+            <linearGradient id="cbd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3A4252"/><stop offset=".5" stop-color="#2A303C"/><stop offset="1" stop-color="#1B1F28"/></linearGradient>
+            <linearGradient id="cside" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1A1E26"/><stop offset="1" stop-color="#11141A"/></linearGradient>
+            <linearGradient id="ctop" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#3A4252"/><stop offset="1" stop-color="#4A5466"/></linearGradient>
+            <linearGradient id="cfl" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#3B82F6"/><stop offset=".35" stop-color="#5CC8F2"/><stop offset=".6" stop-color="#FFB547"/><stop offset="1" stop-color="#FF6B2C" stop-opacity=".2"/></linearGradient>
+            <linearGradient id="pipeG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000" stop-opacity=".35"/><stop offset=".35" stop-color="#fff" stop-opacity=".18"/><stop offset="1" stop-color="#000" stop-opacity=".4"/></linearGradient>
+            <linearGradient id="chimG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C9D0DB"/><stop offset=".5" stop-color="#8E97A6"/><stop offset="1" stop-color="#5F6877"/></linearGradient>
+            <linearGradient id="radG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#C7CDD6"/><stop offset=".5" stop-color="#EEF1F5"/><stop offset="1" stop-color="#A9B0BB"/></linearGradient>
+            <linearGradient id="whiteG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".55" stop-color="#EEF1F4"/><stop offset="1" stop-color="#D3D9E0"/></linearGradient>
+            <radialGradient id="wallSh" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#000" stop-opacity=".5"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+          </defs>
+          <!-- тень на стене -->
+          <ellipse cx="250" cy="250" rx="150" ry="200" fill="url(#wallSh)"/>
+          <!-- дымоход: внешняя труба воздух, внутренняя дым -->
+          <path d="M230 64 V30 Q230 18 242 18 H508" stroke="url(#chimG)" stroke-width="28" fill="none" stroke-linecap="butt"/>
+          <path d="M230 64 V30 Q230 18 242 18 H508" stroke="#20252E" stroke-width="12" fill="none"/>
+          <path class="smoke" d="M230 64 V30 Q230 18 242 18 H508" stroke="#9AA3B2" stroke-width="4" fill="none" stroke-dasharray="3 12" stroke-linecap="round"/>
+          <path class="air" d="M508 7 H242 Q219 7 219 30 V64" stroke="#5CC8F2" stroke-width="2.5" fill="none" stroke-dasharray="2 10" stroke-linecap="round"/>
+          <path class="air" d="M508 29 H245 Q241 29 241 33 V64" stroke="#5CC8F2" stroke-width="2.5" fill="none" stroke-dasharray="2 10" stroke-linecap="round"/>
+          <rect x="500" y="0" width="16" height="36" rx="3" fill="#6B7383"/>
+          <!-- радиатор -->
+          <g id="cRad">
+            <rect x="18" y="228" width="98" height="136" rx="10" fill="#0000"/>
+            <g fill="url(#radG)"><rect x="20" y="230" width="13" height="132" rx="6"/><rect x="36" y="230" width="13" height="132" rx="6"/><rect x="52" y="230" width="13" height="132" rx="6"/><rect x="68" y="230" width="13" height="132" rx="6"/><rect x="84" y="230" width="13" height="132" rx="6"/><rect x="100" y="230" width="13" height="132" rx="6"/></g>
+            <rect id="radWarm" x="20" y="230" width="93" height="132" rx="6" fill="#FF6B2C" opacity="0"/>
+            <circle cx="114" cy="238" r="4" fill="#E0B020"/>
+          </g>
+          <path d="M167 500 V512 H62 V364" stroke="#7a3a16" stroke-width="9" fill="none" stroke-linejoin="round"/>
+          <path d="M307 500 V524 H38 V364" stroke="#3B4555" stroke-width="9" fill="none" stroke-linejoin="round"/>
+          <!-- корпус с объёмом -->
+          <g id="cBody">
+            <!-- внутренности (видны в режиме «Заглянуть внутрь») -->
+            <g id="cInside">
+              <rect x="138" y="72" width="186" height="318" rx="16" fill="#12151B"/>
+              <!-- вентилятор -->
+              <circle cx="231" cy="104" r="22" fill="#2A303C" stroke="#4A5466" stroke-width="2"/>
+              <g id="cFan"><path d="M231 104 L231 86 A18 18 0 0 1 245 93 Z M231 104 L246 113 A18 18 0 0 1 233 122 Z M231 104 L217 113 A18 18 0 0 1 216 95 Z" fill="#8E97A6"/></g>
+              <circle cx="231" cy="104" r="4" fill="#C9D0DB"/>
+              <text x="268" y="98" font-size="9" fill="#7C8494">вентилятор</text>
+              <!-- теплообменник -->
+              <rect x="160" y="140" width="142" height="54" rx="8" fill="#2a1a10" stroke="#5a3a20"/>
+              <path d="M168 152 H294 M168 162 H294 M168 172 H294 M168 182 H294" stroke="#C87533" stroke-width="5" stroke-linecap="round"/>
+              <text x="231" y="208" text-anchor="middle" font-size="9" fill="#7C8494">теплообменник</text>
+              <!-- камера сгорания -->
+              <rect x="166" y="214" width="130" height="96" rx="10" fill="#05070A" stroke="#2A303C"/>
+              <rect x="180" y="300" width="102" height="7" rx="3" fill="#4A5466"/>
+              <!-- насос и бак -->
+              <rect x="146" y="316" width="30" height="12" rx="4" fill="#2F6FB0"/><circle cx="161" cy="322" r="9" fill="#3B82F6" stroke="#1d4a7a"/>
+              <text x="161" y="340" text-anchor="middle" font-size="9" fill="#7C8494">насос</text>
+              <rect x="300" y="210" width="16" height="70" rx="6" fill="#B23A3A" opacity=".85"/>
+              <text x="308" y="292" text-anchor="middle" font-size="9" fill="#7C8494">бак</text>
+            </g>
+            <!-- корпус: белый, с гранями -->
+            <path d="M150 64 L170 52 H352 L332 64 Z" fill="#EEF1F4"/>
+            <path d="M332 64 L352 52 V384 L332 398 Z" fill="#B9C0C9"/>
+            <g id="cFront">
+              <rect x="130" y="64" width="202" height="334" rx="20" fill="url(#whiteG)" stroke="#AEB5BF" stroke-width="1.5"/>
+              <rect x="140" y="74" width="9" height="300" rx="4.5" fill="#fff" opacity=".7"/>
+              <text x="231" y="110" text-anchor="middle" font-family="Exo 2" font-size="13" font-weight="700" fill="#8E97A6" letter-spacing="3">GAS BOILER</text>
+              <path d="M150 300 H312" stroke="#C9CFD7" stroke-width="1"/>
+            </g>
+            <!-- панель управления внизу -->
+            <rect x="140" y="312" width="182" height="72" rx="12" fill="#1C2027" stroke="#0E1116"/>
+            <rect x="150" y="322" width="92" height="52" rx="8" fill="#0A0D11"/>
+            <text id="cDisp" x="190" y="356" text-anchor="middle" font-family="Exo 2" font-size="22" font-weight="700" fill="#3DD68C">22°</text>
+            <path id="cFlIcon" d="M229 345c1.5 3 4.5 4.5 4.5 8.5a4.5 4.5 0 0 1-9 0c0-2.3 1.3-3.6 2.3-4.6 0 1.6 1 2.6 2 2.6-.6-2.3 0-4.5.2-6.5z" fill="#FF8A3D"/>
+            <circle cx="256" cy="336" r="6" fill="#2A303C" stroke="#4A5466"/><circle cx="256" cy="358" r="6" fill="#2A303C" stroke="#4A5466"/>
+            <circle cx="274" cy="336" r="6" fill="#2A303C" stroke="#4A5466"/><circle cx="274" cy="358" r="6" fill="#2A303C" stroke="#4A5466"/>
+            <circle id="cLed" cx="265" cy="374" r="2.5" fill="#3DD68C"/>
+            <!-- манометр на панели -->
+            <circle cx="302" cy="347" r="16" fill="#F3F4F6" stroke="#4A5466" stroke-width="2"/>
+            <path d="M291 356 A13 13 0 0 1 293 338" stroke="#FF5A5A" stroke-width="3" fill="none"/>
+            <path d="M294 336 A13 13 0 0 1 311 338" stroke="#3DD68C" stroke-width="3" fill="none"/>
+            <path d="M312 340 A13 13 0 0 1 313 354" stroke="#FFB547" stroke-width="3" fill="none"/>
+            <line id="cNeedle" x1="302" y1="347" x2="302" y2="335" stroke="#1C2027" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="302" cy="347" r="2.5" fill="#1C2027"/>
+            <!-- клапан безопасности -->
+            <circle cx="322" cy="392" r="6" fill="#D13B3B" stroke="#7a1d1d"/>
+            <path d="M322 398 V470" stroke="#5a6372" stroke-width="3" fill="none"/>
+            <g id="cVent"><circle cx="322" cy="474" r="3.5" fill="#5CC8F2"/><circle cx="319" cy="482" r="2.5" fill="#5CC8F2"/><circle cx="325" cy="478" r="2" fill="#5CC8F2"/></g>
+          </g>
+          <!-- трубы снизу -->
+          <g>
+            <rect x="160" y="398" width="14" height="104" rx="4" fill="#7a3a16"/><rect x="160" y="398" width="14" height="104" rx="4" fill="url(#pipeG)"/>
+            <rect x="195" y="398" width="14" height="104" rx="4" fill="#8a3f14"/><rect x="195" y="398" width="14" height="104" rx="4" fill="url(#pipeG)"/>
+            <rect x="224" y="398" width="14" height="104" rx="4" fill="#8A7014"/><rect x="224" y="398" width="14" height="104" rx="4" fill="url(#pipeG)"/>
+            <rect x="258" y="398" width="14" height="104" rx="4" fill="#1F4A60"/><rect x="258" y="398" width="14" height="104" rx="4" fill="url(#pipeG)"/>
+            <rect x="300" y="398" width="14" height="104" rx="4" fill="#3B4555"/><rect x="300" y="398" width="14" height="104" rx="4" fill="url(#pipeG)"/>
+            <line class="flow hot2" x1="167" y1="404" x2="167" y2="498"/><line class="flow cold2" x1="265" y1="498" x2="265" y2="404"/>
+          </g>
+          <!-- газовый кран -->
+          <g id="cValve"><rect x="208" y="440" width="46" height="12" rx="6" fill="#F2C12E"/><rect x="208" y="440" width="46" height="5" rx="3" fill="#fff" opacity=".25"/></g>
+          <circle cx="231" cy="446" r="6" fill="#8a6a10"/>
+          <!-- кран подпитки между ХВС и обраткой -->
+          <rect x="272" y="472" width="28" height="9" rx="4" fill="#2A5B73"/>
+          <g id="cMake"><rect x="278" y="460" width="16" height="9" rx="4" fill="#3B9AE1"/></g>
+          <circle cx="286" cy="476" r="3.5" fill="#1d4a63"/>
+          <circle id="cDrip" cx="265" cy="410" r="4" fill="#5CC8F2"/>
+          <!-- питание 220 В -->
+          <path d="M352 300 C405 300 405 334 440 334" stroke="#5A6475" stroke-width="5" fill="none" stroke-linecap="round"/>
+          <rect x="440" y="314" width="44" height="40" rx="9" fill="#DCE1E8" stroke="#AEB5C0"/>
+          <circle cx="454" cy="336" r="3.5" fill="#6B7383"/><circle cx="470" cy="336" r="3.5" fill="#6B7383"/>
+          <circle id="cPow" cx="476" cy="321" r="3" fill="#3DD68C"/>
+          <!-- подписи -->
+          <text x="231" y="535" text-anchor="middle" font-size="11" fill="#E0B020">газ</text>
+          <text x="66" y="220" text-anchor="middle" font-size="11" fill="#7C8494">радиатор</text>
+          <text x="462" y="372" text-anchor="middle" font-size="11" fill="#7C8494">220 В</text>
+          <text x="400" y="52" text-anchor="middle" font-size="11" fill="#7C8494">воздух / дым</text>
+          <!-- зоны для клика -->
+          <rect class="hs" data-spot="chimney" x="206" y="0" width="306" height="38" rx="14"/>
+          <rect class="hs" data-spot="disp" x="146" y="318" width="100" height="60" rx="10"/>
+          <circle class="hs" data-spot="mano" cx="302" cy="347" r="22"/>
+          <rect class="hs" data-spot="body" x="248" y="327" width="34" height="42" rx="10"/>
+          <rect class="hs" data-spot="flame" x="160" y="208" width="142" height="108" rx="16"/>
+          <rect class="hs ins" data-spot="fan" x="200" y="78" width="62" height="54" rx="14"/>
+          <rect class="hs ins" data-spot="exch" x="154" y="136" width="154" height="64" rx="12"/>
+          <circle class="hs ins" data-spot="pump" cx="161" cy="322" r="14"/>
+          <circle class="hs" data-spot="safety" cx="322" cy="392" r="15"/>
+          <rect class="hs" data-spot="pipes" x="150" y="398" width="174" height="18" rx="9"/>
+          <rect class="hs" data-spot="gas" x="200" y="428" width="62" height="36" rx="14"/>
+          <rect class="hs" data-spot="makeup" x="268" y="452" width="40" height="34" rx="12"/>
+          <rect class="hs" data-spot="radiator" x="12" y="224" width="108" height="146" rx="14"/>
+          <rect class="hs" data-spot="power" x="430" y="306" width="64" height="56" rx="14"/>
+        </svg></div>
+        <div class="tip" id="tip"></div><div class="warn" id="warn" role="alert"></div>
+        <div class="bx-hint"><i></i>Нажмите на часть котла</div><button type="button" class="btn xbtn" id="xbtn">👁 Заглянуть внутрь</button>
+      </div>
+      <div class="pn reveal">
+        <b>Что случилось?</b>
+        <div class="syms" id="syms">
+          <button class="sym" data-s="noheat"><em>❄️</em>Не греет</button>
+          <button class="sym" data-s="nohot"><em>🚿</em>Нет горячей воды</button>
+          <button class="sym" data-s="noise"><em>🔊</em>Шумит, стучит</button>
+          <button class="sym" data-s="leak"><em>💧</em>Течёт вода</button>
+          <button class="sym gas" data-s="gas"><em>⚠️</em>Пахнет газом</button>
+        </div>
+        <div class="stepc" id="stepc" aria-live="polite"><small>Выберите вариант выше</small><h3>Проверка займёт меньше минуты</h3><p>Котёл слева будет подсвечивать, куда смотреть на каждом шаге. В конце вы узнаете, можно ли исправить самому, или нужен мастер.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Коды ошибок ===== -->
+<style>
+.errg{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:24px;margin-top:40px;align-items:start}
+.ebox{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:clamp(20px,3vw,32px)}
+.ein{display:flex;gap:8px;margin:14px 0}
+.ein select{flex:0 0 130px;height:52px;border-radius:12px;border:1px solid var(--line);background:var(--bg2);padding:0 12px}
+.ein input{flex:1;height:52px;border-radius:12px;border:1px solid var(--line);background:var(--bg2);padding:0 16px;font-size:18px;text-transform:uppercase;font-family:var(--fh);letter-spacing:.04em}
+.ein input:focus,.ein select:focus{outline:2px solid var(--flame);outline-offset:1px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips button{height:34px;padding:0 12px;border-radius:99px;border:1px solid var(--line);background:transparent;color:var(--mut);cursor:pointer;font-size:14px}
+.chips button:hover{color:var(--ink);border-color:var(--flame2)}
+.eres{background:linear-gradient(160deg,#0f1d24,var(--card) 60%);border:1px solid #23414f;border-radius:var(--r);padding:clamp(20px,3vw,32px);min-height:260px}
+.eres .code{font-family:var(--fh);font-size:46px;font-weight:800;color:var(--ice);line-height:1}
+.eres h3{font-size:22px;margin:10px 0 8px}
+.eres p{color:var(--mut);margin:0 0 14px}
+.lvl{display:inline-block;font-size:13px;font-weight:600;border-radius:99px;padding:4px 12px;margin-bottom:14px}
+.lvl.lo{background:#3dd68c1f;color:#9BF0C4}.lvl.mid{background:#ffb5471f;color:#FFD08A}.lvl.hi{background:#ff5a5a1f;color:#FFA9A9}
+@media(max-width:900px){.errg{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="errors">
+  <div class="wrap">
+    <div class="eyebrow reveal">Расшифровка ошибок</div>
+    <h2 class="h2 reveal">На котле горит код? Узнайте, что он значит</h2>
+    <p class="lead reveal">Выберите марку и введите код с дисплея. Покажем, что случилось, можно ли исправить самому и сколько примерно стоит ремонт.</p>
+    <div class="errg">
+      <div class="ebox reveal">
+        <b>Код ошибки</b>
+        <div class="ein"><select id="eBrand" aria-label="Марка"><option>Navien</option><option>Baxi</option><option>Ariston</option><option>Vaillant</option><option>Bosch</option></select><input id="eCode" placeholder="Например, 02" maxlength="5" aria-label="Код"></div>
+        <div class="chips" id="eChips"></div>
+      </div>
+      <div class="eres reveal" id="eRes" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Услуги ===== -->
+<style>
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:40px}
+.sc{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px;transition:transform .2s,border-color .2s}
+.sc:hover{transform:translateY(-4px);border-color:#ff6b2c66}
+.sc .ic{width:48px;height:48px;border-radius:14px;background:#ff6b2c1a;display:grid;place-items:center;margin-bottom:18px}
+.sc h3{font-size:20px;margin-bottom:8px}
+.sc p{color:var(--mut);margin:0 0 16px;font-size:15px}
+.sc .pr{font-family:var(--fh);font-weight:700;font-size:20px;color:var(--flame2)}
+@media(max-width:900px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.svc{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="services" style="background:var(--bg2)">
+  <div class="wrap">
+    <div class="eyebrow reveal">Услуги и цены</div>
+    <h2 class="h2 reveal">Всё для вашего котла</h2>
+    <div class="svc" id="svc"></div>
+    <p class="note" style="margin-top:18px">Цены указаны для примера. Заменим на ваши реальные.</p>
+  </div>
+</section>
+
+<!-- ===== Как работаем ===== -->
+<style>
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:40px;counter-reset:s}
+.st{position:relative;padding:26px;border-radius:var(--r);background:var(--card);border:1px solid var(--line)}
+.st::before{counter-increment:s;content:counter(s);font-family:var(--fh);font-weight:800;font-size:44px;color:#ff6b2c40;line-height:1;display:block;margin-bottom:12px}
+.st h3{font-size:19px;margin-bottom:6px}.st p{color:var(--mut);margin:0;font-size:15px}
+@media(max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="how">
+  <div class="wrap">
+    <div class="eyebrow reveal">Как мы работаем</div>
+    <h2 class="h2 reveal">От заявки до тепла: 4 шага</h2>
+    <div class="steps">
+      <div class="st reveal"><h3>Заявка</h3><p>Калькулятор, помощник на сайте или WhatsApp. Сразу пишите модель и что случилось.</p></div>
+      <div class="st reveal"><h3>Выезд</h3><p>Согласуем удобное время. Мастер приезжает с инструментом и ходовыми запчастями.</p></div>
+      <div class="st reveal"><h3>Диагностика</h3><p>Находим причину и называем цену до начала работ. Без сюрпризов.</p></div>
+      <div class="st reveal"><h3>Ремонт и гарантия</h3><p>Чиним, проверяем работу котла и даём гарантию на выполненную работу.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Отзывы ===== -->
+<style>
+.rv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:40px}
+.rc{background:var(--card);border:1px dashed var(--line);border-radius:var(--r);padding:24px}
+.rc .stars{color:var(--flame2);letter-spacing:2px;margin-bottom:10px}
+.rc p{margin:0 0 14px;color:var(--mut)}
+.rc b{font-size:15px}
+@media(max-width:900px){.rv{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" style="background:var(--bg2)">
+  <div class="wrap">
+    <div class="eyebrow reveal">Отзывы</div>
+    <h2 class="h2 reveal">5,0 ★ в 2ГИС</h2>
+    <p class="lead reveal">Здесь будут ваши настоящие отзывы из 2ГИС, со ссылкой на карточку. Ниже показано, как они будут выглядеть.</p>
+    <div class="rv">
+      <div class="rc reveal"><div class="stars">★★★★★</div><p>Место для реального отзыва клиента из 2ГИС.</p><b>Имя клиента</b></div>
+      <div class="rc reveal"><div class="stars">★★★★★</div><p>Место для реального отзыва клиента из 2ГИС.</p><b>Имя клиента</b></div>
+      <div class="rc reveal"><div class="stars">★★★★★</div><p>Место для реального отзыва клиента из 2ГИС.</p><b>Имя клиента</b></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<style>
+.faq{margin-top:40px;display:grid;gap:10px;max-width:860px}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:0 20px}
+.faq summary{cursor:pointer;list-style:none;padding:18px 0;font-weight:600;display:flex;justify-content:space-between;gap:12px}
+.faq summary::after{content:"+";color:var(--flame2);font-size:22px;line-height:1;transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{color:var(--mut);margin:0 0 18px}
+</style>
+<section class="sec" id="faq">
+  <div class="wrap">
+    <div class="eyebrow reveal">Вопросы</div>
+    <h2 class="h2 reveal">Частые вопросы</h2>
+    <div class="faq" id="faqList"></div>
+  </div>
+</section>
+
+<!-- ===== Финальный CTA / контакты ===== -->
+<style>
+.cta{background:radial-gradient(circle at 80% 20%,#ff6b2c33,transparent 50%),var(--card);border:1px solid var(--line);border-radius:28px;padding:clamp(28px,5vw,56px);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:30px;align-items:center}
+.cta h2{font-size:clamp(28px,4vw,44px);font-weight:800;margin-bottom:12px}
+.cta p{color:var(--mut);margin:0}
+.cbtns{display:grid;gap:10px}
+.cinfo{margin-top:22px;color:var(--mut);font-size:15px;display:grid;gap:4px}
+@media(max-width:900px){.cta{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="contacts" style="padding-top:0">
+  <div class="wrap">
+    <div class="cta reveal">
+      <div><h2>Холодно дома? Напишите, поможем сегодня</h2><p>Опишите, что с котлом, или пришлите фото ошибки. Ответим и подскажем, что делать.</p>
+        <div class="cinfo"><span>Махачкала, ул. Джабраилова, 1</span><span>+7 928 672-40-97</span></div></div>
+      <div class="cbtns"><a class="btn wa" data-wa="Здравствуйте! Пишу с сайта, нужен мастер по котлу." href="#">Написать в WhatsApp</a><a class="btn" href="tel:+79286724097">Позвонить</a><button class="btn" type="button" data-open-chat>Спросить помощника</button></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Подвал ===== -->
+<style>
+.foot{border-top:1px solid var(--line);padding:30px 0 110px;color:var(--dim);font-size:14px}
+.foot-in{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between}
+.foot a{color:var(--mut)}
+</style>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <span>© Мастерская по ремонту котлов, Махачкала</span>
+    <span><a href="#" data-doc>Политика конфиденциальности</a> · <a href="#" data-doc>Согласие на обработку данных</a></span>
+    <span>Демо-сайт: <a href="https://tamam-site.tamam.workers.dev/" target="_blank" rel="noopener">студия Tamam</a></span>
+  </div>
+</footer>
+
+<!-- ===== Чат-помощник ===== -->
+<style>
+.fab{position:fixed;right:18px;bottom:18px;z-index:60;display:flex;flex-direction:column;gap:10px;align-items:flex-end}
+.fab-chat{width:62px;height:62px;border-radius:50%;border:0;cursor:pointer;background:linear-gradient(135deg,var(--flame),#FF8A3D);box-shadow:0 12px 30px #ff6b2c66;display:grid;place-items:center;position:relative}
+.fab-chat .dot{position:absolute;top:4px;right:4px;width:14px;height:14px;border-radius:50%;background:var(--ok);border:2px solid var(--bg)}
+.fab-wa{width:50px;height:50px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 10px 24px #25d36655}
+.hint{cursor:pointer;transition:transform .2s,border-color .2s}.hint:hover{transform:translateY(-2px);border-color:var(--flame)}
+.hint{background:var(--card);border:1px solid var(--line);border-radius:14px 14px 4px 14px;padding:10px 14px;font-size:14px;box-shadow:var(--sh);max-width:240px;animation:pop .4s ease}
+@keyframes pop{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.chat{position:fixed;right:18px;bottom:96px;z-index:70;width:min(390px,calc(100vw - 24px));height:min(600px,calc(100vh - 130px));background:var(--bg2);border:1px solid var(--line);border-radius:22px;box-shadow:0 30px 80px #000c;display:flex;flex-direction:column;overflow:hidden;transform:translateY(20px) scale(.97);opacity:0;visibility:hidden;transition:all .25s ease}
+.chat.on{transform:none;opacity:1;visibility:visible}
+.ch-h{display:flex;align-items:center;gap:12px;padding:14px 16px;background:linear-gradient(135deg,#2a1608,#1a1d24);border-bottom:1px solid var(--line)}
+.av{width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,var(--flame),var(--flame2));display:grid;place-items:center;font-family:var(--fh);font-weight:800;color:#1A0C04;flex:none}
+.ch-h b{display:block;font-size:15px}.ch-h small{color:#9BF0C4;font-size:12px}
+.ch-x{margin-left:auto;width:36px;height:36px;border-radius:10px;border:1px solid var(--line);background:transparent;cursor:pointer;color:var(--mut)}
+.msgs{flex:1;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:10px;scroll-behavior:smooth}
+.m{max-width:85%;padding:10px 14px;border-radius:16px;font-size:15px;line-height:1.45;animation:pop .25s ease;white-space:pre-line}
+.m.bot{background:var(--card2);border-bottom-left-radius:4px;align-self:flex-start}
+.m.me{background:var(--flame);color:#1A0C04;border-bottom-right-radius:4px;align-self:flex-end;font-weight:500}
+.m a{color:var(--flame2)}
+.typing{display:flex;gap:4px;padding:14px}.typing i{width:7px;height:7px;border-radius:50%;background:var(--mut);animation:bl 1s infinite}.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
+@keyframes bl{0%,80%,100%{opacity:.25}40%{opacity:1}}
+.qr{display:flex;gap:6px;overflow-x:auto;padding:0 16px 10px;scrollbar-width:none}
+.qr button{flex:none;height:34px;padding:0 12px;border-radius:99px;border:1px solid var(--line);background:var(--card);cursor:pointer;font-size:13.5px;color:var(--mut)}
+.qr button:hover{color:var(--ink);border-color:var(--flame2)}
+.ch-f{display:flex;gap:8px;padding:12px;border-top:1px solid var(--line)}
+.ch-f input{flex:1;height:46px;border-radius:12px;border:1px solid var(--line);background:var(--card);padding:0 14px;font-size:16px}
+.ch-f input:focus{outline:2px solid var(--flame)}
+.ch-f button{width:46px;height:46px;border-radius:12px;border:0;background:var(--flame);cursor:pointer;display:grid;place-items:center}
+.ch-demo{font-size:11.5px;color:var(--dim);text-align:center;padding:0 12px 8px}
+@media(max-width:560px){.chat{right:12px;left:12px;width:auto;bottom:90px;height:calc(100vh - 120px)}}
+</style>
+<div class="fab">
+  <div class="hint" id="hint">Здравствуйте! Подскажу цену ремонта и расшифрую ошибку котла 👋</div>
+  <a class="fab-wa" data-wa="Здравствуйте! Нужен мастер по котлу." href="#" aria-label="WhatsApp"><svg width="26" height="26" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.5-.3.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.6 1.9 1.1.9 2 1.2 2.3 1.4.3.1.5.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg></a>
+  <button class="fab-chat" id="fab" aria-label="Открыть помощника" data-open-chat><span class="dot"></span><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1A0C04" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M8.5 11h.01M12 11h.01M15.5 11h.01"/></svg></button>
+</div>
+<div class="chat" id="chat" role="dialog" aria-label="Помощник мастерской">
+  <div class="ch-h"><div class="av">М</div><div><b>Помощник мастерской</b><small>● онлайн, отвечает сразу</small></div><button class="ch-x" id="chX" aria-label="Закрыть">✕</button></div>
+  <div class="msgs" id="msgs"></div>
+  <div class="qr" id="qr"></div>
+  <form class="ch-f" id="chF"><input id="chIn" placeholder="Напишите вопрос…" autocomplete="off" aria-label="Сообщение"><button aria-label="Отправить"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1A0C04" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></form>
+  <div class="ch-demo">Демо-помощник: в боевой версии подключим к вашему WhatsApp</div>
+</div>
+
+<!-- ===== Cookie ===== -->
+<style>
+.ck{position:fixed;left:16px;bottom:16px;z-index:55;max-width:420px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;font-size:14px;color:var(--mut);box-shadow:var(--sh);display:flex;gap:12px;align-items:center}
+.ck button{flex:none;height:38px;padding:0 16px;border-radius:10px;border:0;background:var(--ink);color:var(--bg);font-weight:600;cursor:pointer}
+@media(max-width:560px){.ck{right:84px;left:12px;bottom:12px;padding:10px 12px;font-size:13px}.hint{display:none!important}}
+</style>
+<div class="ck" id="ck">Сайт использует cookie для удобства. <button id="ckOk">Ок</button></div>
+
+<script>
+{
+/* ===== Настройки мастерской (меняются под клиента) ===== */
+const CFG={name:'Мастерская котлов',city:'Махачкала',addr:'ул. Джабраилова, 1',phone:'+7 928 672-40-97',wa:'79286724097',diag:1000,area:'Махачкала, Каспийск и пригороды'};
+const $=s=>document.querySelector(s);
+const waUrl=t=>'https://wa.me/'+CFG.wa+'?text='+encodeURIComponent(t);
+document.querySelectorAll('[data-wa]').forEach(a=>{a.href=waUrl(a.dataset.wa);a.target='_blank';a.rel='noopener'});
+document.querySelectorAll('[data-doc]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();openChat();bot('В боевой версии здесь будут политика конфиденциальности и согласие на обработку данных по 152-ФЗ. Мы подготовим их под вашу мастерскую.')}));
+
+/* бургер */
+$('#burger').onclick=e=>{const b=e.currentTarget,on=b.getAttribute('aria-expanded')!=='true';b.setAttribute('aria-expanded',on);$('#mnav').classList.toggle('on',on)};
+$('#mnav').addEventListener('click',e=>{if(e.target.closest('a')){$('#burger').setAttribute('aria-expanded','false');$('#mnav').classList.remove('on')}});
+
+/* котёл на первом экране: розжиг, пламя разгорается, тепло растёт; можно выключить */
+const disp=$('#disp'),fireEl=$('#fire');let heroOn=true,heroT=14,heroIgn=0;
+/* газовое пламя на canvas: синие язычки у горелки, оранжевые кончики */
+function gasFire(c,jets,base){const x=c.getContext('2d');let W,H,P=[],lvl=0,tgt=0;const dpr=Math.min(2,devicePixelRatio||1);
+ const fit=()=>{W=c.clientWidth;H=c.clientHeight;c.width=W*dpr;c.height=H*dpr;x.setTransform(dpr,0,0,dpr,0,0)};fit();new ResizeObserver(fit).observe(c);
+ function spawn(){const sp=.4+.6*lvl;for(let j=0;j<jets;j++){if(Math.random()>lvl*1.15)continue;const bx=W*(.1+.8*j/(jets-1));for(let k=0;k<2;k++)P.push({x:bx+(Math.random()-.5)*W*.03,y:H*base,vx:(Math.random()-.5)*.25,vy:-(.8+Math.random()*1.2)*H/100*sp,life:0,max:(30+Math.random()*30)*(.45+.55*lvl),r:W*(.018+Math.random()*.02)*(.6+.4*lvl)})}}
+ function frame(ts){lvl+=(tgt-lvl)*.012;if(W>0){x.globalCompositeOperation='source-over';x.fillStyle='rgba(5,7,10,.35)';x.fillRect(0,0,W,H);
+  x.globalCompositeOperation='lighter';spawn();const sway=Math.sin(ts/700)*.18;
+  for(let i=P.length-1;i>=0;i--){const p=P[i];p.life++;p.x+=p.vx+sway*Math.sin(p.life/6);p.y+=p.vy;p.vy*=.985;const k=p.life/p.max;if(k>=1){P.splice(i,1);continue}
+   let col;if(k<.28)col=`rgba(${40+k*160|0},${110+k*160|0},255,${.3*(1-k)})`;else if(k<.6)col=`rgba(255,${190-(k-.28)*250|0},${90-(k-.28)*200|0},${.5*(1-k)})`;else col=`rgba(255,${110-(k-.6)*150|0},40,${.35*(1-k)})`;
+   const r=p.r*(1-k*.6);const g=x.createRadialGradient(p.x,p.y,0,p.x,p.y,r*2.2);g.addColorStop(0,col);g.addColorStop(1,'rgba(0,0,0,0)');x.fillStyle=g;x.beginPath();x.arc(p.x,p.y,r*2.2,0,7);x.fill()}
+  if(lvl>.3&&Math.random()<.08*lvl)P.push({x:W*(.2+Math.random()*.6),y:H*(base-.06),vx:(Math.random()-.5)*.6,vy:-H/45,life:0,max:30,r:W*.006})}
+  requestAnimationFrame(frame)}
+ if(!matchMedia('(prefers-reduced-motion: reduce)').matches)requestAnimationFrame(frame);else{c.style.background='radial-gradient(circle at 50% 85%,#5cc8f2,#ff8a3d 40%,transparent 70%)'}
+ return {set:v=>{tgt=v},get:()=>lvl,spark:()=>{for(let n=0;n<14;n++)P.push({x:W*(.3+Math.random()*.4),y:H*base,vx:(Math.random()-.5)*2,vy:-H/30*Math.random(),life:0,max:14,r:W*.01})}};
+}
+const HF=gasFire(fireEl,9,.86);fireEl.classList.add('on');
+function heroSet(on){heroOn=on;const b=$('#heroPow');b.classList.toggle('on',on);b.setAttribute('aria-label',on?'Выключить котёл':'Включить котёл');b.querySelector('span').textContent=on?'Выключить':'Включить';
+  if(on){heroIgn=0;disp.textContent='···';disp.setAttribute('fill','#FFB547')}else{HF.set(0);disp.textContent='OFF';disp.setAttribute('fill','#7C8494');document.querySelectorAll('.boiler-box .flow').forEach(f=>f.classList.remove('on'));document.querySelector('.glow').classList.remove('on')}}
+$('#heroPow').onclick=()=>heroSet(!heroOn);
+setTimeout(()=>{if(heroOn&&heroIgn<1.5){disp.textContent='···';disp.setAttribute('fill','#FFB547')}},1200);
+setInterval(()=>{if(heroOn){heroIgn+=.25;
+   if(heroIgn===1.25){HF.spark()}
+   if(heroIgn>=1.5){const lvl=Math.min(1,.2+(heroIgn-1.5)*.1);HF.set(heroT>=23?.55:lvl);document.querySelector('.glow').classList.add('on');document.querySelectorAll('.boiler-box .flow').forEach(f=>f.classList.add('on'));
+     if(heroIgn>=3&&heroT<23&&Math.random()<.4)heroT++;if(heroT>=23&&Math.random()<.06)heroT=22+Math.round(Math.random()*2)}}
+  else{if(heroT>15&&Math.random()<.22)heroT--}
+  $('#temp').textContent=heroT+'°';$('#temp').style.color=heroT>19?'#FFB547':heroT<17?'#5CC8F2':'';
+  if(heroOn&&heroIgn>=1.5){disp.textContent=heroT+'°';disp.setAttribute('fill',heroT>19?'#FFB547':'#5CC8F2')}
+  $('#badgeErr').innerHTML=heroOn?(heroIgn<1.5?'Розжиг горелки <b style="color:var(--flame2)">…</b><br><span style="color:var(--mut)">Газ подан, искра</span>':heroT<23?'Пламя разгорается <b>🔥</b><br><span style="color:var(--mut)">Дом прогревается</span>':'Котёл снова греет <b>✓</b><br><span style="color:var(--mut)">Работает в штатном режиме</span>'):'Котёл выключен<br><span style="color:var(--mut)">Дом остывает</span>';
+},500);
+
+
+/* появление при скролле */
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+/* ===== Калькулятор ===== */
+const fmt=n=>Math.round(n).toLocaleString('ru-RU');
+function calc(){
+  const g=k=>document.querySelector('[data-g="'+k+'"] .on');
+  const p=g('prob'),ty=g('type'),br=g('brand'),wh=g('when');
+  const base=+p.dataset.p*+ty.dataset.k*+br.dataset.k+ +wh.dataset.a;
+  const lo=Math.round(base/100)*100;
+  const pe=$('#price');pe.innerHTML='от <span>'+fmt(lo)+'</span> ₽';pe.classList.remove('bump');void pe.offsetWidth;pe.classList.add('bump');
+  $('#plist').innerHTML=['Проблема: '+p.dataset.v,'Котёл: '+ty.dataset.v+', '+br.dataset.v,'Выезд: '+wh.dataset.v,'Диагностика входит в ремонт'].map(x=>'<li>'+x+'</li>').join('');
+  $('#calcSend').href=waUrl('Здравствуйте! Заявка с сайта:\n• '+p.dataset.v+'\n• Котёл: '+ty.dataset.v+', '+br.dataset.v+'\n• Когда: '+wh.dataset.v+'\n• Расчёт на сайте: от '+fmt(lo)+' ₽');
+}
+document.querySelectorAll('[data-g]').forEach(gr=>gr.addEventListener('click',e=>{const b=e.target.closest('.opt');if(!b)return;gr.querySelectorAll('.opt').forEach(x=>x.classList.remove('on'));b.classList.add('on');calc()}));
+$('#calcSend').target='_blank';calc();
+
+/* ===== Коды ошибок ===== */
+const ERR={
+ Navien:{'01':['Перегрев теплообменника','Мало воды в системе или не работает насос.','mid','Проверьте давление (1–2 бар). Если в норме, нужен мастер.'],'02':['Нет циркуляции / мало воды','Низкое давление, воздух в системе или засор фильтра.','lo','Подпитайте систему до 1,5 бар. Не помогло, вызывайте мастера.'],'03':['Нет пламени','Нет газа, проблема с розжигом или датчиком пламени.','mid','Проверьте, открыт ли газовый кран. Дальше нужен мастер.'],'10':['Проблема с дымоходом','Засор дымохода, ветер или неисправен вентилятор.','hi','Опасно для здоровья. Выключите котёл и вызовите мастера.']},
+ Baxi:{'E10':['Низкое давление воды','Давление ниже нормы, возможна утечка.','lo','Подпитайте систему до 1–1,5 бар.'],'E01':['Нет пламени','Нет газа или проблема с розжигом.','mid','Проверьте газовый кран, перезапустите котёл.'],'E25':['Перегрев / нет циркуляции','Насос не качает или засор теплообменника.','mid','Нужна диагностика насоса и чистка.'],'E03':['Ошибка тяги','Проблема с дымоходом или вентилятором.','hi','Выключите котёл, нужен мастер.']},
+ Ariston:{'501':['Нет пламени','Нет газа, электрод розжига или плата.','mid','Проверьте газ. Дальше мастер.'],'108':['Низкое давление','Давление в системе ниже 0,5 бар.','lo','Подпитайте систему.'],'104':['Нет циркуляции','Воздух, насос или засор.','mid','Нужна диагностика.'],'610':['Ошибка тяги / дымохода','Проблема с отводом газов.','hi','Опасно. Выключите котёл.']},
+ Vaillant:{'F28':['Нет розжига','Нет газа или неисправен блок розжига.','mid','Проверьте газ и перезапустите.'],'F22':['Мало воды','Низкое давление в системе.','lo','Подпитайте до 1,2–1,5 бар.'],'F75':['Насос / датчик давления','Неисправность насоса или датчика.','mid','Нужна диагностика.'],'F33':['Ошибка тяги','Не работает вентилятор или прессостат.','hi','Выключите котёл, вызовите мастера.']},
+ Bosch:{'EA':['Нет пламени','Нет газа или проблема с электродом.','mid','Проверьте газовый кран.'],'CE':['Низкое давление','Давление ниже нормы.','lo','Подпитайте систему.'],'E9':['Перегрев','Нет циркуляции, насос или засор.','mid','Нужна диагностика.'],'A7':['Датчик горячей воды','Неисправен датчик ГВС.','lo','Замена датчика, недорогой ремонт.']}
+};
+const LV={lo:['Можно попробовать самому','lo'],mid:['Лучше вызвать мастера','mid'],hi:['Срочно: опасно для здоровья','hi']};
+function showErr(code){
+  const br=$('#eBrand').value,c=(code||$('#eCode').value).trim().toUpperCase();
+  const box=$('#eRes');
+  if(!c){box.innerHTML='<div class="code">— —</div><h3>Введите код с дисплея</h3><p>Или нажмите на популярный код слева.</p>';return}
+  const d=ERR[br][c]||ERR[br][c.replace(/^E/,'')]||ERR[br]['E'+c];
+  if(!d){box.innerHTML='<div class="code">'+c.replace(/</g,'')+'</div><h3>Этот код лучше уточнить у мастера</h3><p>Пришлите фото дисплея в WhatsApp, расшифруем и подскажем цену.</p><a class="btn wa" target="_blank" rel="noopener" href="'+waUrl('Здравствуйте! На котле '+br+' ошибка '+c+'. Что делать?')+'">Спросить у мастера</a>';return}
+  box.innerHTML='<div class="code">'+c+'</div><h3>'+d[0]+'</h3><span class="lvl '+LV[d[2]][1]+'">'+LV[d[2]][0]+'</span><p><b style="color:var(--ink)">Почему:</b> '+d[1]+'<br><b style="color:var(--ink)">Что сделать:</b> '+d[3]+'</p><a class="btn wa" target="_blank" rel="noopener" href="'+waUrl('Здравствуйте! На котле '+br+' ошибка '+c+' ('+d[0]+'). Нужен мастер.')+'">Вызвать мастера с этой ошибкой</a>';
+}
+function chipsFor(){const br=$('#eBrand').value;$('#eChips').innerHTML='<span style="color:var(--dim);font-size:13px;width:100%">Частые коды '+br+':</span>'+Object.keys(ERR[br]).map(k=>'<button type="button" data-c="'+k+'">'+k+'</button>').join('')}
+$('#eBrand').onchange=()=>{chipsFor();showErr()};$('#eCode').oninput=()=>showErr();
+$('#eChips').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(b){$('#eCode').value=b.dataset.c;showErr(b.dataset.c)}});
+chipsFor();showErr('02');$('#eCode').value='02';
+
+/* ===== Интерактивная проверка котла ===== */
+const CF=gasFire($('#fire2'),7,.82);
+(()=>{const bx=$('#bx'),tip=$('#tip'),sc=$('#stepc');
+ const SPOT={
+  disp:['Дисплей на панели','Внизу котла: температура, значок пламени и коды ошибок. Горит код, например E1 или 02? Это первая подсказка, что сломалось.'],
+  mano:['Манометр давления','Круглый прибор на панели. Норма 1–2 бар, стрелка в зелёной зоне. Ниже 0,8 котёл может не запуститься. Поднять давление можно краном подпитки внизу.'],
+  flame:['Горелка внутри','Снаружи пламени не видно, камера закрыта. Работает ли горелка, показывает значок пламени на дисплее. Нажмите «Заглянуть внутрь», чтобы увидеть.'],
+  flameIn:['Горелка','Синие язычки газового пламени нагревают теплообменник над ними. Пламя рваное, жёлтое или гаснет? Нужна чистка горелки или настройка газа.'],
+  fan:['Вентилятор','Втягивает воздух с улицы и выгоняет дым в дымоход. Если гудит или не крутится, котёл выдаёт ошибку тяги.'],
+  exch:['Теплообменник','Медные трубки над пламенем: тут нагревается вода. Со временем зарастает накипью, котёл шумит и хуже греет. Помогает чистка.'],
+  pump:['Насос','Гоняет горячую воду по батареям. Если гудит или не крутится, батареи остаются холодными, а котёл перегревается.'],
+  gas:['Газовый кран','Ручка вдоль трубы значит открыт, поперёк значит закрыт. Нажмите ещё раз, чтобы открыть или закрыть.'],
+  makeup:['Кран подпитки','Поднимает давление: откройте, дождитесь 1,5 бар на манометре и закройте. Нажмите, чтобы подпитать.'],
+  pipes:['Трубы снизу','Слева направо: подача в отопление, горячая вода, газ, холодная вода, обратка. Проверьте, нет ли капель на соединениях.'],
+  safety:['Клапан безопасности','Сбрасывает воду, если давление выше 3 бар. Капает из него постоянно? Давление слишком высокое или клапан износился.'],
+  chimney:['Дымоход и забор воздуха','Труба «труба в трубе»: по внешней котёл берёт воздух с улицы, по внутренней выводит дым. Зимой может обмёрзнуть, тогда ошибка тяги.'],
+  radiator:['Радиатор','Когда котёл работает, батареи тёплые. Верх холодный, а низ тёплый? В батарее воздух, спустите его краном Маевского.'],
+  power:['Питание 220 В','Без света котёл не работает, даже если газ есть. Проверьте розетку и автомат. При скачках напряжения нужен стабилизатор. Нажмите, чтобы отключить.'],
+  body:['Кнопки на панели','Перезапуск: выключите котёл на 30 секунд и включите снова. Часто помогает после сбоя.']};
+ const BASE={xray:false,flame:true,code:'',valve:0,make:0,cls:'',power:true,gasOpen:true,pBase:1.2,leak:false,chim:false,latch:'',vent:0};
+ const st={...BASE,T:58,ign:1};
+ const P=()=>st.pBase+Math.max(0,st.T-20)*.009;
+ const fault=()=>st.latch||(!st.gasOpen?'E3':P()<.6?'E2':st.chim?'E5':'');
+ function warn(t,m,l){const w=$('#warn');w.className='warn on '+(l||'');w.innerHTML='<i>'+(l==='danger'?'🚨':l==='warnl'?'⚠️':'ℹ️')+'</i><div><b>'+t+'</b><p>'+m+'</p></div><button type="button" aria-label="Закрыть">✕</button>';clearTimeout(warn.t);warn.t=setTimeout(()=>w.classList.remove('on'),9000)}
+ $('#warn').addEventListener('click',e=>{if(e.target.closest('button'))$('#warn').classList.remove('on')});
+ function paint(){const lit=st.power&&st.gasOpen&&st.flame&&!fault();bx.className='bx reveal in '+st.cls+(lit?'':' off')+(st.xray?' xray':'')+(st.chim?' chim':'')+(st.vent>0?' vent':'');$('#xbtn').textContent=st.xray?'✕ Закрыть крышку':'👁 Заглянуть внутрь';
+  $('#cValve').style.transform='rotate('+(st.gasOpen?0:90)+'deg)';$('#cMake').style.transform='rotate('+st.make+'deg)';
+  $('#cPow').setAttribute('fill',st.power?'#3DD68C':'#FF5A5A');$('#cLed').setAttribute('fill',st.power?'#3DD68C':'#2a2f38')}
+ /* физика: розжиг, модуляция пламени, нагрев и остывание, давление растёт с температурой */
+ setInterval(()=>{const f=fault(),lit=st.power&&st.gasOpen&&st.flame&&!f,TGT=60;if(st.vent>0){st.vent--;if(!st.vent)paint()}
+  if(!lit&&st.ign>0&&st.power){paint()}
+  if(lit){if(st.ign<1){st.ign=Math.min(1,st.ign+.06);if(st.ign>.28&&st.ign<.35)CF.spark()}
+    if(st.ign>=.35){const need=Math.max(0,TGT-st.T);CF.set(Math.min(1,.3+need/18)*Math.min(1,(st.ign-.3)*2));st.T+=need>0?Math.min(.9,.15+need*.03):-.05}
+    else CF.set(0)}
+  else{st.ign=0;CF.set(0);st.T-=(st.T-18)*.012}
+  if(st.leak)st.pBase=Math.max(.3,st.pBase-.003);
+  const p=P();if(p>=3){st.pBase-=.45;st.vent=12;paint();warn('Сработал клапан безопасности','Давление дошло до 3 бар, и красный клапан сбросил лишнюю воду. Без этого клапана могло бы порвать теплообменник или трубы. Не переподпитывайте систему: норма 1–2 бар.','danger')}
+  if(f&&!bx.classList.contains('off'))paint();
+  $('#cNeedle').style.transform='rotate('+Math.max(-110,Math.min(110,(p-1.5)*65))+'deg)';
+  const d=$('#cDisp');if(!st.power)d.textContent='';else if(st.code||f){d.textContent=st.code||f;d.setAttribute('fill','#FF5A5A')}else if(lit&&st.ign<.35){d.textContent='···';d.setAttribute('fill','#FFB547')}else{d.textContent=Math.round(st.T)+'°';d.setAttribute('fill',lit?'#FFB547':'#5CC8F2')}
+  $('#radWarm').style.opacity=(Math.max(0,Math.min(1,(st.T-22)/38))*.45).toFixed(2);
+ },250);
+ function hi(spot){document.querySelectorAll('#bx .hs').forEach(h=>h.classList.toggle('act',h.dataset.spot===spot))}
+ /* подсказка ставится рядом с элементом, не перекрывая его */
+ function place(spot){if(innerWidth<900)return;const hs=document.querySelector('#bx .hs[data-spot="'+spot+'"]');if(!hs)return;const B=bx.getBoundingClientRect(),R=hs.getBoundingClientRect();
+  tip.style.left='0px';tip.style.top='0px';const tw=tip.offsetWidth,th=tip.offsetHeight,g=14,m=8;
+  const rr=e=>{const r=e.getBoundingClientRect();return{l:r.left-B.left,t:r.top-B.top,r:r.right-B.left,b:r.bottom-B.top}};
+  const S=rr(hs),obs=[...document.querySelectorAll('#bx .hs')].map(rr);
+  const cx=(S.l+S.r)/2,cy=(S.t+S.b)/2,cand=[];
+  for(const dy of [-.5,0,-1,.5,-.15]){cand.push([S.r+g,cy+th*dy-th/2+th/2*0]);cand.push([S.l-tw-g,cy+th*dy-th/2+th/2*0])}
+  for(const dx of [-.5,0,-1]){cand.push([cx+tw*dx,S.b+g]);cand.push([cx+tw*dx,S.t-th-g])}
+  cand.push([m,m+30],[B.width-tw-m,m+40],[m,B.height-th-m],[B.width-tw-m,B.height-th-m],[B.width-tw-m,(B.height-th)/2]);
+  const ov=(a,o)=>Math.max(0,Math.min(a.r,o.r)-Math.max(a.l,o.l))*Math.max(0,Math.min(a.b,o.b)-Math.max(a.t,o.t));
+  let best=null,bs=1e18;
+  for(let [x,y] of cand){x=Math.min(Math.max(m,x),B.width-tw-m);y=Math.min(Math.max(m,y),B.height-th-m);const a={l:x,t:y,r:x+tw,b:y+th};
+    let sc=ov(a,S)*50;for(const o of obs)sc+=ov(a,o)*25;sc+=Math.hypot(x+tw/2-cx,y+th/2-cy)*2;if(sc<bs){bs=sc;best=[x,y]}}
+  tip.style.left=best[0]+'px';tip.style.top=best[1]+'px'}
+ function showTip(spot){const d=(spot==='flame'&&st.xray)?SPOT.flameIn:SPOT[spot];if(!d)return;tip.innerHTML='<b>'+d[0]+'</b><p>'+d[1]+'</p>';tip.classList.add('on');hi(spot);place(spot)}
+ addEventListener('resize',()=>{const a=document.querySelector('#bx .hs.act');if(a&&tip.classList.contains('on'))place(a.dataset.spot)});
+ $('#xbtn').addEventListener('click',e=>{e.stopPropagation();st.xray=!st.xray;paint();if(st.xray)showTip('flame')});
+ bx.addEventListener('click',e=>{if(e.target.closest('#xbtn'))return;const h=e.target.closest('.hs');if(!h){tip.classList.remove('on');if(!cur)hi(null);return}
+  const sp=h.dataset.spot;if(['flame','fan','exch','pump'].includes(sp)&&!st.xray){st.xray=true;paint()}showTip(sp);
+  if(sp==='gas'){const wasLit=st.power&&st.gasOpen&&st.flame&&!fault();st.gasOpen=!st.gasOpen;
+    if(!st.gasOpen){if(wasLit)st.latch='E3';warn('Газ перекрыт','Пламя погасло, автоматика сразу закрыла газовый клапан и показала ошибку E3. Это безопасно: газ в камеру больше не идёт. Чтобы запустить снова, откройте кран и нажмите кнопки на панели (перезапуск).','warnl')}
+    else warn('Газ снова подан','Котёл стоит в ошибке E3 и ждёт перезапуска. Нажмите на кнопки панели, и начнётся розжиг.');paint()}
+  if(sp==='chimney'){st.chim=!st.chim;paint();if(st.chim)warn('Дымоход обмёрз или засорён','Дым не уходит, датчик тяги остановил котёл (ошибка E5). Без этой защиты угарный газ пошёл бы в дом, а это смертельно опасно. Проверьте трубу на улице. Нажмите на дымоход ещё раз, чтобы «очистить».','danger');else{warn('Дымоход чист','Тяга есть. Нажмите перезапуск на панели, котёл снова разожжётся.');st.latch=st.latch||'E5'}}
+  if(sp==='safety'){st.pBase=Math.max(.1,st.pBase-.5);st.vent=8;paint();setTimeout(()=>{if(P()<.6)warn('Мало воды в системе','Вы сбросили воду через клапан, давление упало ниже 0,6 бар. Котёл заблокировался (E2), чтобы не перегреться без воды. Подпитайте систему синим краном до 1,5 бар.','warnl');else warn('Клапан сбросил воду','Давление снизилось. Обычно клапан открывается сам, только если давление выше 3 бар.')},400)}
+  if(sp==='power'){st.power=!st.power;paint();if(!st.power)warn('Свет отключился','Горелка и насос встали, котёл начинает остывать. Если отключение надолго в мороз, вода в трубах может замёрзнуть. При частых скачках напряжения нужен стабилизатор.','warnl');else warn('Свет вернулся','Котёл сам проверит систему и начнёт розжиг. Следите за температурой на дисплее.')}
+  if(sp==='makeup'){st.make=90;paint();setTimeout(()=>{st.pBase+=.4;const p=P();if(p>2.4&&p<3)warn('Давление уже высокое','На манометре больше 2,4 бар. Закройте кран подпитки: если дойдёт до 3 бар, сработает клапан безопасности.','warnl');else if(p<=2.4)warn('Подпитка','Давление поднялось. Норма 1–2 бар, дальше закрывайте кран.')},300);setTimeout(()=>{st.make=0;paint()},1500)}
+  if(sp==='body'){st.ign=0;if(st.latch==='E3'&&st.gasOpen)st.latch='';if(st.latch==='E5'&&!st.chim)st.latch='';if(!fault())warn('Перезапуск','Котёл сбросил ошибку: продувка, искра, розжиг. Смотрите на пламя и температуру.');else warn('Перезапуск не помог','Причина ещё не устранена: '+({E3:'нет газа',E2:'мало воды',E5:'нет тяги'}[fault()]||'ошибка')+'. Сначала устраните её.','warnl')}});
+ const S={
+  noheat:{set:()=>{st.flame=false;st.code='E1';st.cls='blink';st.T=Math.min(st.T,26)},steps:[
+   ['power','Дисплей горит, свет в доме есть?','Если дисплей погас, проверьте розетку, вилку и автомат.',{no:['self','Нет питания','Без электричества котёл не запустится. Проверьте розетку, автомат и вилку.','power'],noAct:()=>{st.power=false}}],
+   ['gas','Газовый кран открыт?','Жёлтый кран на газовой трубе под котлом. Ручка должна стоять вдоль трубы.',{no:['self','Откройте газовый кран','Поверните ручку вдоль трубы и перезапустите котёл. Не заработал, нужен мастер.','gas'],noAct:()=>{st.gasOpen=false}}],
+   ['mano','Давление 1–2 бар?','Посмотрите на манометр: стрелка в зелёной зоне?',{no:['self','Подпитайте систему','Откройте синий кран подпитки внизу, дождитесь 1,5 бар и закройте. Котёл часто запускается сам.','makeup'],noAct:()=>{st.pBase=.45}}],
+   ['disp','На дисплее нет кода ошибки?','Если горит код, например E1, F28 или 02, это важная подсказка.',{no:['master','Горит код ошибки','Расшифруйте его в разделе «Коды ошибок» ниже или отправьте фото мастеру.','disp']}],
+   ['chimney','Дымоход снаружи не обмёрз и не засорён?','Посмотрите на трубу на улице: нет ли наледи или гнезда.',{no:['master','Проблема с дымоходом','Котёл не получает воздух или не выводит дым и блокируется. Наледь можно аккуратно сбить, остальное к мастеру.','chimney']}],
+   ['flame','При запуске появляется пламя?','Нажмите перезапуск и посмотрите в окошко: загорается ли синее пламя.',{no:['master','Не разжигается','Проблема с розжигом, электродом или датчиком пламени. Это работа для мастера.','flame']}]],
+   end:['master','Похоже на насос или трёхходовой клапан','Питание, газ, давление и тяга в норме, пламя горит, а тепла нет. Нужна диагностика мастера.']},
+  nohot:{set:()=>{},steps:[
+   ['radiator','Батареи при этом тёплые?','Потрогайте радиатор: отопление работает?',{no:['master','Не работает ни отопление, ни вода','Пройдите проверку «Не греет», это общая поломка.','radiator']}],
+   ['mano','Давление 1–2 бар?','Посмотрите на манометр.',{no:['self','Подпитайте систему','Доведите давление до 1,5 бар синим краном подпитки.','makeup'],noAct:()=>{st.pBase=.45}}],
+   ['pipes','Холодная вода в доме есть?','Если воды нет совсем, дело не в котле.',{no:['self','Дело не в котле','Нет холодной воды, значит котлу нечего греть. Дождитесь подачи воды.','pipes']}],
+   ['flame','Пламя загорается, когда открываете горячую воду?','Откройте кран горячей воды и посмотрите в окошко.',{no:['master','Котёл не видит, что открыли воду','Скорее всего, датчик протока. Недорогой ремонт, нужен мастер.','flame']}]],
+   end:['master','Похоже на трёхходовой клапан или теплообменник','Котёл греет батареи, но не воду. Нужна диагностика, обычно ремонт за один визит.']},
+  noise:{set:()=>{st.cls='noise'},steps:[
+   ['mano','Давление 1–2 бар?','Низкое давление и воздух в системе часто дают шум.',{no:['self','Подпитайте и спустите воздух','Доведите давление до 1,5 бар и спустите воздух из радиаторов краном Маевского.','makeup'],noAct:()=>{st.pBase=.5}}],
+   ['radiator','Батареи греются равномерно?','Верх и низ радиатора одинаково тёплые?',{no:['self','В системе воздух','Спустите воздух краном Маевского на радиаторе, обычно шум уходит.','radiator']}],
+   ['flame','Котёл чистили в последний год?','Накипь в теплообменнике даёт свист и стук.',{no:['master','Нужна чистка','Котёл давно не обслуживали: накипь мешает теплу и шумит. Чистка и ТО, от 3 000 ₽.','flame']}]],
+   end:['master','Причину лучше найти на месте','Давление в норме, котёл обслуживали, а шум есть. Возможно, изнашивается насос. Мастер послушает и найдёт причину.']},
+  leak:{set:()=>{st.cls='leak';st.leak=true;st.pBase=1},steps:[
+   ['pipes','Капает из соединений труб под котлом?','Посмотрите на гайки и соединения снизу.',{yes:['master','Течь в соединении','Подставьте ёмкость. Обычно это прокладки, быстрый ремонт. Лучше не тянуть.','pipes']}],
+   ['safety','Капает из красного клапана сбоку?','Это клапан безопасности с тонкой трубкой вниз.',{yes:['master','Срабатывает клапан безопасности','Давление слишком высокое или клапан износился. Нужен мастер.','safety']}],
+   ['mano','Давление падает само по себе?','Подпитали, а через день стрелка снова внизу?',{yes:['master','Скрытая утечка','Где-то уходит вода: теплообменник или радиаторы. Нужен мастер.','mano']}]],
+   end:['master','Течь нужно найти','Явной причины не видно, но вода уходит. Мастер найдёт место течи.']},
+ };
+ let cur=null,i=0,log=[];
+ const reset=()=>{const x=st.xray;Object.assign(st,BASE);st.xray=x};
+ function dots(n){return '<div class="dots">'+Array.from({length:n},(_,k)=>'<i class="'+(k<i?'done':k===i?'cur':'')+'"></i>').join('')+'</div>'}
+ function step(){const s=S[cur];if(i>=s.steps.length)return result(s.end);const [spot,q,hint]=s.steps[i];if(['flame','fan','exch','pump'].includes(spot)&&!st.xray){st.xray=true;paint()}
+  sc.innerHTML=dots(s.steps.length)+'<small>Шаг '+(i+1)+' из '+s.steps.length+'</small><h3>'+q+'</h3><p>'+hint+'</p><div class="yn"><button class="btn yes" data-a="yes">Да</button><button class="btn" data-a="no">Нет</button></div>';showTip(spot)}
+ function result(r,danger){const cls=danger?'danger':r[0];
+  const body='Здравствуйте! Проверил котёл на сайте.\nПроблема: '+($('#syms .on')?.textContent||'').replace(/^\S+\s?/,'')+'\n'+log.map(l=>'• '+l).join('\n')+'\nИтог: '+r[1];
+  sc.innerHTML='<div class="res '+cls+'"><b>'+(cls==='self'?'✅ Можно попробовать самому':cls==='danger'?'⚠️ Опасно':'🔧 Нужен мастер')+': '+r[1]+'</b><p>'+r[2]+'</p></div>'+(log.length?'<ul class="log">'+log.map(l=>'<li><span>•</span>'+l+'</li>').join('')+'</ul>':'')+
+   '<div class="yn">'+(danger?'<a class="btn fire" href="tel:104">Позвонить 104</a>':'<a class="btn wa" target="_blank" rel="noopener" href="'+waUrl(body)+'">Отправить мастеру результат</a>')+'<button class="btn" data-a="again">Проверить заново</button></div>';
+  if(r[3])showTip(r[3]);else{hi(null);tip.classList.remove('on')}}
+ $('#syms').addEventListener('click',e=>{const b=e.target.closest('.sym');if(!b)return;document.querySelectorAll('.sym').forEach(x=>x.classList.toggle('on',x===b));reset();
+  if(b.dataset.s==='gas'){cur=null;log=[];st.gasOpen=false;paint();return result(['danger','Не ремонтируйте котёл сейчас','Перекройте газовый кран, не включайте свет и электроприборы, откройте окна и выйдите. Звоните в газовую службу 104 или 112.','gas'],true)}
+  cur=b.dataset.s;i=0;log=[];S[cur].set();paint();step();if(innerWidth<900)sc.scrollIntoView({behavior:'smooth',block:'end'})});
+ sc.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b)return;const a=b.dataset.a;
+  if(a==='again'){document.querySelectorAll('.sym').forEach(x=>x.classList.remove('on'));cur=null;reset();paint();hi(null);tip.classList.remove('on');
+   sc.innerHTML='<small>Выберите вариант выше</small><h3>Проверка займёт меньше минуты</h3><p>Котёл будет подсвечивать, куда смотреть на каждом шаге.</p>';return}
+  const s=S[cur],rules=s.steps[i][3];log.push(s.steps[i][1].replace(/\?$/,'')+': '+(a==='yes'?'да':'нет'));
+  if(a==='no'&&rules.noAct){rules.noAct();paint()}
+  if(rules[a])return result(rules[a]);
+  i++;step()});
+ paint();
+})();
+
+/* ===== Услуги ===== */
+const SV=[['Диагностика','Находим причину поломки, называем цену до начала работ.','от 1 000 ₽'],['Ремонт котла','Платы, насосы, датчики, розжиг, теплообменник.','от 2 500 ₽'],['Чистка и ТО','Промывка теплообменника, проверка горелки и тяги.','от 3 000 ₽'],['Устранение ошибок','Расшифровка кода и ремонт по причине.','от 1 500 ₽'],['Замена запчастей','Ставим оригинальные и проверенные аналоги.','по запросу'],['Установка котла','Монтаж, подключение и запуск нового котла.','от 8 000 ₽']];
+const ic='<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FF8A3D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></svg>';
+$('#svc').innerHTML=SV.map(s=>'<div class="sc reveal"><div class="ic">'+ic+'</div><h3>'+s[0]+'</h3><p>'+s[1]+'</p><div class="pr">'+s[2]+'</div></div>').join('');
+document.querySelectorAll('#svc .reveal').forEach(el=>io.observe(el));
+document.querySelectorAll('.sc').forEach(c=>c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')}));
+
+/* ===== FAQ ===== */
+const FQ=[['Сколько стоит выезд мастера?','Выезд по городу бесплатный при ремонте. Диагностика от 1 000 ₽ и входит в стоимость ремонта.'],['Как быстро приедете?','Обычно в день обращения. В сезон лучше писать заранее, срочные вызовы стараемся брать в течение пары часов.'],['С какими марками работаете?','Navien, Baxi, Ariston, Vaillant, Bosch, Protherm, Buderus и другие настенные и напольные котлы.'],['Даёте гарантию?','Да, на выполненную работу и установленные запчасти.'],['Есть запчасти в наличии?','Ходовые запчасти мастер возит с собой. Редкие заказываем, обычно 1–3 дня.'],['Как оплатить?','Наличными или переводом после выполнения работ.']];
+$('#faqList').innerHTML=FQ.map(f=>'<details class="reveal"><summary>'+f[0]+'</summary><p>'+f[1]+'</p></details>').join('');
+document.querySelectorAll('#faqList .reveal').forEach(el=>io.observe(el));
+/* плавный аккордеон */
+document.querySelectorAll('.faq details').forEach(d=>{const sm=d.querySelector('summary'),c=d.querySelector('p');let busy=false;
+  sm.addEventListener('click',e=>{e.preventDefault();if(busy)return;busy=true;
+    if(d.open){const h=c.scrollHeight;const a=c.animate([{height:h+'px',opacity:1},{height:'0px',opacity:0,marginBottom:'0px'}],{duration:320,easing:'cubic-bezier(.4,0,.2,1)'});a.onfinish=()=>{d.open=false;busy=false}}
+    else{d.open=true;const h=c.scrollHeight;const a=c.animate([{height:'0px',opacity:0,transform:'translateY(-8px)'},{height:h+'px',opacity:1,transform:'none'}],{duration:380,easing:'cubic-bezier(.2,.8,.2,1)'});a.onfinish=()=>busy=false}})});
+
+/* ===== Помощник: заготовленные ответы по ключевым словам ===== */
+const R=[
+ [/^(ок|окей|ok|хорошо|понял|понятно|ясно|ага|угу|да|ладно|норм)[.!\s]*$/i,()=>['Отлично! Если появятся вопросы, я тут 🙂','Хорошо 👍 Пишите, если что.','Понял вас! Чем ещё помочь?']],
+ [/как (у тебя |ваши |у вас )?дела|как сам|как жизнь|как поживаете/i,()=>['Альхамдулиллях, всё хорошо! Сезон, мастер весь день на выездах, а я тут отвечаю, чтобы никто не ждал 🙂 А как ваш котёл, греет?','Альхамдулиллях, отлично, спасибо, что спросили! Работы много, зима 😄 Чем могу помочь с котлом?','Хорошо, альхамдулиллях! У вас как? Котёл не подводит?']],
+ [/газ(ом)? пахн|запах газа|пахнет газ|утечк[аи] газ/i,()=>'⚠️ Если пахнет газом: сразу перекройте газовый кран, не включайте свет и электроприборы, откройте окна и выйдите из помещения. Звоните в газовую службу 104 или 112. Это важнее любого ремонта. После проверки газовиками мастер приедет и посмотрит котёл.'],
+ [/(код|ошибк|error|горит)\s*[a-zа-я]?\s*\d{1,3}|^[eеfa]\s?\d{1,3}$|(navien|навьен|навиен|baxi|бакси|ariston|аристон|vaillant|вайлант|bosch|бош)\D{0,8}\d{1,3}/i,t=>{const m=t.match(/(?:^|[\s:№])([a-zA-ZеЕ]{0,2})\s?(\d{1,3})(?!\d)/);const c=m?(m[1]+m[2]).toUpperCase().replace('Е','E'):'';const bm={navien:'Navien',навьен:'Navien',навиен:'Navien',baxi:'Baxi',бакси:'Baxi',ariston:'Ariston',аристон:'Ariston',vaillant:'Vaillant',вайлант:'Vaillant',bosch:'Bosch',бош:'Bosch'};let pref=null;for(const k in bm)if(t.toLowerCase().includes(k))pref=bm[k];const order=pref?[pref,...Object.keys(ERR).filter(x=>x!==pref)]:Object.keys(ERR);for(const b of order){const d=ERR[b][c]||ERR[b][c.replace(/^E/,'')];if(d)return 'Ошибка '+c+' на '+b+': '+d[0].toLowerCase()+'.\nПричина: '+d[1]+'\nЧто сделать: '+d[3]+'\n\nНапишите марку котла, если у вас не '+b+', коды у марок разные.'}return 'Ошибку '+c+' лучше уточнить по марке. Какой у вас котёл: Navien, Baxi, Ariston, Vaillant, Bosch? Можно и фото дисплея в WhatsApp.'}],
+ [/ошибк|код|мигает|горит/i,()=>'Подскажите марку котла и код на дисплее, например «Navien 02» или «Baxi E10». Расшифрую и скажу, что делать. Ещё удобно: раздел «Коды ошибок» на сайте.'],
+ [/диагност/i,()=>'Диагностика стоит от '+CFG.diag.toLocaleString('ru-RU')+' ₽, а если делаем ремонт, она входит в его стоимость. Мастер находит причину и называет цену до начала работ.'],
+ [/чист|обслуж|то\b|профилакт|промыв/i,()=>'Чистку и обслуживание лучше делать раз в год, перед сезоном. Котёл меньше расходует газ и реже ломается. Стоимость от 3 000 ₽. Подобрать удобный день?'],
+ [/установ|поставить котел|поставить котёл|новый котел|новый котёл|монтаж|замен(а|ить) котл/i,()=>'Устанавливаем и подключаем новые котлы, от 8 000 ₽ за монтаж. Поможем подобрать модель под площадь дома. Какая у вас площадь и сколько точек горячей воды?'],
+ [/(сколько|цен|стоит|стоимост|прайс|почем|по чём)/i,()=>'Примерные цены:\n• диагностика от 1 000 ₽\n• ремонт от 2 500 ₽\n• чистка и ТО от 3 000 ₽\n• установка котла от 8 000 ₽\nТочнее посчитает калькулятор на сайте, а мастер назовёт точную цену после диагностики. Что у вас случилось?'],
+ [/не гре|холодн|не включ|не запуск|не работ|потух|гаснет|тухнет/i,()=>['Ох, зимой без тепла тяжело, понимаю 😔 Проверьте быстро три вещи: открыт ли газовый кран, давление на манометре (норма 1–2 бар) и есть ли код на дисплее. Если всё в норме, а котёл не греет, нужен мастер. Записать вас на сегодня?','Давайте разберёмся! Сначала гляньте: газовый кран открыт? Давление на манометре 1–2 бар? Есть код на дисплее? Напишите, что видите, и я подскажу дальше.']],
+ [/горяч(ая|ей) вод|нет воды|гвс|в кране холодн/i,()=>'Если отопление работает, а горячей воды нет, чаще всего виноват датчик протока или трёхходовой клапан. Это обычный ремонт, от 2 000 ₽. Какая марка котла?'],
+ [/шум|стуч|гуд|свист|трещ|щелк|щёлк/i,()=>'Шум и стук обычно бывают из-за накипи в теплообменнике, воздуха в системе или износа насоса. Помогает чистка, от 3 000 ₽. Давно делали обслуживание?'],
+ [/теч|капает|протека|лужа|мокр/i,()=>'Если течёт, перекройте воду на подпитку и поставьте ёмкость. Причина бывает в прокладках, теплообменнике или предохранительном клапане. Лучше не тянуть, может упасть давление. Записать мастера?'],
+ [/давлен|манометр|бар/i,()=>'Нормальное давление в системе 1–2 бар. Если ниже 0,8, подпитайте систему краном подпитки. Если давление постоянно падает, где-то утечка, нужен мастер.'],
+ [/(navien|навьен|навиен)/i,()=>'Navien знаем хорошо, это самые частые котлы у нас. Что случилось или какой код на дисплее?'],
+ [/(baxi|бакси|ariston|аристон|vaillant|вайлант|bosch|бош|protherm|протерм|buderus|будерус)/i,t=>'С этой маркой работаем. Опишите проблему или пришлите код ошибки, подскажу.'],
+ [/запчаст|детал|плат|насос|датчик|электрод|теплообменник/i,()=>'Ходовые запчасти мастер возит с собой: датчики, электроды, насосы. Редкие заказываем, обычно 1–3 дня. Какая модель котла?'],
+ [/выезд|приед|когда|сегодня|завтра|срочно|быстро/i,()=>'Обычно приезжаем в день обращения, срочные вызовы берём в течение пары часов. Выезд по городу бесплатный при ремонте. Напишите адрес или район, и я передам мастеру.'],
+ [/район|адрес|где вы|куда|каспийск|махачкал|пригород|город/i,()=>'Мы в Махачкале, '+CFG.addr+'. Выезжаем: '+CFG.area+'. Какой у вас район?'],
+ [/гарант/i,()=>'Да, даём гарантию на выполненную работу и установленные запчасти. Если что-то не так, приедем и исправим.'],
+ [/оплат|налич|перевод|карт/i,()=>'Оплата после выполнения работ: наличными или переводом. Предоплата не нужна.'],
+ [/график|время работы|во сколько|до скольки|выходн|работаете/i,()=>'Принимаем заявки каждый день. В сезон мастер работает с утра до вечера, срочные вызовы стараемся брать и вечером.'],
+ [/телефон|номер|позвон|связ/i,()=>'Телефон мастера: '+CFG.phone+'. Удобнее всего написать в WhatsApp, кнопка внизу справа. Или оставьте заявку здесь.'],
+ [/(записа|запиш|вызвать|вызов|заявк|мастера надо|нужен мастер|хочу)/i,()=>'Отлично! Напишите, пожалуйста, одним сообщением: марку котла, что случилось и ваш район. Я соберу заявку и отправлю мастеру в WhatsApp.',()=>{mode='lead'}],
+ [/спасиб|благодар|рахмат|баркалла|джазак/i,()=>['Пожалуйста! Пишите в любое время. Тёплого дома! 🔥','Ва ийякум! Обращайтесь, если что 🙏','Не за что! Пусть котёл греет без перебоев 🔥']],
+ [/пока|до свидан|всего добр/i,()=>'Всего доброго! Пусть котёл работает без поломок 🙏'],
+ [/(ты|вы) (бот|робот|человек|ии|нейросет)|кто ты|кто вы/i,()=>'Я демо-помощник сайта мастерской. Отвечаю на частые вопросы сразу, а сложные передаю мастеру. В боевой версии ответы и цены настроим под вашу мастерскую.'],
+ [/дорого|дешевл|скидк/i,()=>'Понимаю. Мастер всегда называет цену до начала работ, без сюрпризов. А плановая чистка раз в год помогает избежать дорогих поломок. Посчитать вашу ситуацию в калькуляторе?']
+];
+let mode='',started=false;
+const pick=a=>Array.isArray(a)?a[Math.floor(Math.random()*a.length)]:a;
+/* приветствие на приветствие — помощник молчит и ждёт вопроса */
+const norm=t=>t.toLowerCase().replace(/ё/g,'е').replace(/[^a-zа-я0-9\s]/g,' ').replace(/\s+/g,' ').trim();
+const GW=new Set('ва уа wa va ва-алейкум алейкум алейкуму алайкум алейкюм aleykum alaykum alaikum alaykumu ас as ass ассалам ассаламу ассаляму асалам салям салам саляму саламу салямалейкум саламалейкум salam salamu salaam selam селям рахматуллахи рахматуллах рахмату rahmatullahi rahmatullah баракятух баракатух баракату barakatuh привет приветствую здравствуйте здравствуй здрасте добрый доброе доброго день утро вечер дня вечера утра хай hello hi брат братан брат уважаемый уважаемая и вам тоже взаимно'.split(' '));
+const isGreetOnly=t=>{const w=norm(t).split(' ').filter(Boolean);return w.length>0&&w.every(x=>GW.has(x))};
+const msgs=$('#msgs');
+function add(t,who){const d=document.createElement('div');d.className='m '+who;d.textContent=t;msgs.appendChild(d);msgs.scrollTop=msgs.scrollHeight;return d}
+function bot(t,delay){const ty=document.createElement('div');ty.className='m bot typing';ty.innerHTML='<i></i><i></i><i></i>';msgs.appendChild(ty);msgs.scrollTop=msgs.scrollHeight;
+  setTimeout(()=>{ty.remove();add(t,'bot')},delay??Math.min(1600,500+t.length*8))}
+function reply(t){
+  if(isGreetOnly(t))return;
+  if(mode==='lead'&&t.length>8){mode='';const link=waUrl('Здравствуйте! Заявка через помощника на сайте:\n'+t);bot('Спасибо! Заявку собрал ✅\n«'+t+'»\nНажмите, чтобы отправить её мастеру в WhatsApp:');setTimeout(()=>{const d=add('','bot');d.innerHTML='<a href="'+link+'" target="_blank" rel="noopener">📲 Отправить заявку мастеру</a>'},1700);return}
+  for(const [re,fn,after] of R){if(re.test(t)){bot(pick(fn(t)));after&&after();return}}
+  bot(pick(['Хороший вопрос! Тут лучше ответит сам мастер. Передать ему ваш вопрос в WhatsApp? Или выберите тему ниже 👇','Хм, это уточню у мастера 🙂 Могу сразу передать ему ваш вопрос. Или спросите про цены, ошибки, выезд.','Понял вас! Чтобы не ошибиться, лучше спросить мастера напрямую, кнопка WhatsApp справа внизу. А по ценам и ошибкам подскажу сам.']));
+}
+const QR=['Сколько стоит ремонт?','Котёл не греет','Ошибка 02 на Navien','Когда приедете?','Даёте гарантию?','Записаться на ремонт','Пахнет газом'];
+$('#qr').innerHTML=QR.map(q=>'<button type="button">'+q+'</button>').join('');
+$('#qr').addEventListener('click',e=>{const b=e.target.closest('button');if(b)send(b.textContent)});
+function send(t){t=t.trim();if(!t)return;add(t,'me');$('#chIn').value='';reply(t)}
+$('#chF').addEventListener('submit',e=>{e.preventDefault();send($('#chIn').value)});
+function openChat(){$('#chat').classList.add('on');$('#hint').style.display='none';if(!started){started=true;bot('Ассаламу алейкум! 👋 Я помощник мастерской по ремонту котлов в Махачкале.\nПодскажу цену, расшифрую код ошибки или запишу на выезд. Что случилось?',700)}setTimeout(()=>$('#chIn').focus(),300)}
+document.querySelectorAll('[data-open-chat]').forEach(b=>b.addEventListener('click',()=>{if($('#chat').classList.contains('on')&&b.id==='fab'){$('#chat').classList.remove('on')}else openChat()}));
+$('#chX').onclick=()=>$('#chat').classList.remove('on');
+setTimeout(()=>{if(!started)$('#hint').style.display='block'},4000);$('#hint').style.display='none';
+$('#hint').onclick=openChat;
+
+/* cookie */
+$('#ckOk').onclick=()=>$('#ck').remove();
+}
+</script>
+</body>
+</html>
