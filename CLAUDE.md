@@ -47,3 +47,4 @@ configs/      конфиги демо (без личных данных лидо
 - Помощник честно говорит, что он помощник сайта (не ИИ и не человек), на приветствие отвечает приветствием, чего не знает, не выдумывает.
 - Богатые hover, плавные аккордеоны, `prefers-reduced-motion`, mobile-first, ничего не вылезает на 320 px.
 - Никаких выдуманных отзывов и цифр: места под реальные отзывы.
+- **Превью ссылки (обязательно, решение Заура 07.12):** в `<head>` теги `og:title`, `og:description`, `og:type`, `og:site_name`, `og:image` (+ `og:image:width` 1200, `og:image:height` 630, `twitter:card` = `summary_large_image`). Картинка `<папка>/og.jpg` 1200×630: первый экран демо без cookie-плашки и плавающих кнопок, делается командой `python3 .github/tools/og-shot.py <папка>`. В `og:image` только полный адрес: демо для РФ → `https://tamam-demos.website.yandexcloud.net/<папка>/og.jpg`, для Азербайджана → `https://tamam-demos.tamam.workers.dev/<папка>/og.jpg`. Без этого демо не сдаётся.
