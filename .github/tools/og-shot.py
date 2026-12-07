@@ -12,7 +12,7 @@ async def main():
             await pg.goto(f'file://{root}/{d}/index.html')
             await pg.wait_for_timeout(3500)
             # hide cookie bars / floating widgets
-            await pg.add_style_tag(content='#ck,.ck,.fab,[class*=cookie],[id*=cookie]{display:none!important}')
+            await pg.add_style_tag(content='#ck,.ck,.fab,.dock,.studio,.nudge,.scroll,[class*=cookie],[id*=cookie]{display:none!important}')
             await pg.wait_for_timeout(300)
             await pg.screenshot(path=f'{root}/{d}/og.jpg', type='jpeg', quality=82)
             await pg.close()
