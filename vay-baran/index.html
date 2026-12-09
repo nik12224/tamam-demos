@@ -109,12 +109,12 @@ header.open .burger span:nth-child(1){transform:translateY(7px) rotate(45deg)}he
 <main id="top">
 <style>
 .hero{position:relative;display:flex;align-items:center;overflow:hidden;padding:clamp(28px,5vw,64px) 0 78px}
-.hph{position:absolute;inset:0 0 0 38%;background:#0b0c0a url("https://images.unsplash.com/photo-1611968712322-0c6f98958d81?w=1400&q=72&auto=format") center 30%/cover no-repeat;will-change:transform}
+.hph{position:absolute;inset:0 0 0 38%;background:#0b0c0a url("hero-vb.jpg") 50% 28%/cover no-repeat;will-change:transform}
 .hph::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--bg) 0%,rgba(var(--bgr),.75) 22%,rgba(var(--bgr),.1) 55%,rgba(var(--bgr),.3) 100%),linear-gradient(0deg,var(--bg) 0%,transparent 30%)}
 .glow{position:absolute;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(198,244,50,.22),transparent 65%);left:-120px;top:-80px;pointer-events:none;animation:glw 9s ease-in-out infinite}
 @keyframes glw{50%{transform:translate(60px,40px) scale(1.1)}}
 .hero .w{position:relative;z-index:2}
-html[data-theme=light] .hph{background-color:var(--bg2);background-image:url("https://images.unsplash.com/photo-1554755209-85e44182e019?w=1400&q=72&auto=format");background-position:center 60%}
+html[data-theme=light] .hph{background-color:var(--bg2)}
 html[data-theme=light] .blob,html[data-theme=light] .sum::before,html[data-theme=light] .igc::after{display:none}
 html[data-theme=light] .btn-l{box-shadow:0 12px 28px -14px rgba(80,110,0,.45)}
 html[data-theme=light] .kick::before{box-shadow:none}
@@ -134,10 +134,10 @@ html[data-theme=light] .kick::before{box-shadow:none}
 .tick div{display:flex;gap:40px;padding:13px 0;width:max-content;animation:mq 30s linear infinite;font:800 15px var(--disp);letter-spacing:.06em;white-space:nowrap}
 .tick i{font-style:normal;opacity:.55}
 @keyframes mq{to{transform:translateX(-50%)}}
-@media (max-width:760px){.hph{inset:0;opacity:.55}.hph::before{background:linear-gradient(0deg,var(--bg) 0%,rgba(var(--bgr),.55) 60%,rgba(var(--bgr),.8) 100%)}.hcta .btn{flex:1 1 100%}}
+@media (max-width:760px){.hph{inset:0;opacity:1;background-position:58% 0;background-size:auto 72%}.hph::before{background:linear-gradient(0deg,var(--bg) 22%,rgba(var(--bgr),.88) 45%,rgba(var(--bgr),.68) 70%,rgba(var(--bgr),.55) 100%)}.hero h1,.hero p{text-shadow:0 1px 14px rgba(var(--bgr),.9)}.hero p{color:#e4e7dc}html[data-theme=light] .hero p{color:#22261d}html[data-theme=light] .hero h1 em,html[data-theme=light] .hero h1 .lt{color:#3a5a00}.hcta .btn{flex:1 1 100%}}
 </style>
 <section class="hero">
-  <div class="hph" id="hph" role="img" aria-label="Фото барана на тёмном фоне"></div>
+  <div class="hph" id="hph" role="img" aria-label="Команда Vay Baran"></div>
   <div class="w">
     <span class="kick rv">Онлайн-сервис · акика · курбан · садака</span>
     <h1><span class="ln"><span>Акика по Сунне.</span></span><span class="ln"><span class="lime">Всё делаем</span></span><span class="ln"><span>за вас.</span></span></h1>
