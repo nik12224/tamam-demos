@@ -1,0 +1,1089 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Джага · Экскурсии по Дагестану из Махачкалы</title>
+<meta name="claude:search" content="Демо-сайт турфирмы с экскурсиями по Дагестану: маршруты карточками, запись на экскурсию в WhatsApp, чек-лист вещей, отзывы и помощник. Светлая страница с иллюстрацией гор и каньона в бирюзовых тонах. Лендинг туроператора.">
+<meta name="description" content="Сулакский каньон, Сарыкум, Дербент, Хунзах, Гамсутль, Хучни и другие маршруты. Экскурсии по Дагестану с гидом. Запись в WhatsApp.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#177e78">
+<meta property="og:title" content="Джага · Экскурсии по Дагестану">
+<meta property="og:description" content="Сулакский каньон, Дербент, Хунзах, Гамсутль и ещё 6 маршрутов. Выберите экскурсию и запишитесь в WhatsApp за минуту.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tamam">
+<meta property="og:image" content="https://tamam-demos.website.yandexcloud.net/dzhaga/og.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --teal:#177e78;--teal2:#1f9d93;--teal3:#5fcfc4;--tl:#e2f4f2;--ink:#1b2228;--ink2:#48535c;--mute:#7b858e;
+  --sand:#f6f1e8;--paper:#fffdf9;--line:#e5ded2;--moss:#5b7a34;--gold:#c9a45c;--coral:#ef7b5a;--wa:#25d366;--err:#d64545;
+  --r:22px;--sh:0 12px 32px rgba(20,40,55,.08);--sh2:0 26px 70px rgba(20,60,80,.2);
+  --ease:cubic-bezier(.22,.9,.24,1);--spring:cubic-bezier(.34,1.56,.64,1);
+  --serif:'Cormorant Garamond',Georgia,serif;--sans:'Manrope',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+html{background:var(--paper)}
+body{font:400 16.5px/1.6 var(--sans);color:var(--ink);background:transparent;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+.w{width:min(1180px,100% - 32px);margin:0 auto}
+.sec{padding:90px 0;position:relative;background:var(--paper)}
+.alt{background:var(--sand)}
+.kick{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--teal)}
+.kick::before{content:"";width:22px;height:2px;background:currentColor;border-radius:2px}
+h1,h2,h3{font-family:var(--serif);font-weight:700;line-height:1.06}
+h2{font-size:clamp(34px,5vw,54px);margin:12px 0 14px}
+.lead{color:var(--ink2);font-size:17.5px;max-width:640px}
+.btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;cursor:pointer;font-weight:700;font-size:15.5px;border-radius:999px;padding:16px 26px;transition:transform .35s var(--spring),box-shadow .35s,background .3s,color .3s,border-color .3s;isolation:isolate;text-align:center}
+.btn::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.5),transparent);transform:skewX(-20deg);transition:left .7s var(--ease);z-index:-1}
+.btn:hover::after{left:120%}
+.btn:hover{transform:translateY(-3px) scale(1.02)}
+.btn:active{transform:scale(.97)}
+.btn-p{background:linear-gradient(135deg,var(--teal2),var(--teal));color:#fff;box-shadow:0 14px 30px -12px rgba(31,111,143,.7)}
+.btn-wa{background:var(--wa);color:#05290f;box-shadow:0 14px 30px -12px rgba(37,211,102,.75)}
+.btn-g{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.btn-g:hover{border-color:var(--teal);color:var(--teal);box-shadow:var(--sh)}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.rv.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
+@keyframes pop{40%{transform:scale(1.1)}}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}}
+@keyframes shake{20%,60%{transform:translateX(-6px)}40%,80%{transform:translateX(6px)}}
+@keyframes floaty{50%{transform:translateY(-8px)}}
+#bgfix{position:fixed;inset:0;z-index:-1;overflow:hidden;background:linear-gradient(180deg,#5fa8d0 0%,#9fd0e6 34%,#e9e6d6 62%,#f6d6a8 100%)}
+#bgfix{contain:strict;transform:translateZ(0)}
+@media (hover:none),(pointer:coarse){
+ #bgfix .bl{will-change:auto}
+ #bgfix .cl1,#bgfix .cl2,#bgfix .cl3,#bgfix .shine{animation:none}
+ .glass{backdrop-filter:none;-webkit-backdrop-filter:none;background:rgba(255,253,249,.95)}
+ header.sc{backdrop-filter:none;-webkit-backdrop-filter:none;background:rgba(255,253,249,.97)}
+ .rov{backdrop-filter:none}
+ .hero h1 em{animation:none;background-position:0 0}
+ .rchip{animation:none}
+ .mbar i::after{animation:none}
+ .rv{transform:translateY(14px);transition-duration:.5s}
+}
+#bgfix .cl1{animation:cdr 120s linear infinite}#bgfix .cl2{animation:cdr 160s linear infinite reverse}#bgfix .cl3{animation:cdr 140s linear infinite}
+@keyframes cdr{from{transform:translateX(-120px)}to{transform:translateX(220px)}}
+#bgfix .s2{animation-delay:-2s}
+#bgfix .bl{position:absolute;left:-2%;right:-2%;bottom:-22%;height:122%;will-change:transform}
+#bgfix .bl svg{width:100%;height:100%}
+#bgfix .sun2{position:absolute;width:min(26vw,300px);aspect-ratio:1;right:16%;top:12%;border-radius:50%;background:radial-gradient(circle,#fff8dc 0%,#ffe08a 52%,rgba(255,200,90,0) 72%);box-shadow:0 0 120px 50px rgba(255,214,120,.35);animation:sunp 7s ease-in-out infinite}
+@keyframes sunp{50%{transform:scale(1.07)}}
+#bgfix .fc{position:absolute;height:5vw;min-height:34px;border-radius:999px;background:#fff;opacity:.9;filter:blur(.3px)}
+#bgfix .fc::before,#bgfix .fc::after{content:"";position:absolute;background:#fff;border-radius:50%}
+#bgfix .fc::before{width:46%;height:170%;left:14%;bottom:20%}#bgfix .fc::after{width:34%;height:130%;left:48%;bottom:30%}
+#bgfix .f1{width:18vw;left:4%;top:14%;animation:drift2 70s linear infinite}
+#bgfix .f2{width:12vw;left:46%;top:7%;opacity:.7;animation:drift2 95s linear infinite reverse}
+#bgfix .f3{width:15vw;left:70%;top:26%;opacity:.8;animation:drift2 80s linear infinite}
+@keyframes drift2{from{transform:translateX(-40%)}to{transform:translateX(70%)}}
+#bgfix .birds{position:absolute;z-index:1;top:22%;left:-10%;width:120px;animation:birds 34s linear infinite}
+#bgfix .birds path{fill:none;stroke:#2a3a44;stroke-width:2.2;stroke-linecap:round;animation:flap .9s ease-in-out infinite alternate;transform-origin:center}
+@keyframes birds{to{transform:translate(125vw,-6vh)}}
+@keyframes flap{to{transform:scaleY(.55)}}
+#bgfix .shine{animation:shine2 4s ease-in-out infinite alternate}
+@keyframes shine2{to{opacity:.35}}
+.win{position:relative;background:transparent}
+.glass{background:rgba(255,253,249,.84);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.7);border-radius:28px;box-shadow:0 30px 70px -40px rgba(10,40,50,.55)}
+.link{color:var(--teal);text-decoration:underline;text-underline-offset:3px;cursor:pointer;background:none;border:0;padding:0;font:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<style>
+.demo{background:var(--ink);color:#e9eef1;font-size:12.5px;text-align:center;padding:8px 14px;line-height:1.4}
+.demo a{color:#8fd3ea;text-decoration:underline}
+header{position:sticky;top:0;z-index:50;transition:background .4s,box-shadow .4s}
+header.sc{background:rgba(255,253,249,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 10px 30px -24px rgba(0,0,0,.5)}
+.hd{display:flex;align-items:center;justify-content:space-between;height:74px;gap:14px}
+.logo{display:flex;align-items:center;gap:10px;color:var(--teal)}
+.logo svg{width:44px;height:44px;transition:transform .5s var(--spring)}
+.logo:hover svg{transform:rotate(-10deg) scale(1.1)}
+.logo b{font-family:var(--serif);font-size:23px;letter-spacing:.07em;line-height:1}
+.logo small{display:block;font-size:10px;letter-spacing:.2em;color:var(--mute);margin-top:4px;text-transform:uppercase}
+nav.nv{display:flex;gap:2px}
+nav.nv a{position:relative;padding:9px 13px;border-radius:999px;font-size:14.5px;font-weight:600;color:var(--ink2);transition:color .3s,background .3s}
+nav.nv a::after{content:"";position:absolute;left:14px;right:14px;bottom:5px;height:2px;border-radius:2px;background:var(--teal);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+nav.nv a:hover{color:var(--teal)}nav.nv a:hover::after{transform:scaleX(1)}
+.hd .btn{padding:12px 20px;font-size:14px}
+.burger{display:none;width:46px;height:46px;border-radius:14px;border:1px solid var(--line);background:#fff;cursor:pointer}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);margin:4px auto;border-radius:2px;transition:transform .4s var(--spring),opacity .3s}
+.burger[aria-expanded=true] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded=true] span:nth-child(2){opacity:0}
+.burger[aria-expanded=true] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+.mnav{display:none}
+@media (max-width:980px){nav.nv,.hd .btn{display:none}.burger{display:block}
+ .mnav{display:grid;max-height:0;overflow:hidden;transition:max-height .5s var(--ease);background:var(--paper)}
+ header.open .mnav{max-height:440px;box-shadow:0 20px 30px -24px rgba(0,0,0,.4)}
+ .mnav a{padding:14px 20px;font-weight:700;border-top:1px solid var(--line);transition:background .25s,color .25s,padding .3s}
+ .mnav a:hover{background:var(--tl);color:var(--teal);padding-left:28px}}
+@media (max-width:420px){.logo small{display:none}.logo b{font-size:19px}}
+</style>
+<div id="bgfix" aria-hidden="true"><div class="bl" data-k="0"><svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice"><defs>
+<linearGradient id="gSnow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f8fb"/><stop offset=".22" stop-color="#dfe9f0"/><stop offset=".45" stop-color="#a9c0d0"/><stop offset="1" stop-color="#9fb7c7"/></linearGradient>
+<linearGradient id="gM2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8eaabd"/><stop offset="1" stop-color="#a7bfcc"/></linearGradient>
+<linearGradient id="gM3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6f8f8f"/><stop offset="1" stop-color="#8eaaa6"/></linearGradient>
+<linearGradient id="gM4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4f7458"/><stop offset="1" stop-color="#6c8d6c"/></linearGradient>
+<linearGradient id="gFog" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef6f6" stop-opacity="0"/><stop offset="1" stop-color="#eef6f6" stop-opacity=".75"/></linearGradient>
+<linearGradient id="gFogW" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff1dc" stop-opacity="0"/><stop offset="1" stop-color="#fff1dc" stop-opacity=".55"/></linearGradient>
+<linearGradient id="gRock" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7a4a2a"/><stop offset=".6" stop-color="#a8683a"/><stop offset="1" stop-color="#d79a5c"/></linearGradient>
+<linearGradient id="gRockR" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#6e4226"/><stop offset=".55" stop-color="#9a5e35"/><stop offset="1" stop-color="#c98a50"/></linearGradient>
+<linearGradient id="gRiver" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fe3d6"/><stop offset=".5" stop-color="#22b3a6"/><stop offset="1" stop-color="#0f7f78"/></linearGradient>
+<linearGradient id="gFront" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f5a3d"/><stop offset="1" stop-color="#1d3d29"/></linearGradient>
+<radialGradient id="gGlow" cx=".72" cy=".2" r=".6"><stop offset="0" stop-color="#fff4cf" stop-opacity=".95"/><stop offset=".25" stop-color="#ffe2a0" stop-opacity=".45"/><stop offset="1" stop-color="#ffe2a0" stop-opacity="0"/></radialGradient>
+<radialGradient id="gCloud"><stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset=".55" stop-color="#fff" stop-opacity=".6"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<filter id="fBlur" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
+<filter id="fSoft"><feGaussianBlur stdDeviation="2.2"/></filter>
+<filter id="fGrain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0"/></filter>
+</defs><rect width="1600" height="900" fill="url(#gGlow)"/><g fill="#fff6e2" opacity=".18"><path d="M1152 180 L700 900 L880 900Z"/><path d="M1152 180 L1100 900 L1260 900Z"/><path d="M1152 180 L1450 900 L1560 900Z"/></g><circle cx="1152" cy="180" r="62" fill="#fff8e1"/><circle cx="1152" cy="180" r="90" fill="#fff3c8" opacity=".35"/><g fill="url(#gCloud)"><g class="cl1"><ellipse cx="260" cy="150" rx="250" ry="56"/><ellipse cx="340" cy="124" rx="150" ry="50"/></g><g class="cl2"><ellipse cx="820" cy="96" rx="200" ry="40" opacity=".8"/></g><g class="cl3"><ellipse cx="1380" cy="300" rx="230" ry="46" opacity=".7"/></g></g></svg></div><svg class="birds" viewBox="0 0 120 40"><path d="M6 20 q8 -10 16 0 q8 -10 16 0"/><path d="M58 10 q6 -8 12 0 q6 -8 12 0" style="animation-delay:.3s"/><path d="M84 28 q5 -6 10 0 q5 -6 10 0" style="animation-delay:.6s"/></svg><div class="bl" data-k=".02"><svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice"><path d="M-40 960 L-40.0 480.4 L-29.5 501.7 L-19.0 513.6 L-8.5 526.2 L2.0 522.2 L12.5 523.7 L23.0 544.4 L33.5 550.6 L44.0 553.2 L54.5 554.4 L65.0 548.3 L75.5 524.8 L86.0 509.1 L96.5 517.4 L107.0 519.9 L117.5 513.2 L128.0 512.1 L138.5 500.8 L149.0 472.9 L159.5 458.5 L170.0 464.2 L180.5 468.9 L191.0 459.8 L201.5 465.5 L212.0 466.2 L222.5 447.3 L233.0 446.7 L243.5 461.0 L254.0 482.0 L264.5 489.1 L275.0 509.9 L285.5 524.1 L296.0 506.7 L306.5 509.4 L317.0 522.1 L327.5 540.8 L338.0 543.1 L348.5 551.7 L359.0 558.5 L369.5 531.4 L380.0 527.0 L390.5 530.3 L401.0 536.1 L411.5 531.4 L422.0 531.3 L432.5 535.4 L443.0 504.2 L453.5 491.3 L464.0 489.5 L474.5 491.1 L485.0 493.0 L495.5 498.2 L506.0 508.2 L516.5 488.5 L527.0 484.8 L537.5 498.3 L548.0 511.6 L558.5 524.8 L569.0 537.5 L579.5 549.8 L590.0 539.5 L600.5 534.9 L611.0 543.3 L621.5 547.6 L632.0 551.5 L642.5 559.8 L653.0 561.6 L663.5 547.2 L674.0 530.1 L684.5 523.3 L695.0 517.7 L705.5 509.1 L716.0 506.5 L726.5 488.3 L737.0 461.1 L747.5 433.6 L758.0 413.9 L768.5 404.4 L779.0 390.2 L789.5 389.7 L800.0 377.9 L810.5 367.5 L821.0 361.7 L831.5 353.5 L842.0 361.3 L852.5 363.3 L863.0 378.7 L873.5 379.7 L884.0 376.8 L894.5 378.3 L905.0 368.1 L915.5 379.2 L926.0 386.6 L936.5 400.9 L947.0 403.1 L957.5 402.3 L968.0 412.3 L978.5 404.4 L989.0 413.2 L999.5 418.3 L1010.0 420.7 L1020.5 414.2 L1031.0 404.2 L1041.5 403.3 L1052.0 381.5 L1062.5 374.8 L1073.0 378.8 L1083.5 381.0 L1094.0 380.6 L1104.5 383.9 L1115.0 397.3 L1125.5 397.1 L1136.0 408.6 L1146.5 434.5 L1157.0 448.5 L1167.5 452.1 L1178.0 463.3 L1188.5 477.5 L1199.0 478.3 L1209.5 481.4 L1220.0 499.8 L1230.5 509.2 L1241.0 507.4 L1251.5 524.0 L1262.0 537.3 L1272.5 537.8 L1283.0 538.2 L1293.5 551.3 L1304.0 555.5 L1314.5 534.6 L1325.0 532.3 L1335.5 521.7 L1346.0 499.7 L1356.5 482.4 L1367.0 475.3 L1377.5 468.0 L1388.0 438.2 L1398.5 441.0 L1409.0 446.2 L1419.5 441.7 L1430.0 446.4 L1440.5 455.4 L1451.0 467.2 L1461.5 453.4 L1472.0 464.5 L1482.5 474.6 L1493.0 466.1 L1503.5 469.7 L1514.0 475.9 L1524.5 486.1 L1535.0 474.4 L1545.5 484.4 L1556.0 503.6 L1566.5 507.7 L1577.0 524.9 L1587.5 539.7 L1598.0 547.9 L1608.5 534.8 L1619.0 533.1 L1629.5 538.4 L1640.0 524.9 L1640 960 Z" fill="url(#gSnow)"/><rect x="0" y="420" width="1600" height="200" fill="url(#gFog)"/></svg></div><div class="bl" data-k=".04"><svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice"><path d="M-40 960 L-40.0 577.1 L-29.5 578.2 L-19.0 578.3 L-8.5 575.8 L2.0 575.0 L12.5 565.0 L23.0 543.0 L33.5 523.7 L44.0 511.2 L54.5 501.9 L65.0 492.7 L75.5 489.7 L86.0 486.2 L96.5 474.4 L107.0 470.2 L117.5 469.7 L128.0 474.6 L138.5 480.2 L149.0 484.9 L159.5 485.4 L170.0 469.9 L180.5 459.2 L191.0 448.5 L201.5 444.0 L212.0 445.6 L222.5 445.7 L233.0 449.1 L243.5 443.7 L254.0 447.7 L264.5 453.4 L275.0 463.4 L285.5 481.4 L296.0 492.1 L306.5 502.3 L317.0 500.1 L327.5 498.6 L338.0 494.7 L348.5 493.0 L359.0 504.0 L369.5 509.5 L380.0 516.0 L390.5 518.3 L401.0 523.2 L411.5 529.5 L422.0 538.6 L432.5 558.6 L443.0 569.4 L453.5 573.1 L464.0 572.6 L474.5 567.1 L485.0 556.3 L495.5 546.6 L506.0 547.0 L516.5 544.7 L527.0 537.8 L537.5 535.2 L548.0 532.2 L558.5 525.4 L569.0 526.8 L579.5 537.8 L590.0 546.2 L600.5 543.4 L611.0 541.4 L621.5 536.6 L632.0 520.6 L642.5 512.8 L653.0 511.0 L663.5 508.7 L674.0 500.1 L684.5 498.0 L695.0 501.3 L705.5 493.1 L716.0 497.3 L726.5 508.7 L737.0 518.6 L747.5 521.0 L758.0 522.2 L768.5 525.3 L779.0 510.0 L789.5 504.8 L800.0 506.9 L810.5 505.3 L821.0 501.1 L831.5 499.6 L842.0 508.1 L852.5 504.9 L863.0 513.3 L873.5 532.1 L884.0 545.0 L894.5 556.1 L905.0 566.5 L915.5 580.2 L926.0 578.0 L936.5 579.2 L947.0 589.9 L957.5 593.7 L968.0 596.7 L978.5 602.1 L989.0 611.7 L999.5 614.0 L1010.0 621.5 L1020.5 639.8 L1031.0 650.9 L1041.5 656.5 L1052.0 663.4 L1062.5 667.6 L1073.0 662.5 L1083.5 655.7 L1094.0 652.7 L1104.5 644.7 L1115.0 631.3 L1125.5 625.4 L1136.0 619.0 L1146.5 610.0 L1157.0 605.9 L1167.5 606.7 L1178.0 609.2 L1188.5 604.2 L1199.0 604.3 L1209.5 600.3 L1220.0 590.9 L1230.5 585.6 L1241.0 576.5 L1251.5 568.7 L1262.0 553.1 L1272.5 543.9 L1283.0 536.5 L1293.5 527.5 L1304.0 528.1 L1314.5 524.0 L1325.0 524.9 L1335.5 521.1 L1346.0 518.7 L1356.5 515.5 L1367.0 505.8 L1377.5 503.3 L1388.0 492.0 L1398.5 482.6 L1409.0 470.9 L1419.5 457.7 L1430.0 449.0 L1440.5 441.7 L1451.0 447.0 L1461.5 447.6 L1472.0 450.3 L1482.5 456.1 L1493.0 458.6 L1503.5 463.6 L1514.0 469.6 L1524.5 480.7 L1535.0 484.1 L1545.5 485.1 L1556.0 490.1 L1566.5 490.1 L1577.0 489.5 L1587.5 496.4 L1598.0 509.8 L1608.5 519.8 L1619.0 528.1 L1629.5 539.4 L1640.0 544.8 L1640 960 Z" fill="url(#gM2)"/><rect x="0" y="520" width="1600" height="160" fill="url(#gFog)"/></svg></div><div class="bl" data-k=".065"><svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice"><path d="M-40 960 L-40.0 663.0 L-29.5 665.8 L-19.0 669.2 L-8.5 663.3 L2.0 653.4 L12.5 642.1 L23.0 631.9 L33.5 626.1 L44.0 621.1 L54.5 619.7 L65.0 614.5 L75.5 609.8 L86.0 609.3 L96.5 610.1 L107.0 618.6 L117.5 628.8 L128.0 638.2 L138.5 641.8 L149.0 640.6 L159.5 640.5 L170.0 636.3 L180.5 637.7 L191.0 643.0 L201.5 645.7 L212.0 646.0 L222.5 643.9 L233.0 645.0 L243.5 643.2 L254.0 646.6 L264.5 656.0 L275.0 658.4 L285.5 655.6 L296.0 648.0 L306.5 638.5 L317.0 624.4 L327.5 613.1 L338.0 611.4 L348.5 604.5 L359.0 595.9 L369.5 590.0 L380.0 585.0 L390.5 580.5 L401.0 581.0 L411.5 593.3 L422.0 600.3 L432.5 601.5 L443.0 604.3 L453.5 602.0 L464.0 596.0 L474.5 591.9 L485.0 597.4 L495.5 599.2 L506.0 594.5 L516.5 595.8 L527.0 593.8 L537.5 589.6 L548.0 590.3 L558.5 599.2 L569.0 605.5 L579.5 601.8 L590.0 601.1 L600.5 594.3 L611.0 579.8 L621.5 569.7 L632.0 565.5 L642.5 561.2 L653.0 550.5 L663.5 546.2 L674.0 542.6 L684.5 534.5 L695.0 536.1 L705.5 545.6 L716.0 555.9 L726.5 560.8 L737.0 567.6 L747.5 573.1 L758.0 568.8 L768.5 570.2 L779.0 576.6 L789.5 581.1 L800.0 582.9 L810.5 585.7 L821.0 590.5 L831.5 588.5 L842.0 592.8 L852.5 604.2 L863.0 612.3 L873.5 618.5 L884.0 621.7 L894.5 622.8 L905.0 615.3 L915.5 608.4 L926.0 607.2 L936.5 601.4 L947.0 596.4 L957.5 591.5 L968.0 587.1 L978.5 582.1 L989.0 580.2 L999.5 587.6 L1010.0 593.5 L1020.5 601.0 L1031.0 608.6 L1041.5 612.2 L1052.0 614.5 L1062.5 614.8 L1073.0 619.3 L1083.5 621.5 L1094.0 623.4 L1104.5 626.9 L1115.0 626.1 L1125.5 628.2 L1136.0 631.1 L1146.5 637.1 L1157.0 644.1 L1167.5 649.8 L1178.0 655.8 L1188.5 654.5 L1199.0 653.1 L1209.5 650.6 L1220.0 644.5 L1230.5 639.8 L1241.0 633.7 L1251.5 628.4 L1262.0 619.9 L1272.5 614.9 L1283.0 615.4 L1293.5 613.6 L1304.0 617.6 L1314.5 623.7 L1325.0 629.0 L1335.5 631.6 L1346.0 634.9 L1356.5 641.8 L1367.0 641.5 L1377.5 643.2 L1388.0 647.3 L1398.5 647.2 L1409.0 646.1 L1419.5 647.4 L1430.0 654.2 L1440.5 655.8 L1451.0 658.8 L1461.5 667.4 L1472.0 668.9 L1482.5 668.0 L1493.0 668.2 L1503.5 669.5 L1514.0 663.6 L1524.5 654.4 L1535.0 651.1 L1545.5 640.0 L1556.0 627.2 L1566.5 620.8 L1577.0 617.7 L1587.5 612.5 L1598.0 606.9 L1608.5 610.0 L1619.0 608.1 L1629.5 602.8 L1640.0 605.8 L1640 960 Z" fill="url(#gM3)"/><rect x="1173" y="614" width="14" height="42" fill="#5e6f66"/><path d="M1171 614 h18 l-9 -11z" fill="#55655c"/><rect x="1208" y="605" width="14" height="45" fill="#5e6f66"/><path d="M1206 605 h18 l-9 -11z" fill="#55655c"/><rect x="1255" y="571" width="14" height="50" fill="#5e6f66"/><path d="M1253 571 h18 l-9 -11z" fill="#55655c"/><rect x="0" y="600" width="1600" height="140" fill="url(#gFogW)"/></svg></div><div class="bl" data-k=".09"><svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice"><path d="M-40 960 L-40.0 639.2 L-29.5 638.9 L-19.0 638.9 L-8.5 639.7 L2.0 640.4 L12.5 637.7 L23.0 636.4 L33.5 639.4 L44.0 639.7 L54.5 641.5 L65.0 645.5 L75.5 649.2 L86.0 651.9 L96.5 654.8 L107.0 661.0 L117.5 663.9 L128.0 666.1 L138.5 669.4 L149.0 670.2 L159.5 670.5 L170.0 670.5 L180.5 672.9 L191.0 674.0 L201.5 674.3 L212.0 677.0 L222.5 677.5 L233.0 678.7 L243.5 680.2 L254.0 681.9 L264.5 682.8 L275.0 681.2 L285.5 680.2 L296.0 676.2 L306.5 672.7 L317.0 670.9 L327.5 668.6 L338.0 668.1 L348.5 667.1 L359.0 667.3 L369.5 667.1 L380.0 668.2 L390.5 672.5 L401.0 674.9 L411.5 678.4 L422.0 681.0 L432.5 681.1 L443.0 679.9 L453.5 678.6 L464.0 680.2 L474.5 679.7 L485.0 680.5 L495.5 683.0 L506.0 682.4 L516.5 682.2 L527.0 683.6 L537.5 687.8 L548.0 690.0 L558.5 692.0 L569.0 695.5 L579.5 693.1 L590.0 689.0 L600.5 686.6 L611.0 685.7 L621.5 684.1 L632.0 682.8 L642.5 685.5 L653.0 684.2 L663.5 682.2 L674.0 685.1 L684.5 689.6 L695.0 694.1 L705.5 698.4 L716.0 704.9 L726.5 705.6 L737.0 702.0 L747.5 702.4 L758.0 702.4 L768.5 701.4 L779.0 701.1 L789.5 703.1 L800.0 701.6 L810.5 696.1 L821.0 696.5 L831.5 697.7 L842.0 697.7 L852.5 699.1 L863.0 700.7 L873.5 697.7 L884.0 688.4 L894.5 682.8 L905.0 678.0 L915.5 670.7 L926.0 667.1 L936.5 664.7 L947.0 660.1 L957.5 652.5 L968.0 650.0 L978.5 651.3 L989.0 651.0 L999.5 655.0 L1010.0 659.5 L1020.5 659.7 L1031.0 655.7 L1041.5 652.7 L1052.0 652.2 L1062.5 648.7 L1073.0 648.7 L1083.5 650.4 L1094.0 648.0 L1104.5 644.2 L1115.0 642.0 L1125.5 643.7 L1136.0 644.5 L1146.5 648.2 L1157.0 653.5 L1167.5 652.7 L1178.0 649.1 L1188.5 644.5 L1199.0 640.9 L1209.5 637.0 L1220.0 634.8 L1230.5 635.6 L1241.0 632.4 L1251.5 629.1 L1262.0 627.6 L1272.5 628.3 L1283.0 632.5 L1293.5 638.6 L1304.0 647.4 L1314.5 652.0 L1325.0 653.9 L1335.5 655.3 L1346.0 654.8 L1356.5 656.6 L1367.0 658.9 L1377.5 662.1 L1388.0 663.1 L1398.5 662.0 L1409.0 662.2 L1419.5 661.5 L1430.0 664.9 L1440.5 670.4 L1451.0 675.1 L1461.5 678.3 L1472.0 677.5 L1482.5 675.1 L1493.0 669.6 L1503.5 666.1 L1514.0 665.0 L1524.5 661.6 L1535.0 658.9 L1545.5 655.4 L1556.0 651.9 L1566.5 648.9 L1577.0 650.2 L1587.5 656.8 L1598.0 661.3 L1608.5 666.8 L1619.0 671.5 L1629.5 672.5 L1640.0 672.1 L1640 960 Z" fill="url(#gM4)"/><g fill="#3e6247" opacity=".9"><path d="M1282.0 648.2 L1290.5 627.9 L1299.1 648.2 Z"/><path d="M1318.7 662.1 L1329.0 637.5 L1339.3 662.1 Z"/><path d="M887.1 708.8 L894.9 690.2 L902.8 708.8 Z"/><path d="M1001.1 681.6 L1014.3 650.2 L1027.4 681.6 Z"/><path d="M18.5 674.9 L26.5 655.7 L34.5 674.9 Z"/><path d="M1300.9 674.3 L1313.9 643.3 L1326.9 674.3 Z"/><path d="M272.5 695.7 L279.9 678.2 L287.3 695.7 Z"/><path d="M1248.8 650.8 L1257.1 631.1 L1265.4 650.8 Z"/><path d="M286.1 683.2 L294.4 663.6 L302.6 683.2 Z"/><path d="M886.5 697.7 L898.6 669.1 L910.6 697.7 Z"/><path d="M91.0 695.2 L105.1 661.5 L119.3 695.2 Z"/><path d="M1180.0 671.7 L1193.1 640.4 L1206.2 671.7 Z"/><path d="M128.4 686.7 L135.7 669.2 L143.0 686.7 Z"/><path d="M1254.2 650.9 L1261.8 633.0 L1269.3 650.9 Z"/><path d="M698.5 730.3 L709.4 704.4 L720.3 730.3 Z"/><path d="M172.1 710.6 L179.2 693.6 L186.4 710.6 Z"/><path d="M1350.3 695.7 L1362.7 666.2 L1375.1 695.7 Z"/><path d="M1522.8 682.1 L1531.2 662.1 L1539.6 682.1 Z"/><path d="M742.0 732.9 L754.6 703.1 L767.1 732.9 Z"/><path d="M603.3 723.8 L610.3 707.2 L617.3 723.8 Z"/><path d="M783.7 707.0 L793.1 684.5 L802.6 707.0 Z"/><path d="M1588.3 669.5 L1602.5 635.8 L1616.6 669.5 Z"/><path d="M1457.3 706.2 L1464.4 689.2 L1471.5 706.2 Z"/><path d="M745.8 731.3 L753.3 713.6 L760.7 731.3 Z"/><path d="M456.0 687.0 L469.1 655.8 L482.2 687.0 Z"/><path d="M1468.6 712.4 L1481.0 682.8 L1493.4 712.4 Z"/><path d="M913.6 673.3 L924.0 648.7 L934.3 673.3 Z"/><path d="M1220.5 666.0 L1227.4 649.5 L1234.4 666.0 Z"/><path d="M-20.2 646.8 L-6.5 614.2 L7.2 646.8 Z"/><path d="M155.7 688.5 L166.1 664.0 L176.4 688.5 Z"/><path d="M1420.7 673.8 L1429.4 653.1 L1438.1 673.8 Z"/><path d="M1238.0 636.2 L1246.0 617.2 L1253.9 636.2 Z"/><path d="M12.7 674.9 L21.2 654.7 L29.6 674.9 Z"/><path d="M788.3 719.2 L802.5 685.6 L816.6 719.2 Z"/><path d="M1137.3 673.8 L1147.8 649.0 L1158.2 673.8 Z"/><path d="M411.7 712.7 L419.2 694.8 L426.7 712.7 Z"/><path d="M990.9 669.6 L999.7 648.6 L1008.5 669.6 Z"/><path d="M712.9 716.4 L724.1 689.8 L735.3 716.4 Z"/><path d="M88.2 659.5 L96.0 640.9 L103.8 659.5 Z"/><path d="M116.9 701.7 L127.5 676.5 L138.1 701.7 Z"/><path d="M1085.2 680.0 L1093.1 661.0 L1101.1 680.0 Z"/><path d="M1530.0 673.2 L1540.2 648.9 L1550.4 673.2 Z"/><path d="M768.3 730.1 L780.8 700.3 L793.4 730.1 Z"/><path d="M288.2 710.1 L298.2 686.4 L308.1 710.1 Z"/><path d="M378.4 707.6 L391.7 675.9 L405.0 707.6 Z"/><path d="M1373.5 678.7 L1387.1 646.3 L1400.8 678.7 Z"/><path d="M1240.0 668.0 L1252.4 638.4 L1264.9 668.0 Z"/><path d="M1607.3 692.7 L1619.7 663.2 L1632.0 692.7 Z"/><path d="M1250.6 650.4 L1261.1 625.4 L1271.7 650.4 Z"/><path d="M627.1 718.1 L636.7 695.3 L646.3 718.1 Z"/><path d="M1192.3 661.3 L1204.3 632.5 L1216.4 661.3 Z"/><path d="M475.2 687.4 L487.1 659.2 L498.9 687.4 Z"/><path d="M205.2 694.0 L217.9 663.9 L230.5 694.0 Z"/><path d="M49.2 678.3 L60.4 651.7 L71.5 678.3 Z"/><path d="M892.9 706.4 L900.1 689.3 L907.2 706.4 Z"/><path d="M5.1 666.3 L16.3 639.8 L27.4 666.3 Z"/><path d="M1019.9 689.3 L1028.7 668.4 L1037.5 689.3 Z"/><path d="M236.8 719.1 L244.0 702.0 L251.1 719.1 Z"/><path d="M811.7 723.0 L825.7 689.8 L839.6 723.0 Z"/><path d="M114.8 693.2 L122.1 675.7 L129.4 693.2 Z"/><path d="M711.1 732.0 L724.2 700.7 L737.4 732.0 Z"/><path d="M49.5 672.4 L57.3 653.7 L65.2 672.4 Z"/><path d="M630.5 724.9 L643.7 693.6 L656.8 724.9 Z"/><path d="M98.8 665.1 L105.8 648.6 L112.7 665.1 Z"/><path d="M1248.0 632.9 L1260.6 602.8 L1273.3 632.9 Z"/><path d="M1290.3 680.9 L1304.1 648.0 L1317.9 680.9 Z"/><path d="M1007.6 693.4 L1018.4 667.7 L1029.2 693.4 Z"/><path d="M1065.4 655.2 L1076.3 629.3 L1087.2 655.2 Z"/><path d="M1592.0 679.3 L1604.1 650.4 L1616.3 679.3 Z"/><path d="M261.7 702.5 L272.5 676.8 L283.3 702.5 Z"/><path d="M1231.6 648.0 L1241.9 623.6 L1252.1 648.0 Z"/><path d="M277.6 701.0 L291.4 668.1 L305.2 701.0 Z"/><path d="M603.2 711.8 L614.1 685.8 L625.0 711.8 Z"/><path d="M292.5 701.8 L300.8 682.0 L309.1 701.8 Z"/><path d="M977.7 690.7 L986.8 669.2 L995.8 690.7 Z"/><path d="M1065.0 665.0 L1076.6 637.4 L1088.1 665.0 Z"/><path d="M281.1 698.3 L293.8 668.1 L306.4 698.3 Z"/><path d="M321.2 685.3 L329.6 665.3 L338.1 685.3 Z"/><path d="M226.3 706.8 L239.3 675.9 L252.3 706.8 Z"/><path d="M834.9 717.8 L843.9 696.3 L853.0 717.8 Z"/><path d="M362.1 705.0 L372.5 680.4 L382.8 705.0 Z"/><path d="M1090.1 658.2 L1098.1 639.1 L1106.1 658.2 Z"/><path d="M-14.8 654.3 L-4.9 630.8 L5.0 654.3 Z"/><path d="M822.9 723.9 L834.9 695.4 L846.8 723.9 Z"/><path d="M1405.6 694.3 L1417.6 666.0 L1429.5 694.3 Z"/><path d="M1289.5 662.1 L1299.8 637.6 L1310.1 662.1 Z"/><path d="M1471.3 711.3 L1480.9 688.3 L1490.6 711.3 Z"/><path d="M1390.1 681.5 L1402.5 651.9 L1414.9 681.5 Z"/><path d="M5.8 661.8 L19.7 628.8 L33.5 661.8 Z"/><path d="M687.5 729.4 L699.4 701.2 L711.3 729.4 Z"/><path d="M4.3 644.5 L13.5 622.5 L22.7 644.5 Z"/><path d="M1561.9 676.5 L1573.1 649.8 L1584.4 676.5 Z"/><path d="M1382.5 679.7 L1390.3 661.1 L1398.2 679.7 Z"/><path d="M703.1 735.1 L711.1 716.1 L719.1 735.1 Z"/><path d="M778.8 717.7 L788.2 695.3 L797.6 717.7 Z"/><path d="M122.9 702.7 L131.6 682.1 L140.2 702.7 Z"/><path d="M1264.2 638.5 L1274.1 614.9 L1284.1 638.5 Z"/><path d="M9.5 661.6 L20.0 636.4 L30.6 661.6 Z"/><path d="M676.4 700.8 L687.9 673.4 L699.5 700.8 Z"/><path d="M28.0 677.0 L38.4 652.3 L48.8 677.0 Z"/><path d="M975.1 670.2 L982.0 653.8 L988.9 670.2 Z"/><path d="M18.8 666.5 L29.2 641.8 L39.6 666.5 Z"/><path d="M422.4 703.2 L435.7 671.6 L449.0 703.2 Z"/><path d="M804.9 718.7 L816.0 692.2 L827.1 718.7 Z"/><path d="M1400.9 666.6 L1412.7 638.7 L1424.4 666.6 Z"/><path d="M917.3 696.9 L925.2 677.9 L933.2 696.9 Z"/><path d="M1330.3 687.4 L1339.1 666.4 L1348.0 687.4 Z"/><path d="M1524.0 664.8 L1534.8 639.0 L1545.7 664.8 Z"/><path d="M110.3 674.7 L121.8 647.2 L133.4 674.7 Z"/><path d="M1128.3 665.8 L1136.9 645.4 L1145.5 665.8 Z"/><path d="M864.2 717.8 L873.8 694.9 L883.4 717.8 Z"/><path d="M643.4 704.8 L652.9 682.2 L662.5 704.8 Z"/><path d="M171.9 694.8 L180.7 673.6 L189.6 694.8 Z"/><path d="M1268.1 666.7 L1280.4 637.3 L1292.8 666.7 Z"/><path d="M508.6 703.4 L520.9 674.1 L533.2 703.4 Z"/><path d="M348.6 699.9 L355.7 683.1 L362.7 699.9 Z"/><path d="M1554.5 672.9 L1567.1 643.0 L1579.6 672.9 Z"/><path d="M954.9 684.5 L964.8 660.9 L974.7 684.5 Z"/><path d="M116.9 677.5 L129.3 648.0 L141.6 677.5 Z"/><path d="M1582.8 669.0 L1593.2 644.2 L1603.6 669.0 Z"/><path d="M1252.0 642.5 L1260.5 622.3 L1269.0 642.5 Z"/><path d="M1224.0 640.6 L1233.3 618.6 L1242.5 640.6 Z"/><path d="M941.2 674.4 L955.1 641.3 L969.0 674.4 Z"/><path d="M765.2 719.8 L773.3 700.5 L781.4 719.8 Z"/><path d="M1312.0 657.8 L1318.9 641.5 L1325.7 657.8 Z"/><path d="M570.7 726.0 L579.4 705.5 L588.0 726.0 Z"/><path d="M738.6 709.7 L747.5 688.7 L756.3 709.7 Z"/><path d="M1513.5 696.5 L1520.9 678.8 L1528.3 696.5 Z"/><path d="M1539.0 676.2 L1546.8 657.8 L1554.5 676.2 Z"/><path d="M574.3 727.7 L582.4 708.4 L590.5 727.7 Z"/></g><rect x="0" y="660" width="1600" height="120" fill="url(#gFog)" opacity=".7"/></svg></div><div class="bl" data-k=".13"><svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice"><rect x="0" y="740" width="1600" height="200" fill="#e8c79c" opacity=".0"/><path d="M-44.2 640.5 L117.9 631.2 L262.0 646.8 L372.2 664.0 L466.1 672.8 L547.9 699.6 L595.4 739.7 L630.2 795.8 L652.2 904.4 L-40 960 Z" fill="url(#gRock)"/><path d="M1635.8 625.2 L1478.3 617.9 L1333.1 638.8 L1226.7 659.6 L1134.2 668.7 L1060.6 695.3 L1004.8 733.3 L967.4 805.1 L955.3 903.7 L1640 960 Z" fill="url(#gRockR)"/><g><path d="M-40 660 Q260 652 600 700" stroke="#f0c48a" stroke-opacity=".22" stroke-width="2.1" fill="none"/><path d="M1640 654 Q1300 646 990 696" stroke="#f0c48a" stroke-opacity=".18" stroke-width="1.7" fill="none"/><path d="M-40 690 Q260 682 600 734" stroke="#f0c48a" stroke-opacity=".22" stroke-width="1.5" fill="none"/><path d="M1640 684 Q1300 676 990 730" stroke="#f0c48a" stroke-opacity=".18" stroke-width="2.4" fill="none"/><path d="M-40 716 Q260 708 600 764" stroke="#f0c48a" stroke-opacity=".22" stroke-width="1.6" fill="none"/><path d="M1640 710 Q1300 702 990 760" stroke="#f0c48a" stroke-opacity=".18" stroke-width="2.4" fill="none"/><path d="M-40 739 Q260 731 600 791" stroke="#f0c48a" stroke-opacity=".22" stroke-width="1.6" fill="none"/><path d="M1640 733 Q1300 725 990 787" stroke="#f0c48a" stroke-opacity=".18" stroke-width="2.1" fill="none"/><path d="M-40 766 Q260 758 600 822" stroke="#f0c48a" stroke-opacity=".22" stroke-width="2.3" fill="none"/><path d="M1640 760 Q1300 752 990 818" stroke="#f0c48a" stroke-opacity=".18" stroke-width="2.7" fill="none"/><path d="M-40 787 Q260 779 600 847" stroke="#f0c48a" stroke-opacity=".22" stroke-width="1.9" fill="none"/><path d="M1640 781 Q1300 773 990 843" stroke="#f0c48a" stroke-opacity=".18" stroke-width="1.7" fill="none"/><path d="M-40 816 Q260 808 600 880" stroke="#f0c48a" stroke-opacity=".22" stroke-width="3.1" fill="none"/><path d="M1640 810 Q1300 802 990 876" stroke="#f0c48a" stroke-opacity=".18" stroke-width="2.5" fill="none"/><path d="M-40 845 Q260 837 600 913" stroke="#f0c48a" stroke-opacity=".22" stroke-width="2.2" fill="none"/><path d="M1640 839 Q1300 831 990 909" stroke="#f0c48a" stroke-opacity=".18" stroke-width="2.8" fill="none"/><path d="M-40 864 Q260 856 600 936" stroke="#f0c48a" stroke-opacity=".22" stroke-width="2.0" fill="none"/><path d="M1640 858 Q1300 850 990 932" stroke="#f0c48a" stroke-opacity=".18" stroke-width="2.6" fill="none"/></g><path d="M640 900 C660 860 700 830 760 812 C810 798 840 790 860 770 C880 790 930 800 960 830 C980 850 960 880 960 900Z" fill="url(#gRiver)"/><path class="shine" d="M700 892 C740 852 790 828 840 812" stroke="#d8fff9" stroke-width="3" fill="none" stroke-linecap="round" opacity=".8"/><path class="shine s2" d="M760 900 C800 866 860 842 900 830" stroke="#d8fff9" stroke-width="2" fill="none" stroke-linecap="round" opacity=".6"/><path d="M600 760 Q800 720 1000 760 L1000 800 Q800 770 600 800Z" fill="#fff" opacity=".18" filter="url(#fSoft)"/></svg></div><div class="bl" data-k=".17"><svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice"><path d="M-40 960 L-40 860 C120 840 260 868 420 878 C560 886 640 900 700 960Z" fill="url(#gFront)"/><path d="M1640 960 L1640 850 C1500 834 1340 860 1200 874 C1060 888 960 904 900 960Z" fill="url(#gFront)"/><g fill="#173523"><path d="M1235.3 887.4 L1267.6 792.3 L1300.0 887.4 Z"/><path d="M1244.4 888.0 L1279.8 784.1 L1315.1 888.0 Z"/><path d="M1359.2 878.4 L1377.1 825.8 L1395.0 878.4 Z"/><path d="M1323.3 897.9 L1344.9 834.3 L1366.6 897.9 Z"/><path d="M302.7 886.2 L326.0 817.7 L349.3 886.2 Z"/><path d="M1512.7 893.9 L1550.5 782.6 L1588.4 893.9 Z"/><path d="M1316.3 874.5 L1350.7 773.4 L1385.0 874.5 Z"/><path d="M134.0 889.7 L158.3 818.1 L182.6 889.7 Z"/><path d="M-56.4 880.6 L-20.2 774.0 L16.1 880.6 Z"/><path d="M1354.9 874.2 L1374.3 817.0 L1393.7 874.2 Z"/><path d="M1477.8 901.6 L1507.7 813.5 L1537.7 901.6 Z"/><path d="M1539.5 900.7 L1559.7 841.2 L1579.9 900.7 Z"/><path d="M178.6 874.2 L208.8 785.6 L238.9 874.2 Z"/><path d="M1477.3 899.7 L1496.0 844.9 L1514.6 899.7 Z"/><path d="M1509.3 898.1 L1528.5 841.8 L1547.7 898.1 Z"/><path d="M1496.6 904.2 L1536.7 786.5 L1576.7 904.2 Z"/><path d="M1230.2 883.1 L1247.5 832.1 L1264.8 883.1 Z"/><path d="M1469.7 887.3 L1490.1 827.0 L1510.6 887.3 Z"/><path d="M1305.5 902.9 L1327.4 838.4 L1349.3 902.9 Z"/><path d="M1207.8 880.1 L1230.5 813.3 L1253.2 880.1 Z"/><path d="M372.6 892.9 L409.7 783.5 L446.9 892.9 Z"/><path d="M1413.7 879.9 L1436.2 813.7 L1458.7 879.9 Z"/><path d="M1389.3 883.0 L1428.6 767.7 L1467.8 883.0 Z"/><path d="M1468.5 885.2 L1485.5 835.2 L1502.5 885.2 Z"/><path d="M49.9 893.9 L69.2 837.1 L88.5 893.9 Z"/><path d="M-8.3 894.3 L24.6 797.5 L57.6 894.3 Z"/><path d="M104.6 876.2 L134.0 789.8 L163.3 876.2 Z"/><path d="M1457.6 879.9 L1484.2 801.7 L1510.7 879.9 Z"/><path d="M144.5 880.1 L174.7 791.3 L204.9 880.1 Z"/><path d="M1553.1 894.0 L1575.5 828.1 L1597.9 894.0 Z"/><path d="M1576.7 904.2 L1607.9 812.4 L1639.1 904.2 Z"/><path d="M1150.9 894.0 L1186.0 791.0 L1221.0 894.0 Z"/><path d="M362.0 873.2 L399.5 762.8 L437.0 873.2 Z"/><path d="M206.3 904.2 L242.0 799.2 L277.7 904.2 Z"/><path d="M82.4 887.5 L122.5 769.3 L162.7 887.5 Z"/><path d="M1147.2 879.2 L1182.9 774.2 L1218.6 879.2 Z"/><path d="M-6.7 893.5 L13.2 834.8 L33.2 893.5 Z"/><path d="M365.7 886.8 L382.3 838.0 L398.9 886.8 Z"/><path d="M26.3 875.5 L55.2 790.4 L84.1 875.5 Z"/><path d="M-52.2 891.0 L-24.4 809.4 L3.3 891.0 Z"/><path d="M-2.0 886.8 L28.0 798.6 L58.0 886.8 Z"/><path d="M337.3 904.8 L363.0 829.0 L388.8 904.8 Z"/><path d="M1189.6 894.6 L1206.8 844.0 L1224.0 894.6 Z"/><path d="M-12.1 895.9 L13.3 821.1 L38.7 895.9 Z"/><path d="M1226.5 895.0 L1248.1 831.2 L1269.8 895.0 Z"/><path d="M125.7 878.6 L145.2 821.4 L164.6 878.6 Z"/></g></svg></div></div>
+<div class="demo">Демо-версия сайта, собрана студией <a href="https://tamam-site.website.yandexcloud.net/" target="_blank" rel="noopener">Tamam</a> специально для турфирмы «Джага». Цены и тексты примерные, заменим на ваши.</div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="crown" viewBox="0 0 64 64"><path d="M2 54 L22 20 L31 34 L40 22 L62 54 Z" fill="currentColor"/><path d="M22 20 L27.5 29.5 L24 27 L20.5 31 L17.6 27.4 Z M40 22 L45.6 31.4 L42.4 29.6 L39.6 32.6 L36.8 28.6 Z" fill="#fff"/><path d="M8 56 Q20 50 32 54 T58 54" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" opacity=".9"/><circle cx="51" cy="12" r="5" fill="currentColor"/></symbol>
+  <symbol id="palm" viewBox="0 0 120 200">
+    <path d="M58 200 C56 150 60 110 72 70" stroke="currentColor" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <g fill="currentColor"><path d="M72 70 C50 52 22 56 4 74 C28 64 50 66 72 76Z"/><path d="M72 70 C92 50 116 52 120 70 C100 62 86 66 74 76Z"/><path d="M72 70 C66 44 50 30 30 30 C50 40 62 54 70 74Z"/><path d="M72 70 C82 44 98 34 114 38 C96 44 84 56 76 74Z"/><path d="M72 70 C70 50 74 30 84 18 C80 36 80 54 76 72Z"/></g>
+  </symbol>
+</svg>
+
+<header id="hdr">
+  <div class="w hd">
+    <a href="#top" class="logo" aria-label="Джага"><svg><use href="#crown"/></svg><div><b>ДЖАГА</b><small>туристическая фирма</small></div></a>
+    <nav class="nv" aria-label="Разделы"><a href="#dest">Маршруты</a><a href="#pick">Запись</a><a href="#visa">Ещё</a><a href="#bag">Что взять</a><a href="#contact">Контакты</a></nav>
+    <a class="btn btn-p" href="#pick">Записаться</a>
+    <button class="burger" id="burger" aria-label="Меню" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+  <nav class="mnav" aria-label="Меню"><a href="#dest">Маршруты</a><a href="#pick">Запись на экскурсию</a><a href="#visa">Не только экскурсии</a><a href="#bag">Что взять с собой</a><a href="#contact">Контакты</a></nav>
+</header>
+
+<main id="top">
+
+<style>
+.hero{position:relative;min-height:calc(100svh - 70px);display:flex;align-items:center;padding:40px 0 120px;background:linear-gradient(180deg,rgba(255,253,249,0) 0%,rgba(255,253,249,0) 70%,var(--paper) 100%)}
+.hero .w{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;position:relative;z-index:2}
+.hcard{padding:clamp(24px,3.4vw,44px)}
+.hero h1{font-size:clamp(40px,5.8vw,72px);margin:14px 0 16px}
+.hero h1 em{font-style:normal;background:linear-gradient(100deg,var(--teal) 0%,var(--teal3) 40%,var(--teal) 80%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s linear infinite}
+@keyframes shine{to{background-position:-220% 0}}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.facts{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.fact{background:#fff;border:1px solid var(--line);border-radius:16px;padding:10px 14px;transition:transform .35s var(--spring),box-shadow .35s,border-color .3s}
+.fact:hover{transform:translateY(-5px);box-shadow:var(--sh);border-color:var(--teal3)}
+.fact b{display:block;font-size:16px}.fact span{font-size:12.5px;color:var(--mute)}
+.stars{color:var(--gold);letter-spacing:1px}
+.hside{position:relative;height:440px}
+.pass{position:absolute;right:0;top:50%;width:min(100%,380px);transform:translateY(-50%);background:rgba(255,255,255,.95);border-radius:22px;padding:20px 22px;box-shadow:0 30px 60px -24px rgba(0,40,60,.55);animation:floaty2 6s ease-in-out infinite}
+@keyframes floaty2{50%{transform:translateY(calc(-50% - 12px))}}
+.pass .top{display:flex;align-items:center;justify-content:space-between;color:var(--teal);font-size:11.5px;font-weight:800;letter-spacing:.12em}
+.pass .top span{display:flex;align-items:center;gap:6px}.pass .top svg{width:22px;height:22px}
+.pass .rt{display:flex;align-items:center;justify-content:space-between;margin:12px 0 6px}
+.pass .rt b{font-family:var(--serif);font-size:40px;line-height:1;color:var(--ink)}
+.pass .rt i{flex:1;height:2px;margin:0 12px;background:repeating-linear-gradient(90deg,var(--teal3) 0 6px,transparent 6px 11px);position:relative}
+.pass .rt i::after{content:"🚐";position:absolute;left:0;top:-13px;font-style:normal;font-size:16px;animation:fly 3s ease-in-out infinite}
+@keyframes fly{to{left:calc(100% - 18px)}}
+.pass .sub{display:flex;justify-content:space-between;font-size:12.5px;color:var(--mute)}
+.pass .dst{color:var(--ink);font-weight:700;transition:opacity .3s}
+#pCode{transition:opacity .3s}
+.pass .cut{border-top:2px dashed var(--line);margin:14px -22px 12px;position:relative}
+.pass .cut::before,.pass .cut::after{content:"";position:absolute;top:-11px;width:20px;height:20px;border-radius:50%;background:#cfe7ec}
+.pass .cut::before{left:-10px}.pass .cut::after{right:-10px}
+.pass .meta{display:flex;justify-content:space-between;font-size:12px;color:var(--mute)}.pass .meta b{display:block;color:var(--ink);font-size:14px}
+.tag2{position:absolute;background:#fff;border-radius:999px;padding:9px 15px;font-size:13.5px;font-weight:700;box-shadow:0 18px 40px -20px rgba(0,40,60,.6);display:flex;gap:8px;align-items:center;animation:floaty 5s ease-in-out infinite}
+.tag2 i{font-style:normal;font-size:16px}
+.t1{left:4%;top:8%;animation-delay:-1s}.t2{left:0;bottom:10%;animation-delay:-2.5s}.t3{right:12%;top:2%;animation-delay:-3.5s}
+.hwave{position:absolute;left:0;right:0;bottom:-2px;height:70px;z-index:1;pointer-events:none}
+@media (max-width:980px){.hero .w{grid-template-columns:1fr}.hside{height:300px}.pass{left:50%;right:auto;transform:translate(-50%,-50%);animation:floaty3 6s ease-in-out infinite}@keyframes floaty3{50%{transform:translate(-50%,calc(-50% - 12px))}}}
+@media (max-width:560px){.hero{padding-top:20px;min-height:0}.cta .btn{flex:1 1 100%}.pass .rt b{font-size:30px}.hside{height:270px}.t3{display:none}}
+</style>
+<section class="hero">
+  <div class="w">
+    <div class="hcard glass rv">
+      <span class="kick">Экскурсии из Махачкалы</span>
+      <h1>Дагестан, который <em>хочется увидеть</em></h1>
+      <p class="lead">Сулакский каньон и Сарыкум, Дербент, Хунзах, Гамсутль, Хучни и ещё маршруты по Дагестану и Чечне. С гидом и водителем, в группе или своей компанией. Запишем в WhatsApp.</p>
+      <div class="cta">
+        <a class="btn btn-p" href="#pick">Записаться на экскурсию</a>
+        <a class="btn btn-g" data-wa="Здравствуйте! Хочу на экскурсию.">Написать в WhatsApp</a>
+      </div>
+      <div class="facts">
+        <div class="fact"><b><span class="stars">★★★★★</span> 4,8</b><span>20 оценок в 2ГИС</span></div>
+        <div class="fact"><b>Магомета Гаджиева, 7</b><span>офис 2, 1 этаж</span></div>
+        <div class="fact"><b>9:00-18:00</b><span>обед 12:00-13:00</span></div>
+      </div>
+    </div>
+    <div class="hside rv d2" aria-hidden="true">
+      <div class="tag2 t1"><i>🏞</i>Сулакский каньон</div>
+      <div class="tag2 t3"><i>🏰</i>Нарын-Кала</div>
+      <div class="tag2 t2"><i>💧</i>Салтинский водопад</div>
+      <div class="pass">
+        <div class="top"><span><svg><use href="#crown"/></svg>ДЖАГА</span><span>ЭКСКУРСИЯ</span></div>
+        <div class="rt"><b>МХЧ</b><i></i><b id="pCode">СУЛ</b></div>
+        <div class="sub"><span>Махачкала</span><span class="dst" id="pDst">Сулакский каньон</span></div>
+        <div class="cut"></div>
+        <div class="meta"><span>Гид<b>в программе</b></span><span>Выезд<b>из Махачкалы</b></span><span>Запись<b>WhatsApp</b></span></div>
+      </div>
+    </div>
+  </div>
+  <svg class="hwave" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40 C240 10 480 70 720 40 C960 10 1200 70 1440 40 L1440 70 L0 70Z" fill="#fffdf9"/></svg>
+</section>
+
+<style>
+.dests{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:36px;perspective:1200px}
+.dest{position:relative;border-radius:var(--r);overflow:hidden;min-height:260px;color:#fff;cursor:pointer;isolation:isolate;border:0;text-align:left;display:flex;flex-direction:column;justify-content:flex-end;padding:20px;transform-style:preserve-3d;transition:transform .5s var(--ease),box-shadow .5s;box-shadow:var(--sh)}
+.dest.big{grid-column:span 2}
+.dest .bg{position:absolute;inset:0;z-index:-2;background:var(--bg);transition:transform .9s var(--ease)}
+.dest .art{position:absolute;inset:0;z-index:-1;width:100%;height:100%;transition:transform .9s var(--ease)}
+.dest::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,transparent 35%,rgba(8,22,32,.66))}
+.dest::before{content:"";position:absolute;inset:0;z-index:1;background:radial-gradient(380px circle at var(--mx,50%) var(--my,0%),rgba(255,255,255,.28),transparent 45%);opacity:0;transition:opacity .4s;pointer-events:none}
+.dest:hover::before{opacity:1}
+.dest:hover{box-shadow:var(--sh2)}
+.dest:hover .bg{transform:scale(1.08)}.dest:hover .art{transform:scale(1.05) translateY(-6px)}
+.dest h3{font-size:32px;color:#fff}
+.dest p{font-size:14px;opacity:.92;margin-top:4px}
+.dest .go{margin-top:12px;display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.4);padding:8px 13px;border-radius:999px;width:max-content;max-width:100%;backdrop-filter:blur(6px);transition:background .3s,color .3s,gap .35s var(--spring)}
+.dest:hover .go{background:#fff;color:var(--teal);gap:14px}
+.ribbon{position:absolute;top:18px;right:-36px;transform:rotate(45deg);background:linear-gradient(90deg,var(--gold),#e8c77d);color:#2a1d05;font-size:11px;font-weight:800;letter-spacing:.08em;padding:5px 42px;z-index:2}
+.inc{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.inc span{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:9px 14px;font-size:14px;font-weight:600;transition:border-color .3s,transform .35s var(--spring),box-shadow .3s}
+.inc span:hover{border-color:var(--teal);transform:translateY(-3px);box-shadow:var(--sh)}
+.inc span::before{content:"✓";width:20px;height:20px;border-radius:50%;background:var(--tl);color:var(--teal);font-size:12px;font-weight:800;display:grid;place-items:center}
+@media (max-width:980px){.dests{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.dests{grid-template-columns:1fr}.dest.big{grid-column:auto}}
+</style>
+<section class="sec" id="dest">
+  <div class="w">
+    <span class="kick rv">Маршруты</span>
+    <h2 class="rv d1">Куда поедем?</h2>
+    <p class="lead rv d2">Маршруты из вашей карточки в 2ГИС. Нажмите на карточку, и маршрут сразу подставится в запись.</p>
+    <div class="dests" id="dests"></div>
+    <div class="inc rv"><span>Гид на маршруте</span><span>Транспорт из Махачкалы</span><span>Обед в программе</span><span>В группе или своей компанией</span><span>На связи всю поездку</span></div>
+  </div>
+</section>
+
+<style>
+.vista{min-height:78svh;display:grid;place-items:center;padding:80px 0;text-align:center}
+.vista .glass{display:inline-block;padding:clamp(22px,3vw,40px) clamp(22px,4vw,56px);max-width:760px}
+.vista h2{font-size:clamp(32px,4.6vw,56px)}
+.vista p{color:var(--ink2);margin:0 auto 22px;max-width:520px}
+.wtop,.wbot{position:absolute;left:0;right:0;height:60px;pointer-events:none}
+.wtop{top:-1px}.wbot{bottom:-1px}
+</style>
+<section class="win vista" aria-label="Пейзаж Дагестана">
+  <svg class="wtop" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 H1440 V20 C1200 60 960 0 720 30 C480 60 240 0 0 30Z" fill="#fffdf9"/></svg>
+  <div class="w rv"><div class="glass"><span class="kick">Горы, каньоны, древние аулы</span><h2>Покажем Дагестан, который вы запомните</h2><p>Выберите маршрут, а гида, дорогу и обед мы возьмём на себя.</p><a class="btn btn-p" href="#pick">Выбрать дату</a></div></div>
+  <svg class="wbot" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60 H1440 V30 C1200 0 960 60 720 30 C480 0 240 60 0 30Z" fill="#f6f1e8"/></svg>
+</section>
+<style>
+.pk{display:grid;grid-template-columns:1.15fr .85fr;gap:26px;margin-top:34px;align-items:start}
+.panel{background:#fff;border:1px solid var(--line);border-radius:28px;padding:30px;box-shadow:var(--sh)}
+.lbl{display:block;font-weight:700;font-size:14.5px;margin-bottom:10px;color:var(--ink2)}
+.fd{margin-bottom:24px}
+.chips{display:flex;flex-wrap:wrap;gap:9px}
+.chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:10px 17px;font-weight:600;font-size:14.5px;cursor:pointer;transition:transform .35s var(--spring),background .3s,border-color .3s,color .3s,box-shadow .3s}
+.chip:hover{transform:translateY(-2px);border-color:var(--teal);color:var(--teal)}
+.chip[aria-pressed=true]{background:linear-gradient(135deg,var(--teal2),var(--teal));border-color:transparent;color:#fff;box-shadow:0 10px 24px -12px rgba(31,111,143,.9);animation:pop .4s var(--spring)}
+.steps2{display:flex;flex-wrap:wrap;gap:16px}
+.stp{display:flex;align-items:center;gap:12px}
+.stp span{font-weight:600}
+.stepper{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:999px;background:#fff}
+.stepper button{width:44px;height:44px;border:0;background:none;font-size:22px;cursor:pointer;color:var(--teal);border-radius:50%;transition:background .25s,transform .25s var(--spring)}
+.stepper button:hover{background:var(--tl);transform:scale(1.12)}
+.stepper output{min-width:34px;text-align:center;font-weight:800;font-size:17px;display:inline-block}
+.bump{animation:pop .35s var(--spring)}
+input[type=range]{width:100%;accent-color:var(--teal);height:6px;cursor:pointer}
+.rv2{display:flex;justify-content:space-between;font-size:13px;color:var(--mute);margin-top:6px}
+.res{position:sticky;top:96px;background:linear-gradient(160deg,var(--teal2) 0%,var(--teal) 45%,#164c63 100%);color:#fff;border-radius:28px;padding:28px;box-shadow:var(--sh2);overflow:hidden;isolation:isolate}
+.res::before{content:"";position:absolute;width:280px;height:280px;border-radius:50%;right:-110px;top:-110px;background:rgba(255,255,255,.09);z-index:-1}
+.res svg.bgp{position:absolute;right:-20px;bottom:-30px;width:150px;height:250px;color:rgba(255,255,255,.08);z-index:-1}
+.res small{opacity:.8;font-size:12.5px;display:block}
+.res h3{font-size:34px;margin:4px 0 2px;color:#fff}
+.res .sum{font-family:var(--serif);font-size:46px;font-weight:700;line-height:1;margin:18px 0 6px;display:inline-block}
+.flash{animation:flash .6s}
+@keyframes flash{30%{transform:scale(1.08)}}
+.res ul{list-style:none;margin:18px 0 22px;display:grid;gap:9px}
+.res li{display:flex;justify-content:space-between;gap:10px;font-size:14px;border-bottom:1px dashed rgba(255,255,255,.25);padding-bottom:9px}
+.res li b{text-align:right}
+.res .btn{width:100%}
+@media (max-width:980px){.pk{grid-template-columns:1fr}.res{position:relative;top:0}}
+@media (max-width:560px){.panel{padding:22px}.res .sum{font-size:38px}}
+</style>
+<section class="sec alt" id="pick">
+  <div class="w">
+    <span class="kick rv">Запись на экскурсию</span>
+    <h2 class="rv d1">Запишитесь за минуту</h2>
+    <p class="lead rv d2">Выберите маршрут, когда удобно и сколько вас. Менеджер получит заявку в WhatsApp и пришлёт ближайшие даты и цену.</p>
+    <div class="pk">
+      <div class="panel rv">
+        <div class="fd"><span class="lbl">Маршрут</span><div class="chips" id="pDest"></div></div>
+        <div class="fd"><span class="lbl">Когда</span><div class="chips" id="pMonth"></div></div>
+        <div class="fd steps2">
+          <div class="stp"><span>Взрослые</span><div class="stepper"><button type="button" data-st="ad" data-d="-1" aria-label="Меньше взрослых">−</button><output id="ad">2</output><button type="button" data-st="ad" data-d="1" aria-label="Больше взрослых">+</button></div></div>
+          <div class="stp"><span>Дети</span><div class="stepper"><button type="button" data-st="ch" data-d="-1" aria-label="Меньше детей">−</button><output id="ch">0</output><button type="button" data-st="ch" data-d="1" aria-label="Больше детей">+</button></div></div>
+        </div>
+        
+      </div>
+      <aside class="res rv d1" aria-live="polite">
+        <svg class="bgp"><use href="#crown"/></svg>
+        <small>Ваша экскурсия</small>
+        <h3 id="rT">Сулакский каньон</h3>
+        <small id="rS">2 взрослых</small>
+        <div class="sum" id="rSum" style="font-size:30px">Цену пришлёт менеджер</div>
+        <small>Цены у маршрутов разные и зависят от даты и группы, поэтому точную стоимость менеджер напишет в WhatsApp.</small>
+        <ul><li><span>Гид и водитель</span><b>в программе</b></li><li><span>Выезд</span><b>из Махачкалы</b></li><li><span>Обед</span><b>уточнит менеджер</b></li></ul>
+        <a class="btn btn-wa" id="rBtn" target="_blank" rel="noopener">Записаться в WhatsApp</a>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<style>
+.inst{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:stretch;margin-top:30px}
+.big-n{font-family:var(--serif);font-size:52px;font-weight:700;color:var(--teal);line-height:1;display:inline-block}
+.months{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:18px 0}
+.months .chip{text-align:center;padding:10px 6px}
+.note{font-size:13px;color:var(--mute);margin-top:10px}
+.ill{border-radius:28px;background:linear-gradient(135deg,#f3e6cf,#e3f1f6);padding:30px;position:relative;overflow:hidden;min-height:340px}
+.ill h3{font-size:34px;max-width:330px}
+.ill p{color:var(--ink2);max-width:340px;margin-top:10px}
+.cert{position:absolute;right:-24px;bottom:-26px;width:270px;height:168px;border-radius:20px;background:linear-gradient(135deg,var(--teal2),#123f52);color:#fff;padding:18px;transform:rotate(-12deg);box-shadow:var(--sh2);transition:transform .7s var(--spring);overflow:hidden}
+.ill:hover .cert{transform:rotate(-3deg) translateY(-14px) scale(1.03)}
+.cert svg{width:34px;height:34px;color:#fff}
+.cert b{display:block;font-family:var(--serif);font-size:21px;letter-spacing:.08em;margin-top:8px}
+.cert span{position:absolute;left:18px;bottom:18px;font-size:12px;opacity:.85}
+.cert::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.28) 48%,transparent 62%);background-size:250% 100%;animation:gloss 4s ease-in-out infinite}
+@keyframes gloss{from{background-position:120% 0}to{background-position:-120% 0}}
+@media (max-width:980px){.inst{grid-template-columns:1fr}}
+@media (max-width:420px){.cert{width:220px;height:140px}}
+</style>
+
+<style>
+.visas{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:32px}
+.visa{background:#fff;border:1px solid var(--line);border-radius:20px;padding:20px;transition:transform .45s var(--spring),box-shadow .4s,border-color .4s;position:relative;overflow:hidden}
+.visa::after{content:"";position:absolute;right:-30px;top:-30px;width:90px;height:90px;border-radius:50%;background:var(--tl);transition:transform .6s var(--ease);z-index:0}
+.visa:hover{transform:translateY(-7px);box-shadow:var(--sh);border-color:var(--teal)}
+.visa:hover::after{transform:scale(3.4)}
+.visa>*{position:relative;z-index:1}
+.visa .fl{font-size:30px;line-height:1;transition:transform .5s var(--spring);display:inline-block}
+.visa:hover .fl{transform:scale(1.2) rotate(-8deg)}
+.visa h3{font-family:var(--sans);font-size:16px;font-weight:800;margin:12px 0 4px}
+.visa p{font-size:13.5px;color:var(--ink2)}
+.visa .pr{display:inline-block;margin-top:10px;font-size:12.5px;font-weight:800;color:var(--teal);background:#fff;border:1px solid #bfdde8;padding:5px 10px;border-radius:999px}
+@media (max-width:980px){.visas{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:420px){.visas{grid-template-columns:1fr}}
+</style>
+<section class="sec alt" id="visa">
+  <div class="w">
+    <span class="kick rv">Не только экскурсии</span>
+    <h2 class="rv d1">Поможем и с другими поездками</h2>
+    <p class="lead rv d2">Всё это есть в ваших услугах на 2ГИС и в отзывах туристов.</p>
+    <div class="visas" id="visas"></div>
+  </div>
+</section>
+
+<style>
+.chk{display:grid;grid-template-columns:.85fr 1.15fr;gap:28px;align-items:start;margin-top:30px}
+.prog{position:sticky;top:96px;background:#fff;border:1px solid var(--line);border-radius:30px;padding:28px;text-align:center;box-shadow:var(--sh);overflow:hidden;isolation:isolate;transition:box-shadow .6s,border-color .6s}
+.prog::before{content:"";position:absolute;inset:auto 0 0 0;height:var(--p,0%);background:linear-gradient(0deg,rgba(95,207,196,.22),rgba(95,207,196,0));z-index:-1;transition:height 1s var(--ease)}
+.prog.done{border-color:var(--teal3);box-shadow:0 0 0 6px rgba(95,207,196,.2),var(--sh2)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:20px}
+.ring{width:190px;height:190px;margin:0 auto 10px;position:relative}
+.ring svg{width:100%;height:100%}
+.ring .rr{transform:rotate(-90deg);transform-origin:center}
+.ring circle{fill:none;stroke-width:13}
+.ring .bgc{stroke:var(--tl)}
+.ring .fg{stroke:url(#rg);stroke-linecap:round;stroke-dasharray:465;stroke-dashoffset:465;transition:stroke-dashoffset 1s var(--spring);filter:drop-shadow(0 4px 8px rgba(23,126,120,.35))}
+.ring .dot{fill:#fff;stroke:var(--teal);stroke-width:4;transition:transform 1s var(--spring);transform-origin:95px 95px}
+.ring .ctr{position:absolute;inset:0;display:grid;place-items:center;align-content:center}
+.ring .ctr b{font:700 50px/1 var(--serif)}
+.ring .ctr small{font-size:12px;color:var(--mute);font-weight:700;letter-spacing:.08em}
+.ring .flag{position:absolute;left:50%;top:50%;width:84px;margin:-58px 0 0 -42px;opacity:0;transform:scale(.3) translateY(30px);transition:all .7s var(--spring)}
+.prog.done .ring .ctr{opacity:0;transform:scale(.6);transition:all .4s}
+.prog.done .ring .flag{opacity:1;transform:none}
+.prog.done .ring{animation:pop .7s var(--spring)}
+.flag .fl{transform-origin:47px 18px;animation:wave3 1s ease-in-out infinite alternate}
+@keyframes wave3{to{transform:skewY(-8deg) scaleX(.9)}}
+.prog p{color:var(--ink2);font-size:15px;margin:6px 0 14px;min-height:24px;transition:color .4s}
+.prog.done p{color:var(--teal);font-weight:800}
+.mbar{height:8px;border-radius:99px;background:var(--tl);overflow:hidden;margin-bottom:18px}
+.mbar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--teal3),var(--teal));border-radius:99px;transition:width 1s var(--spring);position:relative}
+.mbar i::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent,rgba(255,255,255,.7),transparent);animation:sweep 1.8s linear infinite}
+@keyframes sweep{from{transform:translateX(-100%)}to{transform:translateX(100%)}}
+.send{width:100%}
+.send .pl{display:inline-block;transition:transform .5s var(--spring)}
+.send:hover .pl{transform:translate(4px,-4px) rotate(-10deg)}
+.send.ready{animation:readyp 1.6s ease-in-out infinite}
+@keyframes readyp{50%{box-shadow:0 0 0 10px rgba(37,211,102,.18),0 14px 30px -12px rgba(37,211,102,.75);transform:translateY(-2px)}}
+.send.flying .pl{animation:planefly .9s var(--ease) forwards}
+@keyframes planefly{60%{transform:translate(60px,-40px) rotate(-20deg);opacity:0}61%{transform:translate(-60px,20px);opacity:0}100%{transform:none;opacity:1}}
+.rst{margin-top:12px;font-size:13px;color:var(--mute)}
+.groups{display:grid;gap:14px}
+.grp{background:#fff;border:1px solid var(--line);border-radius:24px;padding:18px 20px;animation:rise .55s var(--spring) both;transition:border-color .5s,box-shadow .5s,transform .5s var(--spring)}
+.grp.full{border-color:var(--teal3);box-shadow:0 18px 40px -26px rgba(23,126,120,.6)}
+.grp .gh{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.grp h3{font-size:24px;flex:1}
+.grp .cnt{font:800 12px var(--sans);color:var(--teal);background:var(--tl);padding:4px 10px;border-radius:999px;transition:transform .4s var(--spring)}
+.grp .cnt.bump{animation:pop .45s var(--spring)}
+.grp .ok2{font:800 12px var(--sans);color:#fff;background:var(--teal);padding:4px 10px;border-radius:999px;transform:scale(0);transition:transform .5s var(--spring)}
+.grp.full .ok2{transform:scale(1)}
+.grp .gbar{height:4px;border-radius:9px;background:var(--tl);margin-bottom:6px;overflow:hidden}
+.grp .gbar i{display:block;height:100%;width:0;background:var(--teal3);transition:width .7s var(--spring)}
+.it{display:flex;align-items:center;gap:12px;padding:11px 10px;border-radius:14px;cursor:pointer;position:relative;overflow:hidden;isolation:isolate;transition:transform .35s var(--spring)}
+.it::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(95,207,196,.28),rgba(95,207,196,.08));transform:scaleX(0);transform-origin:left;transition:transform .55s var(--ease);z-index:-1}
+.it:hover{transform:translateX(5px)}
+.it:hover::before{transform:scaleX(.06)}
+.it input{position:absolute;opacity:0;pointer-events:none}
+.it input:checked~.tx::after{transform:scaleX(1)}
+.it.on::before{transform:scaleX(1)}
+.box{flex:0 0 28px;height:28px;border-radius:9px;border:2px solid #c9d6d4;display:grid;place-items:center;position:relative;transition:background .3s,border-color .3s,transform .45s var(--spring)}
+.box svg{width:15px;height:15px;stroke:#fff;stroke-width:3.4;fill:none;stroke-dasharray:24;stroke-dashoffset:24;transition:stroke-dashoffset .4s .12s var(--ease)}
+.box::after{content:"";position:absolute;inset:-2px;border-radius:9px;border:2px solid var(--teal3);opacity:0}
+.it input:checked+.box{background:var(--teal);border-color:var(--teal);transform:scale(1.15) rotate(-6deg)}
+.it input:checked+.box svg{stroke-dashoffset:0}
+.it.on .box::after{animation:ripple .6s ease-out}
+@keyframes ripple{from{opacity:1;transform:scale(1)}to{opacity:0;transform:scale(2.1)}}
+.it input:focus-visible+.box{box-shadow:0 0 0 4px rgba(23,126,120,.25)}
+.tx{position:relative;transition:color .4s}
+.tx::after{content:"";position:absolute;left:0;right:0;top:55%;height:2px;background:var(--teal);transform:scaleX(0);transform-origin:left;transition:transform .45s .1s var(--ease)}
+.it.on .tx{color:var(--mute)}
+.conf{position:fixed;inset:0;pointer-events:none;z-index:70;overflow:hidden}
+.conf i{position:absolute;top:-20px;width:10px;height:14px;border-radius:2px;animation:fall var(--d) cubic-bezier(.2,.6,.4,1) forwards}
+@keyframes fall{to{transform:translate(var(--x),110vh) rotate(var(--r));opacity:.9}}
+@media (max-width:980px){.chk{grid-template-columns:1fr}.prog{position:relative;top:0}}
+</style>
+<section class="sec" id="bag">
+  <div class="w">
+    <span class="kick rv">Чек-лист</span>
+    <h2 class="rv d1">Что взять с собой</h2>
+    <p class="lead rv d2">Выберите тип маршрута и отмечайте вещи. Когда соберёте всё, отправьте список себе в WhatsApp.</p>
+    <div class="chk">
+      <div class="prog rv" id="prog">
+        <div class="tabs" id="bTabs"></div>
+        <div class="ring">
+          <svg viewBox="0 0 190 190"><defs><linearGradient id="rg" x1="0" x2="1"><stop offset="0" stop-color="#5fcfc4"/><stop offset="1" stop-color="#177e78"/></linearGradient></defs><g class="rr"><circle class="bgc" cx="95" cy="95" r="74"/><circle class="fg" id="rgFg" cx="95" cy="95" r="74"/></g><circle class="dot" id="rgDot" cx="95" cy="21" r="8"/></svg>
+          <div class="ctr"><b id="rgN">0%</b><small>СОБРАНО</small></div>
+          <svg class="flag" viewBox="0 0 94 84" aria-hidden="true"><path d="M4 80 L40 26 L54 46 L64 34 L90 80Z" fill="#177e78"/><path d="M40 26 L46 35 L40 33 L35 38 L33 34Z" fill="#fff"/><rect x="45" y="6" width="3" height="30" fill="#1b2228"/><path class="fl" d="M48 6 L76 12 L48 20Z" fill="#ef7b5a"/></svg>
+        </div>
+        <p id="rgT">Собрано 0 из 0</p>
+        <div class="mbar"><i id="mbar"></i></div>
+        <a class="btn btn-wa send" id="bagWa" target="_blank" rel="noopener"><span class="pl">✈</span><span id="bagWaT">Отправить список себе</span></a>
+        <div><button type="button" class="link rst" id="bagRst">Сбросить отметки</button></div>
+      </div>
+      <div class="groups" id="groups"></div>
+    </div>
+  </div>
+</section>
+<div class="conf" id="conf" aria-hidden="true"></div>
+
+<style>
+.rsec{padding:110px 0}
+.rhead{display:inline-block;padding:22px 30px;margin-bottom:34px}
+.rhead h2{margin:8px 0 4px}.rhead p{color:var(--ink2);font-size:15px}
+.rcloud{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 10px;max-width:1100px;margin:0 auto;position:relative}
+.rcloud.scat{display:block;transition:height .4s}
+.rcloud.scat .rchip{position:absolute;margin:0}
+.rchip.s1{font-size:.92em}.rchip.s3{font-size:1.08em}
+.rchip{font-size:13px;display:flex;align-items:center;gap:8px;border:0;cursor:pointer;background:rgba(255,255,255,.93);border-radius:999px;padding:6px 13px 6px 6px;white-space:nowrap;box-shadow:0 16px 34px -20px rgba(10,40,50,.6);text-align:left;animation:hang var(--t,6s) ease-in-out infinite;animation-delay:var(--dl,0s);--rot:0deg;--ax:0px;--ay:-7px;transition:transform .4s var(--spring),box-shadow .3s,background .3s,opacity .3s}
+.rchip:hover{transform:translateY(-6px) scale(1.06)!important;box-shadow:0 24px 44px -20px rgba(10,40,50,.7);background:#fff;animation-play-state:paused}
+.rchip:focus-visible{outline:3px solid var(--teal3);outline-offset:3px}
+.rchip.big{padding:7px 15px 7px 7px}
+.rchip .av{flex:0 0 2.1em;height:2.1em;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:800;font-size:.9em}
+.rchip .rn{display:block;font-weight:800;font-size:1em;line-height:1.2}
+.rchip .rt2{display:block;font-size:.86em;color:var(--mute);line-height:1.25}
+.rchip.act{opacity:0}
+@keyframes hang{0%,100%{transform:translate(0,0) rotate(var(--rot))}35%{transform:translate(var(--ax),var(--ay)) rotate(calc(var(--rot) * -.6))}70%{transform:translate(calc(var(--ax) * -.6),calc(var(--ay) * -.5)) rotate(var(--rot))}}
+.rsrc{margin-top:26px;text-align:center;font-size:13px;color:var(--ink2)}
+.rsrc span{background:rgba(255,253,249,.85);padding:6px 12px;border-radius:999px}
+.rov{position:fixed;inset:0;z-index:80;background:rgba(12,30,36,.35);backdrop-filter:blur(3px);opacity:0;pointer-events:none;transition:opacity .35s}
+.rov.on{opacity:1;pointer-events:auto}
+.rcard{position:fixed;left:50%;top:50%;width:min(520px,calc(100vw - 32px));background:#fff;border-radius:26px;padding:30px 28px 24px;box-shadow:0 40px 90px -30px rgba(0,20,30,.6);transform-origin:0 0;z-index:81;visibility:hidden}
+.rcard.on{visibility:visible}
+.rcard .stars{font-size:18px}
+.rcard p{font-family:var(--serif);font-size:clamp(20px,2.6vw,25px);line-height:1.35;margin:10px 0 18px}
+.rcard .who{display:flex;align-items:center;gap:12px}
+.rcard .who .av{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:800}
+.rcard .who small{display:block;color:var(--mute);font-size:13px}
+.rcard .rx{position:absolute;top:12px;right:12px;width:36px;height:36px;border-radius:50%;border:0;background:var(--tl);cursor:pointer;font-size:20px;transition:transform .3s var(--spring)}
+.rcard .rx:hover{transform:rotate(90deg)}
+.rcard .nav2{display:flex;gap:8px;margin-top:18px}
+.rcard .nav2 button{flex:1;border:1px solid var(--line);background:#fff;border-radius:999px;padding:10px;cursor:pointer;font-weight:700;color:var(--teal);transition:background .25s,transform .3s var(--spring)}
+.rcard .nav2 button:hover{background:var(--tl);transform:translateY(-2px)}
+@media (max-width:560px){.rchip .rt2{display:none}.rchip{padding:6px 14px 6px 6px}}
+</style>
+<section class="win rsec" id="revs">
+  <svg class="wtop" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 H1440 V20 C1200 60 960 0 720 30 C480 60 240 0 0 30Z" fill="#fffdf9"/></svg>
+  <div class="w" style="text-align:center">
+    <div class="rhead glass rv"><span class="kick">Отзывы</span><h2>Что говорят туристы</h2><p>Нажмите на любой отзыв, чтобы прочитать его целиком</p></div>
+    <div class="rcloud" id="rcloud"></div>
+    <p class="rsrc"><span>Отзывы взяты из вашей карточки в 2ГИС (4,8, 20 оценок)</span></p>
+  </div>
+  <svg class="wbot" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60 H1440 V30 C1200 0 960 60 720 30 C480 0 240 60 0 30Z" fill="#fffdf9"/></svg>
+</section>
+<div class="rov" id="rov"></div>
+<div class="rcard" id="rcard" role="dialog" aria-modal="true" aria-label="Отзыв"><button class="rx" id="rx" type="button" aria-label="Закрыть">×</button><div id="rcB"></div><div class="nav2"><button type="button" id="rPrev">← Предыдущий</button><button type="button" id="rNext">Следующий →</button></div></div>
+
+<style>
+.faq{max-width:840px;margin:30px auto 0}
+.acc{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:border-color .35s,transform .35s var(--ease),box-shadow .35s}
+.acc+.acc{margin-top:12px}
+.acc:hover{border-color:var(--teal3);transform:translateX(4px)}
+.acc.open{border-color:var(--teal);box-shadow:var(--sh)}
+.acc .q{width:100%;display:flex;justify-content:space-between;align-items:center;gap:16px;text-align:left;background:none;border:0;padding:20px 22px;font-weight:700;font-size:16.5px;cursor:pointer}
+.pl{flex:0 0 32px;height:32px;border-radius:50%;background:var(--tl);position:relative;transition:transform .5s var(--spring),background .3s}
+.pl::before,.pl::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:2px;background:var(--teal);border-radius:2px;transform:translate(-50%,-50%);transition:transform .4s var(--spring),background .3s}
+.pl::after{transform:translate(-50%,-50%) rotate(90deg)}
+.acc.open .pl{background:var(--teal);transform:rotate(180deg)}
+.acc.open .pl::before,.acc.open .pl::after{background:#fff}
+.acc.open .pl::after{transform:translate(-50%,-50%) rotate(0)}
+.acc .a{display:grid;grid-template-rows:0fr;transition:grid-template-rows .5s var(--ease)}
+.acc.open .a{grid-template-rows:1fr}
+.acc .a>div{overflow:hidden}
+.acc .a p{padding:0 22px 20px;color:var(--ink2);opacity:0;transform:translateY(-8px);transition:opacity .45s .05s,transform .45s .05s var(--ease)}
+.acc.open .a p{opacity:1;transform:none}
+</style>
+<section class="sec" id="faq">
+  <div class="w">
+    <div style="text-align:center"><span class="kick rv">Вопросы</span><h2 class="rv d1">Частые вопросы</h2></div>
+    <div class="faq" id="faqL"></div>
+  </div>
+</section>
+
+<style>
+.fg2{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:30px;align-items:start}
+.fl{position:relative;margin-bottom:16px}
+.fl input,.fl textarea,.fl select{width:100%;height:58px;border:1.5px solid var(--line);border-radius:14px;padding:22px 16px 6px;font:500 16px var(--sans);background:#fff;color:var(--ink);transition:border-color .3s,box-shadow .3s,padding .25s;outline:0;-webkit-appearance:none;appearance:none}
+.fl textarea{height:110px;resize:vertical;padding-top:26px}
+.fl label{position:absolute;left:16px;top:18px;color:var(--mute);font-size:16px;pointer-events:none;transition:all .3s var(--ease)}
+.fl input:focus,.fl textarea:focus,.fl select:focus{border-color:var(--teal);box-shadow:0 0 0 4px rgba(31,111,143,.14)}
+.fl input:focus+label,.fl input:not(:placeholder-shown)+label,.fl textarea:focus+label,.fl textarea:not(:placeholder-shown)+label,.fl select+label{top:8px;font-size:12px;color:var(--teal)}
+.fl.sel::after{content:"";position:absolute;right:18px;top:24px;width:8px;height:8px;border-right:2px solid var(--mute);border-bottom:2px solid var(--mute);transform:rotate(45deg);pointer-events:none}
+.fl.bad input{border-color:var(--err);animation:shake .45s}
+.err{color:var(--err);font-size:13px;max-height:0;overflow:hidden;transition:max-height .3s,margin .3s}
+.err.on{max-height:40px;margin-top:6px}
+.phone .pre{position:absolute;left:16px;top:24px;font:500 16px var(--sans);color:var(--ink);opacity:0;transition:opacity .25s;pointer-events:none}
+.phone.f input{padding-left:42px}.phone.f .pre{opacity:1}
+.ok{display:none;margin-top:14px;padding:12px 14px;border-radius:14px;background:#e8f6ee;color:#1f7a47;font-size:14px}
+.ok.on{display:block;animation:rise .5s var(--spring)}
+.cnt{display:grid;gap:12px}
+.ci{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px 18px;transition:transform .4s var(--spring),box-shadow .3s,border-color .3s}
+a.ci:hover{transform:translateX(8px);box-shadow:var(--sh);border-color:var(--teal)}
+.ci .ic{width:44px;height:44px;border-radius:13px;background:var(--tl);color:var(--teal);display:grid;place-items:center;flex:none;transition:transform .5s var(--spring),background .3s,color .3s}
+a.ci:hover .ic{transform:rotate(-10deg) scale(1.1);background:var(--teal);color:#fff}
+.ci .ic svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ci b{display:block;font-size:15px}.ci span{font-size:13.5px;color:var(--mute)}
+@media (max-width:980px){.fg2{grid-template-columns:1fr}}
+</style>
+<section class="sec alt" id="contact">
+  <div class="w">
+    <span class="kick rv">Контакты</span>
+    <h2 class="rv d1">Оставьте заявку</h2>
+    <div class="fg2">
+      <form class="panel rv" id="form" novalidate>
+        <div class="fl" id="fN"><input id="nm" maxlength="40" autocomplete="name" placeholder=" "><label for="nm">Ваше имя</label><div class="err" id="nmErr">Напишите имя буквами, от 2 символов</div></div>
+        <div class="fl phone" id="fP"><span class="pre">+7</span><input id="ph" inputmode="tel" autocomplete="tel-national" placeholder=" " maxlength="15"><label for="ph">Телефон</label><div class="err" id="phErr">Введите номер полностью</div></div>
+        <div class="fl sel"><select id="dd"></select><label for="dd">Маршрут</label></div>
+        <div class="fl"><textarea id="cm" maxlength="400" placeholder=" "></textarea><label for="cm">Когда удобно, сколько человек, есть ли дети</label></div>
+        <label class="agree" id="fA"><input type="checkbox" id="agree"><i class="box"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></svg></i><span>Я даю <a href="#" class="link" data-doc="consent">согласие на обработку персональных данных</a> и принимаю <a href="#" class="link" data-doc="policy">политику конфиденциальности</a></span></label>
+        <div class="err" id="agErr">Нужно ваше согласие, иначе мы не сможем принять заявку</div>
+        <button class="btn btn-p" type="submit" style="width:100%">Отправить заявку в WhatsApp</button>
+        <div class="ok" id="ok">Готово! Открываем WhatsApp с вашей заявкой.</div>
+      </form>
+      <div class="cnt rv d1">
+        <a class="ci" data-wa="Здравствуйте! Хочу на экскурсию."><div class="ic"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></div><div><b>WhatsApp</b><span>+7 988 783-24-83 · ответим быстро</span></div></a>
+        <a class="ci" href="tel:+79887832483"><div class="ic"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></div><div><b>Позвонить</b><span>+7 988 783-24-83</span></div></a>
+        <a class="ci" href="mailto:djagard@mail.ru"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></div><div><b>Почта</b><span>djagard@mail.ru</span></div></a>
+        <a class="ci" href="https://2gis.ru/makhachkala/firm/70000001023325980" target="_blank" rel="noopener"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div><div><b>ул. Магомета Гаджиева, 7, офис 2, 1 этаж</b><span>Советский район, Махачкала · открыть в 2ГИС</span></div></a>
+        <div class="ci"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><div><b>9:00-18:00, обед 12:00-13:00</b><span>оплата картой, наличными или через банк</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<style>
+footer{background:var(--ink);color:#c9d1d6;padding:40px 0 110px;font-size:14px}
+footer .w{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}
+footer .logo{color:#fff}footer .logo small{color:#9aa6ad}
+footer a.tm{color:#8fd3ea;text-decoration:underline}
+.dock{position:fixed;right:18px;bottom:18px;z-index:60;display:flex;flex-direction:column;gap:12px;align-items:flex-end}
+.fab{width:60px;height:60px;border-radius:50%;display:grid;place-items:center;border:0;cursor:pointer;transition:transform .4s var(--spring),box-shadow .3s;position:relative}
+.fab:hover{transform:scale(1.1) rotate(-6deg)}
+.fab.wa{background:var(--wa);box-shadow:0 14px 30px -10px rgba(37,211,102,.9)}
+.fab.wa::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid var(--wa);animation:ringp 2.4s infinite}
+@keyframes ringp{to{transform:scale(1.6);opacity:0}}
+.fab.hp{background:linear-gradient(135deg,var(--teal3),var(--teal));box-shadow:0 14px 30px -10px rgba(31,111,143,.9)}
+.fab .badge-n{position:absolute;top:-3px;right:-3px;width:20px;height:20px;border-radius:50%;background:var(--coral);color:#fff;font-size:12px;font-weight:800;display:grid;place-items:center;transform:scale(0);transition:transform .4s var(--spring)}
+.fab.hp.ping .badge-n{transform:scale(1)}
+.fab .tip{position:absolute;right:72px;white-space:nowrap;background:#fff;color:var(--ink);border:1px solid var(--line);font-size:13px;font-weight:600;padding:7px 12px;border-radius:10px;opacity:0;transform:translateX(8px);transition:all .3s var(--ease);pointer-events:none;box-shadow:var(--sh)}
+.fab:hover .tip{opacity:1;transform:none}
+.nudge{position:fixed;right:90px;bottom:24px;z-index:61;width:min(300px,calc(100vw - 120px));background:#fff;border:1px solid #bfdde8;border-radius:20px 20px 6px 20px;padding:16px;box-shadow:0 24px 60px -20px rgba(0,40,60,.45);opacity:0;transform:translateY(14px) scale(.9);transform-origin:bottom right;pointer-events:none;transition:opacity .4s var(--ease),transform .5s var(--spring)}
+.nudge.on{opacity:1;transform:none;pointer-events:auto}
+.nudge p{font-size:15px;margin-bottom:10px;padding-right:18px}
+.nudge .x{position:absolute;top:8px;right:8px;width:26px;height:26px;border-radius:50%;border:0;background:var(--tl);cursor:pointer;transition:transform .3s var(--spring)}
+.nudge .x:hover{transform:rotate(90deg)}
+.qb{display:flex;flex-wrap:wrap;gap:6px}
+.qb button,.qr button{border:1px solid #bfdde8;background:#fff;color:var(--teal);border-radius:999px;padding:6px 12px;font-size:13px;font-weight:600;cursor:pointer;transition:background .25s,transform .25s var(--spring),border-color .25s}
+.qb button:hover,.qr button:hover{background:var(--tl);border-color:var(--teal);transform:translateY(-2px)}
+.chat{position:fixed;right:18px;bottom:162px;z-index:62;width:min(390px,calc(100vw - 24px));height:min(560px,calc(100svh - 190px));display:flex;flex-direction:column;background:#fff;border:1px solid #bfdde8;border-radius:24px;box-shadow:0 30px 80px -20px rgba(0,40,60,.5);overflow:hidden;transform-origin:bottom right;opacity:0;transform:translateY(16px) scale(.92);pointer-events:none;transition:opacity .35s var(--ease),transform .45s var(--spring)}
+.chat.open{opacity:1;transform:none;pointer-events:auto}
+.ch-h{display:flex;align-items:center;gap:12px;padding:16px 18px;background:linear-gradient(135deg,var(--teal2),var(--teal));color:#fff}
+.ch-h .avt{width:42px;height:42px;border-radius:50%;background:#fff;display:grid;place-items:center;color:var(--teal);animation:floaty 4s ease-in-out infinite}
+.ch-h .avt svg{width:26px;height:26px}
+.ch-h b{display:block;font-size:15px}
+.ch-h small{font-size:12px;opacity:.9;display:flex;align-items:center;gap:6px}
+.ch-h small::before{content:"";width:7px;height:7px;border-radius:50%;background:#7dffb8}
+.ch-x{margin-left:auto;width:36px;height:36px;border-radius:50%;border:0;background:rgba(255,255,255,.18);color:#fff;font-size:20px;cursor:pointer;transition:transform .35s var(--spring)}
+.ch-x:hover{transform:rotate(90deg)}
+.ch-b{flex:1;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:10px;background:#f5f9fa}
+.m{max-width:86%;padding:10px 14px;border-radius:16px;font-size:15px;line-height:1.5;animation:rise .35s var(--spring)}
+.m.bot{background:#fff;border:1px solid var(--line);border-bottom-left-radius:4px;align-self:flex-start}
+.m.me{background:linear-gradient(135deg,var(--teal2),var(--teal));color:#fff;border-bottom-right-radius:4px;align-self:flex-end}
+.acts{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.acts button,.acts a{border:0;background:var(--teal);color:#fff;border-radius:999px;padding:6px 12px;font-size:13px;font-weight:700;cursor:pointer;transition:transform .25s var(--spring)}
+.acts a.wa{background:var(--wa);color:#05290f}
+.acts button:hover,.acts a:hover{transform:translateY(-2px)}
+.typing{display:flex;gap:4px;padding:14px}
+.typing span{width:7px;height:7px;border-radius:50%;background:var(--mute);animation:dots 1s infinite}
+.typing span:nth-child(2){animation-delay:.15s}.typing span:nth-child(3){animation-delay:.3s}
+@keyframes dots{50%{transform:translateY(-5px);opacity:.4}}
+.qr{display:flex;gap:8px;overflow-x:auto;padding:10px 16px;scrollbar-width:none;background:#f5f9fa}
+.qr::-webkit-scrollbar{display:none}
+.qr button{flex:0 0 auto}
+.ch-f{display:flex;gap:8px;padding:12px;border-top:1px solid var(--line)}
+.ch-f input{flex:1;height:46px;border-radius:999px;border:1px solid var(--line);padding:0 16px;font:400 16px var(--sans);transition:border-color .3s;outline:0}
+.ch-f input:focus{border-color:var(--teal)}
+.ch-f button{width:46px;height:46px;border-radius:50%;border:0;background:var(--teal);cursor:pointer;display:grid;place-items:center;transition:transform .3s var(--spring)}
+.ch-f button:hover{transform:scale(1.1) rotate(-12deg)}
+@media (max-width:560px){.nudge{right:84px;width:calc(100vw - 104px)}}
+</style>
+<footer>
+  <div class="w">
+    <a href="#top" class="logo"><svg><use href="#crown"/></svg><div><b>ДЖАГА</b><small>Махачкала</small></div></a>
+    <div class="fdocs"><a href="#" data-doc="policy">Политика конфиденциальности</a><a href="#" data-doc="consent">Согласие на обработку данных</a><a href="#" data-doc="terms">Условия заказа</a></div>
+    <div>Туристическая фирма «Джага» · ИНН и ОГРН: добавим · Реестровый номер туроператора: добавим<br>Информация на сайте не является публичной офертой · Сайт: <a class="tm" href="https://tamam-site.website.yandexcloud.net/" target="_blank" rel="noopener">Tamam</a></div>
+  </div>
+</footer>
+
+<style>
+.agree{display:flex;gap:12px;align-items:flex-start;font-size:13.5px;color:var(--ink2);margin:4px 0 6px;cursor:pointer;line-height:1.45}
+.agree input{position:absolute;opacity:0;pointer-events:none}
+.agree .box{margin-top:1px}
+.agree input:checked+.box{background:var(--teal);border-color:var(--teal);transform:scale(1.1)}
+.agree input:checked+.box svg{stroke-dashoffset:0}
+.agree input:focus-visible+.box{box-shadow:0 0 0 4px rgba(23,126,120,.25)}
+.agree.bad .box{border-color:var(--err);animation:shake .4s}
+#agErr{margin:-2px 0 10px}
+.fdocs{display:flex;flex-wrap:wrap;gap:6px 16px;width:100%}
+.fdocs a{color:#8fd3ea;text-decoration:underline;text-underline-offset:3px}
+.ck{position:fixed;left:16px;bottom:16px;z-index:65;width:min(420px,calc(100vw - 110px));background:#fff;border:1px solid var(--line);border-radius:20px;padding:16px 18px;box-shadow:0 24px 60px -24px rgba(0,30,40,.5);display:flex;gap:14px;align-items:center;font-size:13.5px;color:var(--ink2);transform:translateY(140%);opacity:0;transition:transform .6s var(--spring),opacity .4s}
+.ck.on{transform:none;opacity:1}
+.ck .btn{padding:11px 18px;font-size:14px;flex:none}
+.docv{position:fixed;inset:0;z-index:90;background:rgba(12,30,36,.45);display:grid;place-items:center;padding:16px;opacity:0;pointer-events:none;transition:opacity .3s}
+.docv.on{opacity:1;pointer-events:auto}
+.docw{background:#fff;border-radius:24px;width:min(720px,100%);max-height:86svh;display:flex;flex-direction:column;transform:translateY(24px) scale(.97);transition:transform .45s var(--spring);box-shadow:0 40px 90px -30px rgba(0,20,30,.6)}
+.docv.on .docw{transform:none}
+.doch{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 22px;border-bottom:1px solid var(--line)}
+.doch h3{font-size:26px}
+.doch button{width:38px;height:38px;border-radius:50%;border:0;background:var(--tl);font-size:20px;cursor:pointer;flex:none;transition:transform .3s var(--spring)}
+.doch button:hover{transform:rotate(90deg)}
+#docB{padding:18px 22px 24px;overflow:auto;font-size:15px;color:var(--ink2)}
+#docB h4{color:var(--ink);font-size:15.5px;margin:14px 0 4px}
+#docB .dis{margin-top:18px;padding:12px 14px;border-radius:12px;background:var(--sand);font-size:13px}
+@media (max-width:560px){.ck{flex-direction:column;align-items:stretch;width:calc(100vw - 32px);bottom:90px}}
+</style>
+<div class="ck" id="ck" role="region" aria-label="Cookie"><span>Мы используем cookie, чтобы сайт работал корректно. Подробнее в <a href="#" class="link" data-doc="policy">политике конфиденциальности</a>.</span><button type="button" class="btn btn-p" id="ckOk">Принять</button></div>
+<div class="docv" id="doc" role="dialog" aria-modal="true" aria-labelledby="docH"><div class="docw"><div class="doch"><h3 id="docH">Документ</h3><button type="button" id="docX" aria-label="Закрыть">×</button></div><div id="docB"></div></div></div>
+<div class="dock">
+  <a class="fab wa" data-wa="Здравствуйте! Хочу на экскурсию." aria-label="WhatsApp"><span class="tip">Написать в WhatsApp</span><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 13.9c-.2.6-1.3 1.2-1.8 1.2s-1 .3-3.4-.7a11.7 11.7 0 0 1-4.6-4.1c-.4-.6-1-1.7-1-2.8s.6-1.7.9-2c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 1.9c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l1.8.9c.3.1.5.2.5.3.1.2.1.6-.1 1.2z"/></svg></a>
+  <button class="fab hp" id="hpBtn" type="button" aria-label="Помощник" aria-expanded="false"><span class="tip">Помощник сайта</span><span class="badge-n">1</span><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M8.5 11h.01M12 11h.01M15.5 11h.01"/></svg></button>
+</div>
+<div class="nudge" id="nudge" role="status">
+  <button class="x" id="nx" aria-label="Закрыть">×</button>
+  <p>Здравствуйте! ⛰ Я помощник сайта «Джага». Подсказать маршрут или как записаться?</p>
+  <div class="qb" id="nqb"><button type="button">Куда поехать?</button><button type="button">Как записаться</button><button type="button">С детьми</button></div>
+</div>
+<div class="chat" id="chat" role="dialog" aria-label="Помощник сайта">
+  <div class="ch-h"><div class="avt"><svg><use href="#crown"/></svg></div><div><b>Помощник «Джага»</b><small>Отвечает сразу</small></div><button class="ch-x" id="chX" aria-label="Закрыть">×</button></div>
+  <div class="ch-b" id="chB"></div>
+  <div class="qr" id="qr"></div>
+  <form class="ch-f" id="chF"><input id="chI" maxlength="200" placeholder="Напишите вопрос" autocomplete="off" aria-label="Вопрос"><button aria-label="Отправить"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4z"/></svg></button></form>
+</div>
+
+<script>
+(function(){
+"use strict";
+var D=document,$=function(s){return D.querySelector(s)},$$=function(s){return [].slice.call(D.querySelectorAll(s))};
+function safe(f){try{f()}catch(e){if(window.console)console.warn(e)}}
+function sess(k,v){try{if(v===undefined)return sessionStorage.getItem(k);sessionStorage.setItem(k,v)}catch(e){return null}}
+var RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+var WA='79887832483';
+function wa(t){return 'https://wa.me/'+WA+'?text='+encodeURIComponent(t)}
+function rub(n){return Math.round(n).toLocaleString('ru-RU').replace(/[\u00a0\u202f,]/g,' ')+' ₽'}
+function pl(n,f){n=Math.abs(n)%100;var a=n%10;if(n>10&&n<20)return f[2];if(a>1&&a<5)return f[1];if(a===1)return f[0];return f[2]}
+function countTo(el,to,pre,suf){var from=+(el.dataset.v||0);el.dataset.v=to;if(RM){el.textContent=pre+rub(to)+suf;return}var t0=null;function s(ts){if(!t0)t0=ts;var k=Math.min(1,(ts-t0)/500);el.textContent=pre+rub(from+(to-from)*(1-Math.pow(1-k,3)))+suf;if(k<1)requestAnimationFrame(s)}requestAnimationFrame(s);el.classList.remove('flash');void el.offsetWidth;el.classList.add('flash')}
+
+var DEST=[
+ {id:'sul',n:'Сулакский каньон и бархан Сарыкум',s:'Сулакский каньон',c:'СУЛ',d:'Один из самых глубоких каньонов Европы и песчаный бархан',hot:1,big:1,bg:'linear-gradient(160deg,#5fd6c8 0%,#1f9d93 55%,#0f5c57 100%)',art:'canyon'},
+ {id:'der',n:'Дербент, Нарын-Кала, экраноплан «Лунь»',s:'Дербент',c:'ДЕР',d:'Древняя крепость и легендарный экраноплан',bg:'linear-gradient(170deg,#f6c27a 0%,#d98a4f 55%,#7d3f26 100%)',art:'fort'},
+ {id:'derv',n:'Вечерний Дербент',s:'Вечерний Дербент',c:'ДЕР',d:'Старый город в вечерних огнях',bg:'linear-gradient(170deg,#4b5d9b 0%,#2c3466 55%,#161a38 100%)',art:'night'},
+ {id:'gor',n:'Башни Гоора, древний Кахиб',s:'Гоор и Кахиб',c:'ГОР',d:'Сторожевые башни и заброшенный аул в горах',bg:'linear-gradient(165deg,#c9b38a 0%,#8f7650 55%,#4d3c26 100%)',art:'tower'},
+ {id:'hun',n:'Хунзах и Матлас',s:'Хунзах',c:'ХУН',d:'Водопады, плато и обрывы горного Дагестана',big:1,bg:'linear-gradient(160deg,#9fd8a8 0%,#4a9a62 55%,#22553a 100%)',art:'fall'},
+ {id:'sal',n:'Салтинский водопад и село-призрак Гамсутль',s:'Салта и Гамсутль',c:'ГАМ',d:'Водопад в пещере и аул на вершине скалы',bg:'linear-gradient(165deg,#a8c7d8 0%,#5b86a0 55%,#2b4559 100%)',art:'tower'},
+ {id:'sam',n:'Самурский лес и Хучни (Ханагский водопад)',s:'Самурский лес',c:'САМ',d:'Реликтовый лиановый лес и водопад',bg:'linear-gradient(160deg,#b5e3a0 0%,#5b9c4a 55%,#2a5326 100%)',art:'forest'},
+ {id:'kez',n:'Кезеной-Ам и Хой',s:'Кезеной-Ам',c:'КЕЗ',d:'Горное озеро и древнее село в Чечне',bg:'linear-gradient(160deg,#8fd0f0 0%,#3d8fbf 55%,#1d4d73 100%)',art:'lake'},
+ {id:'gro',n:'Грозный, Аргун, Шали',s:'Грозный',c:'ГРЗ',d:'Мечети и современные города Чечни',big:1,bg:'linear-gradient(165deg,#ffd0a8 0%,#d48a6a 60%,#6b3a3f 100%)',art:'dome'}
+];
+var ART={
+ canyon:'<svg class="art" viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice"><circle cx="320" cy="60" r="30" fill="#fff6c9" opacity=".85"/><g fill="#3d2a17" opacity=".42"><path d="M0 110 L90 90 L150 260 L0 260Z"/><path d="M400 100 L300 90 L240 260 L400 260Z"/></g><path d="M150 260 C170 200 200 180 195 130 C205 180 230 200 240 260Z" fill="#7ff0e2" opacity=".55"/></svg>',
+ fort:'<svg class="art" viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice"><circle cx="90" cy="64" r="26" fill="#fff3d6" opacity=".85"/><g fill="#4a2414" opacity=".42"><path d="M40 260 V150 h20 v-14 h14 v14 h20 v-14 h14 v14 h20 v-14 h14 v14 h20 V260Z"/><rect x="190" y="110" width="44" height="150"/><path d="M186 110 h52 l-8 -18 h-36z"/><path d="M250 260 V170 h110 V260Z"/></g></svg>',
+ night:'<svg class="art" viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice"><circle cx="320" cy="54" r="20" fill="#fff8d8" opacity=".9"/><g fill="#fff" opacity=".7"><circle cx="60" cy="40" r="1.6"/><circle cx="140" cy="70" r="1.2"/><circle cx="230" cy="34" r="1.4"/><circle cx="370" cy="110" r="1.2"/></g><g fill="#0c0f24" opacity=".6"><path d="M0 260 V170 h40 v-20 h30 v20 h50 v-34 h40 v34 h60 v-24 h40 v24 h60 v-40 h40 v40 h40 V260Z"/></g><g fill="#ffd27a"><rect x="58" y="180" width="6" height="8"/><rect x="134" y="160" width="6" height="8"/><rect x="214" y="186" width="6" height="8"/><rect x="300" y="170" width="6" height="8"/></g></svg>',
+ tower:'<svg class="art" viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice"><circle cx="320" cy="62" r="26" fill="#fff4cf" opacity=".8"/><g fill="#2f2416" opacity=".45"><path d="M0 260 L120 150 L230 260Z"/><path d="M150 260 L290 120 L400 230 V260Z"/><rect x="250" y="70" width="26" height="70"/><path d="M246 70 h34 l-17 -20z"/><rect x="110" y="110" width="20" height="50"/><path d="M106 110 h28 l-14 -16z"/></g></svg>',
+ fall:'<svg class="art" viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice"><g fill="#173b26" opacity=".45"><path d="M0 70 L160 60 L170 260 L0 260Z"/><path d="M400 80 L230 64 L224 260 L400 260Z"/></g><path d="M170 62 C176 120 172 190 178 260 L220 260 C214 190 222 120 228 64Z" fill="#fff" opacity=".55"/><ellipse cx="198" cy="252" rx="60" ry="10" fill="#fff" opacity=".35"/></svg>',
+ forest:'<svg class="art" viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice"><circle cx="310" cy="60" r="26" fill="#fff6c9" opacity=".75"/><g fill="#12301a" opacity=".45"><path d="M40 260 L80 120 L120 260Z"/><path d="M100 260 L150 90 L200 260Z"/><path d="M190 260 L230 130 L270 260Z"/><path d="M250 260 L300 100 L350 260Z"/><path d="M330 260 L370 140 L400 260Z"/></g></svg>',
+ lake:'<svg class="art" viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice"><g fill="#123552" opacity=".42"><path d="M0 170 L90 90 L170 160 L250 70 L400 170 V200 H0Z"/></g><path d="M250 70 L272 92 L260 88 L250 100 L240 88 L230 92Z" fill="#fff" opacity=".8"/><path d="M0 200 Q200 186 400 200 V260 H0Z" fill="#fff" opacity=".28"/></svg>',
+ dome:'<svg class="art" viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice"><g fill="#3e1c35" opacity=".42"><path d="M150 260 V180 Q200 118 250 180 V260Z"/><rect x="120" y="126" width="8" height="134"/><rect x="272" y="126" width="8" height="134"/><path d="M124 104 l4 22 h-8z M276 104 l4 22 h-8z"/></g><circle cx="320" cy="62" r="20" fill="#fff" opacity=".7"/></svg>'
+};
+
+/* появление */
+var io=null;
+safe(function(){
+  io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12}):null;
+  window.__rv=function(){$$('.rv:not(.in)').forEach(function(el){io?io.observe(el):el.classList.add('in')})};
+  window.__rv();
+  setTimeout(function(){$$('.rv').forEach(function(el){if(el.getBoundingClientRect().top<innerHeight)el.classList.add('in')})},1400);
+});
+
+/* шапка и меню */
+safe(function(){
+  var h=$('#hdr'),b=$('#burger');
+  addEventListener('scroll',function(){h.classList.toggle('sc',scrollY>10)},{passive:true});
+  b.addEventListener('click',function(){var o=h.classList.toggle('open');b.setAttribute('aria-expanded',o)});
+  $$('.mnav a').forEach(function(a){a.addEventListener('click',function(){h.classList.remove('open');b.setAttribute('aria-expanded',false)})});
+});
+
+/* посадочный в hero: меняет маршрут */
+safe(function(){
+  var i=0,pc=$('#pCode'),pd=$('#pDst');
+  setInterval(function(){i=(i+1)%DEST.length;pc.style.opacity=pd.style.opacity=0;setTimeout(function(){pc.textContent=DEST[i].c;pd.textContent=DEST[i].s;pc.style.opacity=pd.style.opacity=1},300)},3200);
+});
+
+var S={d:'sul',m:'Эти выходные',ad:2,ch:0};
+var MONTHS=['Эти выходные','Следующие выходные','В будни','В праздники','Пока не знаю'];
+
+/* карточки направлений: свечение за курсором и 3D-наклон */
+safe(function(){
+  var g=$('#dests');
+  g.innerHTML=DEST.map(function(d,i){return '<button type="button" class="dest rv'+(i%4?' d'+(i%4):'')+(d.big?' big':'')+'" style="--bg:'+d.bg+'" data-id="'+d.id+'"><span class="bg"></span>'+ART[d.art]+(d.hot?'<span class="ribbon">ПОПУЛЯРНОЕ</span>':'')+'<h3 style="font-size:26px">'+d.n+'</h3><p>'+d.d+'</p><span class="go">записаться →</span></button>'}).join('');
+  $$('.dest').forEach(function(c){
+    c.addEventListener('pointermove',function(e){var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;c.style.setProperty('--mx',x*100+'%');c.style.setProperty('--my',y*100+'%');if(!RM&&e.pointerType==='mouse')c.style.transform='rotateX('+((.5-y)*8)+'deg) rotateY('+((x-.5)*10)+'deg) translateY(-6px)'});
+    c.addEventListener('pointerleave',function(){c.style.transform=''});
+    c.addEventListener('click',function(){S.d=c.dataset.id;renderPick();$('#pick').scrollIntoView({behavior:RM?'auto':'smooth'})});
+  });
+  window.__rv();
+});
+
+/* подбор */
+function renderPick(){
+  $('#pDest').innerHTML=DEST.map(function(d){return '<button type="button" class="chip" data-v="'+d.id+'" aria-pressed="'+(S.d===d.id)+'">'+d.s+'</button>'}).join('');
+  $('#pMonth').innerHTML=MONTHS.map(function(m){return '<button type="button" class="chip" data-m="'+m+'" aria-pressed="'+(S.m===m)+'">'+m+'</button>'}).join('');
+  $$('#pDest .chip').forEach(function(b){b.onclick=function(){S.d=b.dataset.v;renderPick()}});
+  $$('#pMonth .chip').forEach(function(b){b.onclick=function(){S.m=b.dataset.m;renderPick()}});
+  calc();
+}
+function calc(){
+  var d=DEST.filter(function(x){return x.id===S.d})[0];
+  $('#rT').textContent=d.n;
+  $('#rS').textContent=S.ad+' '+pl(S.ad,['взрослый','взрослых','взрослых'])+(S.ch?' · '+S.ch+' '+pl(S.ch,['ребёнок','ребёнка','детей']):'')+' · '+S.m.toLowerCase();
+  $('#rBtn').href=wa('Здравствуйте! Хочу на экскурсию: '+d.n+', '+S.m.toLowerCase()+', взрослых: '+S.ad+', детей: '+S.ch+'. Подскажите ближайшие даты и цену, пожалуйста.');
+  var dd=$('#dd');if(dd&&dd.options.length)dd.value=d.n;
+}
+safe(function(){
+  $$('[data-st]').forEach(function(b){b.addEventListener('click',function(){var k=b.dataset.st,v=S[k]+(+b.dataset.d);S[k]=Math.max(k==='ad'?1:0,Math.min(k==='ad'?8:6,v));var o=$('#'+k);o.textContent=S[k];o.classList.remove('bump');void o.offsetWidth;o.classList.add('bump');calc()})});
+  renderPick();
+});
+
+
+/* ещё: услуги из карточки 2ГИС и отзывов */
+safe(function(){
+  var V=[['🌍','Туры за границу','Поможем с поездкой за рубеж, например в Стамбул','по запросу'],['📄','Оформление виз','Подскажем документы и поможем с оформлением','по запросу'],['🕋','Паломнические поездки','Поездки для паломников','по запросу'],['🏨','Отель и экскурсии под ваш приезд','Прилетаете в Махачкалу впервые? Подберём гостиницу и программу','по запросу']];
+  $('#visas').innerHTML=V.map(function(v,i){return '<div class="visa rv'+(i%4?' d'+(i%4):'')+'"><div class="fl">'+v[0]+'</div><h3>'+v[1]+'</h3><p>'+v[2]+'</p><span class="pr">'+v[3]+'</span></div>'}).join('');
+  window.__rv();
+});
+
+/* чек-лист «Что взять с собой»: анимированное заполнение, салют на 100% */
+safe(function(){
+  var T={mount:'Горы и каньон',city:'Город и крепость',water:'Водопады и лес'},cur='mount',done={},wasDone=false,shown=0;
+  var BASE=[['Документы и деньги',['Паспорт','Подтверждение записи в телефоне','Карта и немного наличных']],['Аптечка',['Средство от укачивания (серпантины)','Пластырь','Обезболивающее']],['В рюкзак',['Вода','Перекус','Пауэрбанк','Головной убор']]];
+  var EXTRA={mount:['В горы',['Удобная обувь с хорошей подошвой','Тёплая кофта: наверху прохладнее','Солнцезащитный крем и очки','Дождевик']],city:['В город',['Удобная обувь для прогулок','Платок для мечети (женщинам)','Закрытая одежда для святых мест']],water:['К водопадам',['Обувь, которую не жалко намочить','Сменные носки','Ветровка','Пакет для телефона от брызг']]};
+  var C=2*Math.PI*74;
+  $('#bTabs').innerHTML=Object.keys(T).map(function(k){return '<button type="button" class="chip" data-t="'+k+'" aria-pressed="'+(k===cur)+'">'+T[k]+'</button>'}).join('');
+  function list(){return BASE.concat([EXTRA[cur]])}
+  function render(){
+    $$('#bTabs .chip').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.t===cur)});
+    var n=0;
+    $('#groups').innerHTML=list().map(function(g,gi){return '<div class="grp" style="animation-delay:'+(gi*.08)+'s"><div class="gh"><h3>'+g[0]+'</h3><span class="ok2">✓ готово</span><span class="cnt">0/'+g[1].length+'</span></div><div class="gbar"><i></i></div>'+g[1].map(function(x){var id='i'+(n++);return '<label class="it'+(done[x]?' on':'')+'" for="'+id+'"><input type="checkbox" id="'+id+'" data-x="'+x.replace(/"/g,'&quot;')+'"'+(done[x]?' checked':'')+'><i class="box"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></svg></i><span class="tx">'+x+'</span></label>'}).join('')+'</div>'}).join('');
+    $$('#groups input').forEach(function(i){i.addEventListener('change',function(){done[i.dataset.x]=i.checked;i.parentNode.classList.toggle('on',i.checked);grp(i.closest('.grp'),true);prog()})});
+    $$('#groups .grp').forEach(function(g){grp(g,false)});
+    prog();
+  }
+  function grp(g,anim){var all=g.querySelectorAll('input').length,c=g.querySelectorAll('input:checked').length,cn=g.querySelector('.cnt');cn.textContent=c+'/'+all;if(anim){cn.classList.remove('bump');void cn.offsetWidth;cn.classList.add('bump')}g.querySelector('.gbar i').style.width=(c/all*100)+'%';g.classList.toggle('full',c===all)}
+  function count(to){var from=shown;shown=to;if(RM){$('#rgN').textContent=to+'%';return}var t0=null;function st(ts){if(!t0)t0=ts;var k=Math.min(1,(ts-t0)/700);$('#rgN').textContent=Math.round(from+(to-from)*(1-Math.pow(1-k,3)))+'%';if(k<1)requestAnimationFrame(st)}requestAnimationFrame(st)}
+  function prog(){var all=[],got=0;list().forEach(function(g){g[1].forEach(function(x){all.push(x);if(done[x])got++})});
+    var p=all.length?got/all.length:0,pr=$('#prog');
+    $('#rgFg').style.strokeDashoffset=C-C*p;$('#rgFg').style.strokeDasharray=C;
+    $('#rgDot').style.transform='rotate('+(p*360)+'deg)';
+    $('#mbar').style.width=(p*100)+'%';pr.style.setProperty('--p',(p*100)+'%');
+    count(Math.round(p*100));
+    var isDone=p===1;pr.classList.toggle('done',isDone);
+    $('#rgT').textContent=isDone?'Всё собрано, хорошей поездки! ⛰':got?'Осталось '+(all.length-got)+' '+pl(all.length-got,['вещь','вещи','вещей']):'Отметьте, что уже положили';
+    var sb=$('#bagWa');sb.classList.toggle('ready',isDone);$('#bagWaT').textContent=isDone?'Отправить готовый список':'Отправить список себе';
+    if(isDone&&!wasDone)boom();wasDone=isDone;
+    var left=all.filter(function(x){return !done[x]});
+    sb.href='https://wa.me/?text='+encodeURIComponent('Что взять с собой ('+T[cur]+'), «Джага»:\n'+all.map(function(x){return (done[x]?'☑ ':'☐ ')+x}).join('\n'));
+  }
+  function boom(){if(RM)return;var c=$('#conf'),cols=['#5fcfc4','#177e78','#ef7b5a','#c9a45c','#25d366','#fff2b3'],h='';
+    for(var i=0;i<70;i++){h+='<i style="left:'+(Math.random()*100)+'%;background:'+cols[i%cols.length]+';--x:'+((Math.random()-.5)*300)+'px;--r:'+(Math.random()*900-450)+'deg;--d:'+(1.6+Math.random()*1.6)+'s;animation-delay:'+(Math.random()*.4)+'s"></i>'}
+    c.innerHTML=h;setTimeout(function(){c.innerHTML=''},3800)}
+  $('#bagWa').addEventListener('click',function(){var b=this;b.classList.remove('flying');void b.offsetWidth;b.classList.add('flying')});
+  $('#bagRst').addEventListener('click',function(){done={};wasDone=false;render()});
+  $$('#bTabs .chip').forEach(function(b){b.addEventListener('click',function(){cur=b.dataset.t;wasDone=false;render()})});
+  render();
+});
+
+/* вопросы */
+safe(function(){
+  var F=[['Что входит в экскурсию?','Обычно в программе гид и транспорт из Махачкалы, на многих маршрутах обед. Что входит в конкретный маршрут, менеджер напишет при записи.'],['Откуда выезд и во сколько?','Выезд из Махачкалы. Место и время сбора пришлём в WhatsApp после записи.'],['Можно поехать с детьми?','Да, на многих маршрутах. Напишите возраст детей при записи, и мы подскажем подходящий маршрут.'],['Как оплатить?','Картой, наличными или через банк.'],['Можно индивидуальную экскурсию?','Да, напишите, сколько вас и куда хотите. Обсудим маршрут и транспорт под вашу компанию.'],['Прилетаю в Махачкалу впервые, поможете?','Да. Подберём гостиницу и программу экскурсий под ваши даты.']];
+  $('#faqL').innerHTML=F.map(function(f,i){return '<div class="acc rv"><button type="button" class="q" aria-expanded="false" aria-controls="a'+i+'">'+f[0]+'<span class="pl" aria-hidden="true"></span></button><div class="a" id="a'+i+'"><div><p>'+f[1]+'</p></div></div></div>'}).join('');
+  $$('.acc .q').forEach(function(b){b.addEventListener('click',function(){var q=b.parentNode,o=!q.classList.contains('open');$$('.acc.open').forEach(function(x){if(x!==q){x.classList.remove('open');x.querySelector('.q').setAttribute('aria-expanded',false)}});q.classList.toggle('open',o);b.setAttribute('aria-expanded',o)})});
+  window.__rv();
+});
+
+/* облако отзывов: нажал, отзыв приближается */
+safe(function(){
+  var RV=[
+   ['Патимат Алиева','3 декабря 2025','Хунзах, душевно','Ездили с турфирмой Джага на экскурсию в Хунзах. Скажу сразу, что это не первая экскурсия с Джагой. Все ооочень понравилось, как и в прошлый раз. Спасибо большое за такую организацию, все было четко, замечательные гид и водитель, вкусные обеды и главное душевно.',1],
+   ['Шуайнат Ибрагимова','27 декабря 2025','Подход на высоте','Самое лучшее турагентство в Дагестане! Подход к клиентам на высоте! Всегда отвечают, помогают и делают все, чтобы ваш отдых пошел на ура! Спасибо вам!'],
+   ['Городской житель','5 декабря 2025','Самурский лес','Летом с семьёй поехали с группой на экскурсию в Самурский лес. Экскурсия очень понравилась, гид очень отзывчивая и профессионал своего дела. Отдельное спасибо водителю, машина блистала чистотой.',1],
+   ['Ума Абдулхалимова','3 декабря 2025','Высокий сервис','Благодарим вашу туристическую компанию за высокий уровень сервиса и качественную организацию путешествия. Все этапы тура прошли отлично. Остались очень довольны сотрудничеством.'],
+   ['Бикабай Ибнухажарова','3 декабря 2025','Сулакский каньон','Хочу выразить огромную благодарность турфирме «Джага» за экскурсию: в этот раз были на Сулакском каньоне! Массу положительных эмоций и впечатлений получили в этой поездке!',1],
+   ['Зарима Аскерова','1 декабря 2025','Салтинский водопад','Поехала с группой на Салтинский водопад от компании «Джага». От экскурсии осталась в восторге, компания организовала нам все на профессиональном уровне. Прекрасный и новый комфортабельный автобус, водитель и гид провели свою работу на «отлично».'],
+   ['Фатима Эминова','25 ноября 2025','Дербент с семьёй','Спасибо большое тур.агентству Джага за чуткое отношение к клиентам. Мы с семьёй посетили прекрасный г. Дербент. Фирма очень ответственная, теперь мы будем сотрудничать только с вами.'],
+   ['Аминат Шапиева','25 ноября 2025','Грамотно разъяснили','Отдохнула хорошо, довольна обслуживанием, квалифицированные работники. Выберу для следующей поездки данную фирму.'],
+   ['Наталья Фадеева','25 ноября 2025','Очередная экскурсия','Хочу от души поблагодарить турфирму «Джага» за очередную экскурсию, в этот раз на Сулакский каньон! Получила массу положительных эмоций и впечатлений.',1],
+   ['Светлана Бричёва','11 ноября 2025','Отель и экскурсии','По совету знакомых обратилась в эту турфирму с непростым запросом: найти подходящую гостиницу и организовать экскурсии за день до прилёта. И нам всё организовали на отлично! Менеджер Эльмира, вежливая и предупредительная, всегда была с нами на связи.',1],
+   ['Руслан Салимханов','5 марта 2022','С душою','Сервис и многолетний опыт и самое главное с душою.'],
+   ['World of me','25 апреля 2021','Дружелюбный персонал','А мне понравился персонал. Очень дружелюбно отнеслись.'],
+   ['ислам т','3 декабря 2025','Отличная турфирма','Отличная тур фирма, спасибо вам.'],
+   ['Лейла Осетролль','15 августа 2022','Отличная компания','Отличная компания!']
+  ];
+  var COL=['#177e78','#1f9d93','#c9a45c','#ef7b5a','#5b7a34','#3d8fbf','#8a5a33'];
+  function ini(n){var p=n.trim().split(/\s+/);return ((p[0]||'')[0]+((p[1]||'')[0]||'')).toUpperCase()}
+  $('#rcloud').innerHTML=RV.map(function(r,i){return '<button type="button" class="rchip rv'+(r[4]?' big':'')+'" data-i="'+i+'" style="--t:'+(5+(i%4))+'s;--dl:-'+(i*.7)+'s;transition-delay:'+(i*.04)+'s"><span class="av" style="background:'+COL[i%COL.length]+'">'+ini(r[0])+'</span><span><span class="rn">'+r[0]+' <span class="stars">★★★★★</span></span><span class="rt2">'+r[2]+'</span></span></button>'}).join('');
+  window.__rv();
+  /* раскладка вразнобой от 400 px */
+  function rnd(seed){return function(){seed=(seed*16807)%2147483647;return (seed-1)/2147483646}}
+  function layout(){var box=$('#rcloud'),ch=$$('#rcloud .rchip');
+    if(innerWidth<400){box.classList.remove('scat');box.style.height='';ch.forEach(function(c){c.style.left=c.style.top='';c.style.removeProperty('--rot');c.style.removeProperty('--ax');c.style.removeProperty('--ay');c.classList.remove('s1','s3')});return}
+    box.classList.add('scat');var r=rnd(20251209),W=box.clientWidth;
+    ch.forEach(function(c,i){c.classList.remove('s1','s3');var k=r();if(k<.35)c.classList.add('s1');else if(k>.75)c.classList.add('s3');
+      c.style.setProperty('--rot',((r()-.5)*7).toFixed(1)+'deg');c.style.setProperty('--ax',((r()-.5)*16).toFixed(0)+'px');c.style.setProperty('--ay',(-4-r()*9).toFixed(0)+'px')});
+    var sz=ch.map(function(c){return [c.offsetWidth,c.offsetHeight]}),area=sz.reduce(function(a,b){return a+(b[0]+26)*(b[1]+26)},0);
+    var H=Math.max(300,Math.round(area/W*1.9)),placed=[],tries=0;
+    function fits(x,y,w,h){for(var j=0;j<placed.length;j++){var q=placed[j];if(x<q[0]+q[2]+18&&x+w+18>q[0]&&y<q[1]+q[3]+16&&y+h+16>q[1])return false}return true}
+    for(var i=0;i<ch.length;i++){var w=sz[i][0],h=sz[i][1],ok=false;
+      for(var t=0;t<400&&!ok;t++){var x=12+r()*Math.max(1,W-w-24),y=10+r()*Math.max(1,H-h-20);if(fits(x,y,w,h)){placed.push([x,y,w,h]);ok=true}}
+      if(!ok){H+=60;placed=[];i=-1;if(++tries>12)break}}
+    placed.forEach(function(q,i){ch[i].style.left=q[0].toFixed(0)+'px';ch[i].style.top=q[1].toFixed(0)+'px'});box.style.height=H+'px'}
+  layout();var lt=null;addEventListener('resize',function(){clearTimeout(lt);lt=setTimeout(layout,150)});
+  if(D.fonts&&D.fonts.ready)D.fonts.ready.then(layout);
+  var card=$('#rcard'),ov=$('#rov'),curI=-1,busy=false;
+  function fill(i){var r=RV[i];$('#rcB').innerHTML='<div class="stars">★★★★★</div><p>«'+r[3]+'»</p><div class="who"><span class="av" style="background:'+COL[i%COL.length]+'">'+ini(r[0])+'</span><div><b>'+r[0]+'</b><small>'+r[1]+' · 2ГИС</small></div></div>'}
+  function chip(i){return $('.rchip[data-i="'+i+'"]')}
+  function fromChip(i){var c=chip(i).getBoundingClientRect(),w=card.offsetWidth,h=card.offsetHeight,L=(innerWidth-w)/2,T=(innerHeight-h)/2;return 'translate('+(c.left)+'px,'+(c.top)+'px) scale('+(c.width/w)+','+(c.height/h)+')'}
+  function center(){var w=card.offsetWidth,h=card.offsetHeight;return 'translate('+((innerWidth-w)/2)+'px,'+((innerHeight-h)/2)+'px) scale(1)'}
+  card.style.left='0';card.style.top='0';
+  function open(i){if(busy)return;if(curI>-1&&curI!==i){close(function(){open(i)});return}
+    curI=i;fill(i);card.style.transition='none';card.classList.add('on');card.style.opacity='0';card.style.transform=fromChip(i);void card.offsetWidth;
+    chip(i).classList.add('act');ov.classList.add('on');busy=true;
+    card.style.transition=RM?'none':'transform .55s cubic-bezier(.2,.9,.25,1.12),opacity .25s';card.style.opacity='1';card.style.transform=center();
+    setTimeout(function(){busy=false;$('#rx').focus({preventScroll:true})},RM?0:560)}
+  function close(cb){if(curI<0)return;var i=curI;busy=true;card.style.transition=RM?'none':'transform .4s cubic-bezier(.4,0,.2,1),opacity .4s';card.style.transform=fromChip(i);card.style.opacity='0';if(!cb)ov.classList.remove('on');
+    setTimeout(function(){card.classList.remove('on');chip(i).classList.remove('act');curI=-1;busy=false;if(cb)cb();else chip(i).focus({preventScroll:true})},RM?0:400)}
+  $('#rcloud').addEventListener('click',function(e){var b=e.target.closest('.rchip');if(b)open(+b.dataset.i)});
+  ov.addEventListener('click',function(){close()});$('#rx').addEventListener('click',function(){close()});
+  $('#rNext').addEventListener('click',function(){var n=(curI+1)%RV.length;close(function(){open(n)})});
+  $('#rPrev').addEventListener('click',function(){var n=(curI-1+RV.length)%RV.length;close(function(){open(n)})});
+  addEventListener('keydown',function(e){if(e.key==='Escape'&&curI>-1)close()});
+  addEventListener('resize',function(){if(curI>-1&&!busy){card.style.transition='none';card.style.transform=center()}});
+});
+
+/* фон-пейзаж: слои едут с разной скоростью при прокрутке */
+safe(function(){
+  if(RM||matchMedia('(hover:none),(pointer:coarse)').matches)return;var L=$$('#bgfix .bl'),tk=false;
+  function ap(){var m=Math.max(1,D.documentElement.scrollHeight-innerHeight),q=Math.min(1,scrollY/m);L.forEach(function(l){l.style.transform='translate3d(0,'+(-q*innerHeight*(+l.dataset.k)*1.15)+'px,0)'});tk=false}
+  addEventListener('scroll',function(){if(!tk){tk=true;requestAnimationFrame(ap)}},{passive:true});ap();
+});
+
+/* документы, согласие, cookie */
+safe(function(){
+  var DIS='<p class="dis">Шаблон подготовлен на основе публичных требований законодательства РФ. Перед использованием рекомендуется проверка юристом.</p>';
+  var OP='туристическая фирма «Джага» (полное наименование, ИНН и ОГРН добавим после согласования), адрес: г. Махачкала, ул. Магомета Гаджиева, 7, офис 2, e-mail: djagard@mail.ru';
+  var DOCS={
+   policy:['Политика конфиденциальности','<p>Редакция от «__» ______ 20__ г.</p><h4>1. Общие положения</h4><p>Политика составлена по Федеральному закону № 152-ФЗ «О персональных данных» и действует для всех данных, которые оператор получает через этот сайт. Оператор: '+OP+'.</p><h4>2. Какие данные мы обрабатываем</h4><p>Имя, номер телефона и текст заявки, которые вы указываете в форме; технические данные: cookie, сведения о браузере и устройстве.</p><h4>3. Зачем</h4><p>Чтобы обработать заявку, связаться с вами, подобрать и забронировать экскурсию или тур.</p><h4>4. Основание</h4><p>Ваше согласие на обработку персональных данных, которое вы даёте отдельно, отмечая галочку у формы.</p><h4>5. Как обрабатываем</h4><p>Сбор, запись, систематизация, хранение, уточнение, использование, удаление. Заявку вы отправляете сами через WhatsApp: при этом данные передаются через сервис WhatsApp по его правилам. Базы с данными граждан РФ хранятся на территории РФ.</p><h4>6. Сроки</h4><p>До достижения целей обработки или до отзыва согласия, после чего данные удаляются в течение 30 дней, если закон не требует хранить их дольше.</p><h4>7. Ваши права</h4><p>Вы можете узнать, какие данные у нас есть, попросить уточнить или удалить их и отозвать согласие, написав на djagard@mail.ru.</p><h4>8. Cookie</h4><p>Сайт использует cookie и хранилище браузера, чтобы работать корректно и запоминать ваши настройки. Отключить их можно в настройках браузера.</p><h4>9. Изменения</h4><p>Оператор может обновлять политику. Актуальная редакция всегда на этом сайте.</p>'],
+   consent:['Согласие на обработку персональных данных','<p>Отмечая галочку и отправляя заявку, я свободно, своей волей и в своём интересе даю согласие оператору: '+OP+' на обработку моих персональных данных.</p><h4>Какие данные</h4><p>Имя, номер телефона, сведения из текста заявки.</p><h4>Цели</h4><p>Обработка заявки, обратная связь, подбор и бронирование экскурсии или тура.</p><h4>Действия</h4><p>Сбор, запись, систематизация, хранение, уточнение, использование, удаление, с использованием средств автоматизации и без них.</p><h4>Срок и отзыв</h4><p>Согласие действует до достижения целей обработки или до его отзыва. Отозвать согласие можно письмом на djagard@mail.ru.</p>'],
+   terms:['Условия заказа','<h4>1. Заявка</h4><p>Заявка на сайте не является договором и ни к чему вас не обязывает. Менеджер свяжется с вами, уточнит даты, состав программы и стоимость.</p><h4>2. Цены</h4><p>Информация на сайте носит справочный характер и не является публичной офертой (ст. 437 ГК РФ). Точную стоимость сообщает менеджер.</p><h4>3. Договор и оплата</h4><p>Договор о реализации туристского продукта заключается в письменной форме по Федеральному закону № 132-ФЗ. Оплата картой, наличными или через банк.</p><h4>4. Сведения о туроператоре</h4><p>Реестровый номер в Едином федеральном реестре туроператоров и сведения о финансовом обеспечении добавим после согласования.</p>']
+  };
+  var dv=$('#doc');
+  function show(k){var d=DOCS[k];$('#docH').textContent=d[0];$('#docB').innerHTML=d[1]+DIS;dv.classList.add('on');$('#docB').scrollTop=0;$('#docX').focus({preventScroll:true})}
+  D.addEventListener('click',function(e){var a=e.target.closest('[data-doc]');if(a){e.preventDefault();show(a.dataset.doc)}});
+  $('#docX').addEventListener('click',function(){dv.classList.remove('on')});
+  dv.addEventListener('click',function(e){if(e.target===dv)dv.classList.remove('on')});
+  addEventListener('keydown',function(e){if(e.key==='Escape')dv.classList.remove('on')});
+  var ck=$('#ck');var seen=null;try{seen=localStorage.getItem('dz-ck')}catch(e){}
+  if(!seen)setTimeout(function(){ck.classList.add('on')},1200);
+  $('#ckOk').addEventListener('click',function(){ck.classList.remove('on');try{localStorage.setItem('dz-ck','1')}catch(e){}});
+  $('#agree').addEventListener('change',function(){$('#fA').classList.remove('bad')});
+});
+
+/* ссылки WhatsApp */
+safe(function(){$$('[data-wa]').forEach(function(a){a.href=wa(a.dataset.wa);a.target='_blank';a.rel='noopener'})});
+
+/* форма: только +7, маска (XXX) XXX-XX-XX */
+safe(function(){
+  var ph=$('#ph'),nm=$('#nm'),dd=$('#dd'),wrap=$('#fP');
+  dd.innerHTML=DEST.map(function(d){return '<option>'+d.n+'</option>'}).join('')+'<option>Тур за границу</option><option>Виза</option><option>Паломническая поездка</option><option>Пока не знаю</option>';
+  calc();
+  function digits(){var d=ph.value.replace(/\D/g,'');if(d.length>10&&(d[0]==='7'||d[0]==='8'))d=d.slice(1);return d.slice(0,10)}
+  function fmt(d){var s='';if(d.length)s='('+d.slice(0,3);if(d.length>=3)s+=') '+d.slice(3,6);if(d.length>=6)s+='-'+d.slice(6,8);if(d.length>=8)s+='-'+d.slice(8,10);return s}
+  function st(){wrap.classList.toggle('f',D.activeElement===ph||ph.value.length>0)}
+  ph.addEventListener('focus',st);ph.addEventListener('blur',st);
+  ph.addEventListener('input',function(){ph.value=fmt(digits());wrap.classList.remove('bad');$('#phErr').classList.remove('on');st()});
+  ph.addEventListener('keydown',function(e){if(e.key.length===1&&!/[0-9]/.test(e.key)&&!e.ctrlKey&&!e.metaKey)e.preventDefault()});
+  nm.addEventListener('input',function(){var v=nm.value.replace(/[^A-Za-zА-Яа-яЁё\s\-]/g,'').replace(/\s{2,}/g,' ');if(v)v=v.charAt(0).toUpperCase()+v.slice(1);nm.value=v;$('#fN').classList.remove('bad');$('#nmErr').classList.remove('on')});
+  $('#form').addEventListener('submit',function(e){e.preventDefault();var ok=true;
+    if(nm.value.trim().length<2){$('#fN').classList.remove('bad');void nm.offsetWidth;$('#fN').classList.add('bad');$('#nmErr').classList.add('on');ok=false}
+    var d=digits(),er=$('#phErr'),bad=false;
+    if(d.length<10){er.textContent='Введите номер полностью: 10 цифр после +7';bad=true}
+    else if(d[0]!=='9'){er.textContent='Мобильный номер начинается с 9';bad=true}
+    if(bad){wrap.classList.remove('bad');void ph.offsetWidth;wrap.classList.add('bad');er.classList.add('on');ok=false}
+    if(!$('#agree').checked){$('#fA').classList.remove('bad');void $('#fA').offsetWidth;$('#fA').classList.add('bad');$('#agErr').classList.add('on');ok=false}else $('#agErr').classList.remove('on');
+    if(!ok)return;
+    var t='Заявка с сайта\nИмя: '+nm.value.trim()+'\nТелефон: +7 '+ph.value+'\nМаршрут: '+dd.value+($('#cm').value.trim()?'\nПожелания: '+$('#cm').value.trim():'');
+    $('#ok').classList.add('on');setTimeout(function(){location.href=wa(t)},700)});
+});
+
+/* помощник сайта: всплывает через 9 секунд с мягким «дзынь», печатает, даёт кнопки */
+safe(function(){
+  var chat=$('#chat'),hb=$('#hpBtn'),body=$('#chB'),inp=$('#chI'),qr=$('#qr'),nudge=$('#nudge'),greeted=false;
+  function norm(s){return s.toLowerCase().replace(/ё/g,'е').replace(/[^a-zа-я0-9 ]/g,' ').replace(/\s+/g,' ').trim()}
+  var DEF=['Куда поехать?','Как записаться','Сколько стоит','С детьми','Что взять с собой'];
+  var GR=/^(а?с+ ?с?ал(а|я)(а|я)?м( ?алейкум| ?алейкам| ?алайкум)?|салам|салям|ассалам|привет(ик|ствую)?|здравствуй(те)?|здрасте|здрасьте|добр(ый|ое|ого) (день|вечер|утро|дня|вечера|утра)|доброе утро|хай|хелло|хэлло|ку|йо|hi|hello|hey|salam|privet|zdravstvuyte)( ?[,!.]*)? ?/;
+  var K=[
+   {k:/^(а?с+ ?с?ал(а|я)(а|я)?м|салам|салям|ассалам|salam)/,a:'Ва алейкум ассалам! 🤝 Я помощник сайта «Джага». Подскажу маршруты, как записаться, что взять с собой. С чего начнём?',n:DEF},
+   {k:/^(привет|здравств|здрасте|здрасьте|добр|хай|хелло|хэлло|ку$|йо$|hi|hello|hey|privet)/,a:'Здравствуйте! 👋 Я помощник сайта «Джага». Подскажу маршруты, цены и как записаться. С чего начнём?',n:DEF},
+   {k:/как (дела|ты|вы|жизнь|поживаете)|че как|чё как|как сам/,a:'Всё отлично, спасибо! 😊 Сезон экскурсий идёт, маршруты ждут. Чем помочь?',n:DEF},
+   {k:/(ты|вы).{0,6}(бот|ии|робот|нейросет|человек|живой|оператор)|кто (ты|вы|это)|с кем (я )?(говорю|общаюсь)/,a:'🙂 Я помощник этого сайта: отвечаю по готовой информации о маршрутах и записи. Я не человек. Если нужен живой ответ, менеджер на связи в WhatsApp.',n:['Написать менеджеру','Куда поехать?']},
+   {k:/цен|стоит|стоимост|сколько (будет|за|по)|почем|прайс|тариф|бюджет/,a:'💰 Цена зависит от маршрута, даты и того, едете вы в группе или своей компанией. Точную стоимость менеджер пришлёт в WhatsApp, обычно быстро.',n:['Записаться','Скидки'],act:{toPick:1,wa:1}},
+   {k:/впервые|первый раз|что (посоветуе|посмотрет)|что лучше|какой маршрут|с ч(е|ё)го начать|посоветуй|посоветуйте/,a:'Если вы впервые, чаще всего начинают с Сулакского каньона и бархана Сарыкум: это самые известные виды Дагестана. Любите историю, выбирайте Дербент и Нарын-Калу. Хочется гор и водопадов: Хунзах или Салта с Гамсутлем.',n:['Сулак','Дербент','Хунзах','Гамсутль'],act:{toPick:1}},
+   {k:/куда (поех|съезд|сходит|сгонят)|маршрут|направлен|какие (есть )?(экскурс|туры|поездк)|что (есть|у вас)|список/,a:'⛰ Маршруты: Сулакский каньон и Сарыкум, Дербент с Нарын-Калой и экранопланом «Лунь», вечерний Дербент, башни Гоора и Кахиб, Хунзах и Матлас, Салтинский водопад и Гамсутль, Самурский лес и Хучни, Кезеной-Ам и Хой, Грозный, Аргун и Шали.',n:['Что посоветуете?','Сулак','Дербент'],act:{toPick:1}},
+   {k:/сулак|каньон|сарыкум|бархан|дюн/,a:'🏞 Сулакский каньон и бархан Сарыкум: каньон с бирюзовой рекой, смотровые площадки и огромный песчаный бархан посреди гор. Самый популярный маршрут у первых гостей Дагестана.',n:['Сколько стоит','Что взять с собой','Записаться'],act:{pick:'sul'}},
+   {k:/катер|лодк|прогулк.{0,6}по (реке|воде|водохранилищ)/,a:'🚤 Прогулка на катере бывает в программах по Сулакскому каньону. Входит ли она в вашу дату и сколько стоит, уточнит менеджер.',n:['Написать менеджеру'],act:{pick:'sul',wa:1}},
+   {k:/вечерн.{0,4}дербент/,a:'🌙 Вечерний Дербент: старый город и крепость в вечерних огнях. Хорошо подходит, если днём заняты.',n:['Записаться'],act:{pick:'derv'}},
+   {k:/дербент|нарын|лунь|экраноплан|крепост/,a:'🏰 Дербент: один из древнейших городов России, крепость Нарын-Кала и легендарный экраноплан «Лунь» на берегу Каспия. Есть и отдельная прогулка «Вечерний Дербент».',n:['Вечерний Дербент','Записаться'],act:{pick:'der'}},
+   {k:/хунзах|матлас|тобот/,a:'💧 Хунзах и Матлас: водопады, высокогорное плато и обрывы. Для тех, кто хочет настоящих гор.',n:['Что взять с собой','Записаться'],act:{pick:'hun'}},
+   {k:/гамсутл|салт|призрак/,a:'🌊 Салтинский водопад падает внутри пещеры, а Гамсутль: заброшенный аул на вершине скалы. Будет много ходьбы, удобная обувь обязательна.',n:['Что взять с собой','Записаться'],act:{pick:'sal'}},
+   {k:/водопад/,a:'💦 Водопады есть на трёх маршрутах: Салтинский водопад (с Гамсутлем), Хунзах и Матлас, Ханагский водопад в Хучни (с Самурским лесом).',n:['Гамсутль','Хунзах','Самурский лес']},
+   {k:/гоор|кахиб|башн/,a:'🗼 Башни Гоора и древний Кахиб: сторожевые башни и заброшенный каменный аул высоко в горах.',n:['Записаться'],act:{pick:'gor'}},
+   {k:/самур|хучни|ханаг|(^| )лес|лиан/,a:'🌲 Самурский лес: единственный в России лиановый лес, и Ханагский водопад в Хучни. Красиво в любое время года.',n:['Записаться'],act:{pick:'sam'}},
+   {k:/кезеной|хой|озер/,a:'🏔 Кезеной-Ам: самое большое озеро Северного Кавказа, и древнее село Хой в Чечне. Возьмите паспорт.',n:['Записаться'],act:{pick:'kez'}},
+   {k:/чечн|грозн|аргун|шали|серд.{0,5}чечн|мечет/,a:'🕌 В Чечню два маршрута: Грозный, Аргун и Шали с мечетями и современными видами, и горное озеро Кезеной-Ам с селом Хой. Паспорт обязательно с собой.',n:['Грозный','Кезеной-Ам'],act:{pick:'gro'}},
+   {k:/запис|забронир|бронь|хочу (на|поех|съезд)|как попасть|как заказать|оформ(ить|ляем)|оставить заявк/,a:'Это быстро: выберите маршрут, когда удобно и сколько вас. Заявка уйдёт менеджеру в WhatsApp с готовым текстом, он пришлёт даты и цену.',n:['Сколько стоит','Что входит'],act:{toPick:1}},
+   {k:/ближайш|когда (выезд|следующ|едете|будет)|какие даты|расписан|дат(ы|а)|в эти выходные|на выходн|в субботу|в воскресенье/,a:'📅 Даты зависят от маршрута и набора группы. Выберите маршрут в форме записи, и менеджер пришлёт ближайшие даты в WhatsApp.',n:['Записаться','Написать менеджеру'],act:{toPick:1}},
+   {k:/сегодня|завтра|срочно|прям сейчас/,a:'⏱ Если ехать нужно сегодня или завтра, напишите менеджеру напрямую: он проверит, есть ли места.',n:['Написать менеджеру'],act:{wa:1}},
+   {k:/дорог|дешевл|подешевле|скидк|акци|промокод|льгот/,a:'🙂 По скидкам и акциям лучше спросить менеджера: для групп и постоянных туристов условия бывают разные.',n:['Написать менеджеру'],act:{wa:1}},
+   {k:/входит|включ|что (будет|в программе)|программ/,a:'✅ Обычно в программе гид и транспорт из Махачкалы, на многих маршрутах обед. Что входит в конкретный маршрут, менеджер напишет при записи.',n:['Обед','Транспорт','Записаться']},
+   {k:/обед|кормят|еда|покушат|питани|халял|перекус/,a:'🍲 На многих маршрутах обед входит в программу, туристы в отзывах его хвалят. Состав обеда по вашему маршруту уточнит менеджер. Воду и перекус всё равно возьмите с собой.',n:['Что взять с собой','Записаться']},
+   {k:/транспорт|автобус|машин|микроавтобус|газел|на ч(е|ё)м (едем|поедем)|джип|трансфер/,a:'🚐 Едем на комфортном транспорте с водителем, выезд из Махачкалы. Тип транспорта зависит от размера группы.',n:['Откуда выезд','Записаться']},
+   {k:/откуда|выезд|где сбор|место сбора|встреча|забер(е|ё)те|от гостиниц|от отел/,a:'📍 Выезд из Махачкалы. Точное место и время сбора менеджер пришлёт в WhatsApp после записи. Если вы в гостинице, спросите, можно ли забрать вас оттуда.',n:['Написать менеджеру']},
+   {k:/аэропорт|прил(е|ё)т|вокзал|поезд/,a:'✈️ Прилетаете в Махачкалу? Напишите менеджеру даты: подскажем по встрече и экскурсиям под ваш приезд.',n:['Отель','Написать менеджеру'],act:{wa:1}},
+   {k:/сколько (длит|час|времени|ехать)|продолжительн|во сколько (вернем|возвращ|приед)|на весь день|долго/,a:'⏳ Продолжительность зависит от маршрута: есть поездки на день и вечерние прогулки, как «Вечерний Дербент». Время выезда и возвращения напишет менеджер.',n:['Записаться']},
+   {k:/(^| )дет|реб(е|ё)н|малыш|школьник|подрост|с сыном|с дочк|семь(ей|я)/,a:'👨‍👩‍👧 С детьми можно на многих маршрутах, в отзывах семьи ездили в Дербент и Самурский лес. Напишите возраст детей при записи, подскажем маршрут попроще, если дети маленькие.',n:['Записаться','Что взять с собой'],act:{toPick:1}},
+   {k:/пожил|пенсион|бабушк|дедушк|возраст|тяжело ходить|колен|инвалид|коляск/,a:'🧓 Маршруты разные по нагрузке: Дербент и Грозный спокойнее, Гамсутль и Хунзах с подъёмами. Напишите менеджеру, кто едет, и он подберёт маршрут по силам.',n:['Написать менеджеру'],act:{wa:1}},
+   {k:/беремен/,a:'🤰 Напишите менеджеру срок и маршрут, он честно скажет, где много подъёмов и тряски, и подскажет спокойный вариант.',n:['Написать менеджеру'],act:{wa:1}},
+   {k:/группа|сколько (человек|людей)|сборн|набор/,a:'👥 Есть поездки в группе и своей компанией. Размер группы зависит от маршрута и даты, менеджер подскажет.',n:['Индивидуально','Записаться']},
+   {k:/индивидуальн|свое(й|ю) компани|своей семь|только мы|персональн|частн|vip|вип/,a:'🚙 Да, можно поехать своей компанией. Напишите, сколько вас и куда хотите, менеджер предложит маршрут, транспорт и цену.',n:['Написать менеджеру'],act:{wa:1}},
+   {k:/корпоратив|коллектив|компани.{0,4} сотрудник|классом|школьн.{0,3} групп|студент/,a:'🏢 Для коллективов, классов и студенческих групп маршрут собирают под вас. Напишите менеджеру, сколько человек и даты.',n:['Написать менеджеру'],act:{wa:1}},
+   {k:/взять|собрать|вещи|одеть|одежд|обувь|что надеть|рюкзак/,a:'🎒 На сайте есть чек-лист «Что взять с собой» для гор, города и водопадов: отмечайте галочками и отправьте готовый список себе в WhatsApp.',n:['Платок','Погода'],act:{to:'#bag',label:'Открыть чек-лист'}},
+   {k:/платок|хиджаб|дресс|закрыт.{0,6}одежд|женщин/,a:'🧕 Для мечетей и святых мест женщинам нужен платок и закрытая одежда, мужчинам длинные брюки. В чек-листе это есть.',n:['Что взять с собой'],act:{to:'#bag',label:'Открыть чек-лист'}},
+   {k:/намаз|молит|помолит/,a:'🤲 Время намаза можно заранее обсудить с менеджером, чтобы гид учёл остановки.',n:['Написать менеджеру'],act:{wa:1}},
+   {k:/погод|холодн|жарк|зим|снег|дожд|сезон|летом|весной|осенью|когда лучше/,a:'🌤 Многие маршруты работают круглый год. В горах прохладнее, чем в Махачкале, зимой там бывает снег, поэтому возьмите тёплую кофту. Что открыто в ваши даты, подскажет менеджер.',n:['Что взять с собой','Записаться']},
+   {k:/безопасн|опасн|страшн|страхов/,a:'🛡 С вами едут опытные гид и водитель, туристы в отзывах отмечают безопасную и комфортную поездку. Вопросы по страховке уточните у менеджера.',n:['Написать менеджеру']},
+   {k:/паспорт|документ|что нужно (для|с собой)/,a:'📄 Возьмите паспорт: в Чечню и в некоторые районы без него никак. Для поездок за границу нужен загранпаспорт.',n:['Что взять с собой']},
+   {k:/оплат|карт(ой|а)|налич|перевод|предоплат|как платит|рассроч/,a:'💳 Оплата картой, наличными или через банк. Нужна ли предоплата, менеджер скажет при записи.',n:['Записаться']},
+   {k:/отмен|верн(уть|ут) (деньги|оплат)|возврат|перенест|перенос|передумал/,a:'↩️ Условия отмены и переноса прописаны в договоре, менеджер расскажет о них заранее, до оплаты.',n:['Написать менеджеру'],act:{wa:1}},
+   {k:/договор|лицензи|реестр|официальн|надежн|давно работ/,a:'📑 Мы оформляем договор письменно. Туристы в отзывах пишут, что компания на рынке давно и работает надёжно. Подробности о документах вам расскажет менеджер.',n:['Отзывы','Написать менеджеру']},
+   {k:/отзыв|мнени|рейтинг/,a:'⭐ 4,8 в 2ГИС по 20 оценкам. Отзывы туристов собраны на сайте, нажмите на любой, чтобы прочитать.',n:['Записаться'],act:{to:'#revs',label:'Читать отзывы'}},
+   {k:/фото|сфотограф|видео|съемк|съёмк|дрон/,a:'📸 Места на маршрутах очень фотогеничные, гид подскажет лучшие точки для фото. Про отдельную фотосъёмку спросите менеджера.',n:['Написать менеджеру']},
+   {k:/гид|экскурсовод|язык|английск|english/,a:'🎙 На каждом маршруте гид рассказывает об истории и местах. Нужен гид на другом языке, спросите менеджера.',n:['Записаться']},
+   {k:/заграниц|стамбул|турци|дуба|египет|за рубеж|другую страну/,a:'🌍 Помогаем и с поездками за границу, например в Стамбул. Расскажите менеджеру, куда хотите.',n:['Визы','Написать менеджеру'],act:{to:'#visa',label:'Подробнее',wa:1}},
+   {k:/виз/,a:'📄 Помогаем с оформлением виз: подскажем документы и сроки. Напишите менеджеру страну и даты.',n:['Написать менеджеру'],act:{wa:1}},
+   {k:/паломн|умр|хадж|мекк|медин/,a:'🕋 Паломнические поездки тоже есть в наших услугах. Даты и условия расскажет менеджер.',n:['Написать менеджеру'],act:{wa:1}},
+   {k:/отел|гостиниц|жиль|переноч|ночлег|где остановит/,a:'🏨 Подберём гостиницу под ваши даты и пожелания, например с бассейном и завтраками, и составим программу экскурсий.',n:['Написать менеджеру'],act:{wa:1}},
+   {k:/(несколько|два|три|2|3|5) дн|многодневн|тур на/,a:'🗓 Хотите на несколько дней? Можно объединить маршруты в программу под ваши даты, менеджер всё соберёт.',n:['Написать менеджеру'],act:{wa:1}},
+   {k:/собак|животн|кошк|питом/,a:'🐾 С животными зависит от транспорта и маршрута, уточните у менеджера заранее.',n:['Написать менеджеру'],act:{wa:1}},
+   {k:/подар|сертификат/,a:'🎁 Хотите подарить поездку? Напишите менеджеру, он подскажет, как это лучше оформить.',n:['Написать менеджеру'],act:{wa:1}},
+   {k:/адрес|офис|где (вы|наход)|приехать|прийти|как (до вас )?добрат/,a:'📍 Офис: Махачкала, ул. Магомета Гаджиева, 7, офис 2, 1 этаж. Работаем с 9:00 до 18:00, обед с 12:00 до 13:00.',n:['Режим работы','Написать менеджеру'],act:{to:'#contact',label:'Контакты'}},
+   {k:/режим|график|во сколько (откр|работ)|часы работ|выходн(ой|ые) (у вас|дни)|работаете/,a:'🕘 Офис работает с 9:00 до 18:00, обед с 12:00 до 13:00. В WhatsApp можно писать в любое время, ответят в рабочие часы.',n:['Написать менеджеру']},
+   {k:/почт|email|e-mail|мейл/,a:'✉️ Почта: djagard@mail.ru. Но быстрее всего ответят в WhatsApp.',n:['Написать менеджеру'],act:{wa:1}},
+   {k:/написать менеджеру|связат|менеджер|оператор|живой человек/,a:'Нажмите кнопку ниже, откроется WhatsApp менеджера 👇',n:DEF,act:{wa:1}},
+   {k:/телефон|номер|позвон|ватсап|вацап|whatsapp|watsap|вотсап/,a:'📞 WhatsApp и телефон: +7 988 783-24-83. Можно сразу написать менеджеру кнопкой ниже.',n:['Куда поехать?'],act:{wa:1}},
+   {k:/^(ок|окей|ok|понял|поняла|ясно|хорошо|ладно|угу|ага|супер|класс|отлично|круто)\b/,a:'👍 Если появятся вопросы, я здесь. Хотите, сразу запишу вас на экскурсию?',n:['Записаться','Куда поехать?']},
+   {k:/спасиб|благодар|рахмат|сау бол|баркалла|thanks|спс/,a:'Пожалуйста! 😊 Хорошей поездки! Если что, я здесь.',n:['Записаться','Куда поехать?']},
+   {k:/пока|до свидан|всего доброго|ма ас салам|хорошего дня/,a:'Всего доброго! ⛰ Будем рады видеть вас на маршруте.',n:['Записаться']}
+  ];
+  function setQR(l){qr.innerHTML='';(l||DEF).forEach(function(t){var b=D.createElement('button');b.type='button';b.textContent=t;qr.appendChild(b)})}
+  function add(html,who){var m=D.createElement('div');m.className='m '+who;m.innerHTML=html;body.appendChild(m);body.scrollTop=body.scrollHeight;return m}
+  function esc(s){return s.replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  function actions(m,act,q){if(!act)return;var box=D.createElement('div');box.className='acts';
+    if(act.pick||act.toPick){var b=D.createElement('button');b.type='button';b.textContent='Записаться';b.onclick=function(){openChat(false);if(act.pick){S.d=act.pick;renderPick()}$('#pick').scrollIntoView({behavior:'smooth'})};box.appendChild(b)}
+    if(act.to){var b2=D.createElement('button');b2.type='button';b2.textContent=act.label;b2.onclick=function(){openChat(false);$(act.to).scrollIntoView({behavior:'smooth'})};box.appendChild(b2)}
+    if(act.wa){var a=D.createElement('a');a.className='wa';a.target='_blank';a.rel='noopener';a.href=wa('Здравствуйте! Вопрос с сайта: '+q);a.textContent='Написать менеджеру';box.appendChild(a)}
+    m.appendChild(box)}
+  function reply(q){if(!q)return;add(esc(q),'me');setQR([]);
+    var ty=add('<span></span><span></span><span></span>','bot typing'),n=norm(q),hit=null;
+    var rest=n.replace(GR,'').trim(),pre='';
+    if(rest&&rest!==n&&rest.length>2){pre=/^(а?с+ ?с?ал|салам|салям|ассалам|salam)/.test(n)?'Ва алейкум ассалам! ':'Здравствуйте! ';n=rest}
+    for(var i=0;i<K.length;i++){if(K[i].k.test(n)){hit=K[i];break}}
+    var RT=[['sul',/сулак|каньон|сарыкум|бархан/],['derv',/вечерн.{0,4}дербент/],['der',/дербент|нарын|лунь/],['hun',/хунзах|матлас/],['sal',/гамсутл|салт/],['gor',/гоор|кахиб/],['sam',/самур|хучни/],['kez',/кезеной|хой/],['gro',/грозн|аргун|шали/]],rid=null;
+    for(var j=0;j<RT.length;j++){if(RT[j][1].test(n)){rid=RT[j][0];break}}
+    if(hit&&rid&&hit.act&&hit.act.toPick){hit={a:hit.a,n:hit.n,act:{pick:rid,wa:hit.act.wa}}}
+    var txt=pre+(hit?hit.a:'🤔 Этого я точно не знаю и не буду гадать. Лучше спросите менеджера, он ответит быстро.');
+    setTimeout(function(){ty.remove();var m=add(esc(txt),'bot');actions(m,hit?hit.act:{wa:1},q);setQR(hit?hit.n:['Куда поехать?','Сколько стоит','Написать менеджеру'])},Math.min(1500,450+txt.length*6))}
+  function openChat(o){chat.classList.toggle('open',o);hb.setAttribute('aria-expanded',o);hb.classList.remove('ping');nudge.classList.remove('on');
+    if(o){sess('dz-nudge','1');if(!greeted){greeted=true;add('Здравствуйте! ⛰ Я помощник сайта «Джага». Подскажу маршруты, как записаться и что взять с собой.','bot');setQR(DEF)}setTimeout(function(){inp.focus({preventScroll:true})},350)}}
+  hb.addEventListener('click',function(){openChat(!chat.classList.contains('open'))});
+  $('#chX').addEventListener('click',function(){openChat(false)});
+  $('#chF').addEventListener('submit',function(e){e.preventDefault();var q=inp.value.trim();inp.value='';reply(q)});
+  qr.addEventListener('click',function(e){if(e.target.tagName==='BUTTON')reply(e.target.textContent)});
+  var AC=null;
+  function unlock(){if(AC)return;try{var C=window.AudioContext||window.webkitAudioContext;if(C){AC=new C();if(AC.state==='suspended')AC.resume()}}catch(e){}}
+  ['pointerdown','keydown','touchstart'].forEach(function(ev){addEventListener(ev,unlock,{once:true,passive:true})});
+  function ding(){if(!AC||AC.state!=='running')return;try{var t=AC.currentTime;[[1318.5,0],[1760,.12]].forEach(function(n){var o=AC.createOscillator(),g=AC.createGain();o.type='sine';o.frequency.value=n[0];g.gain.setValueAtTime(0,t+n[1]);g.gain.linearRampToValueAtTime(.12,t+n[1]+.015);g.gain.exponentialRampToValueAtTime(.0001,t+n[1]+.9);o.connect(g);g.connect(AC.destination);o.start(t+n[1]);o.stop(t+n[1]+1)})}catch(e){}}
+  if(!sess('dz-nudge'))setTimeout(function(){if(!chat.classList.contains('open')){nudge.classList.add('on');hb.classList.add('ping');ding()}},9000);
+  $('#nx').addEventListener('click',function(){nudge.classList.remove('on');sess('dz-nudge','1')});
+  $('#nqb').addEventListener('click',function(e){if(e.target.tagName==='BUTTON'){var q=e.target.textContent;openChat(true);setTimeout(function(){reply(q)},400)}});
+  addEventListener('keydown',function(e){if(e.key==='Escape'){openChat(false);nudge.classList.remove('on')}});
+});
+})();
+</script>
+</body>
+</html>
