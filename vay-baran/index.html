@@ -1,0 +1,879 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vay Baran · Акика, курбан и садака баранами</title>
+<meta name="claude:search" content="Демо-сайт онлайн-сервиса акики, курбана и садаки: конструктор заказа, расчёт седьмого дня для акики, истории в стиле Instagram, парящие отзывы, вопросы и помощник. Тёмная страница с салатовыми акцентами и фотографиями баранов, параллакс. Лендинг сервиса жертвоприношений.">
+<meta name="description" content="Акика по Сунне, курбан и садака баранами. Всё делаем за вас, вы платите только за барана. Оформите заказ за минуту.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0b0c0a">
+<meta property="og:title" content="Vay Baran · Акика, курбан и садака баранами">
+<meta property="og:description" content="Акика по Сунне Пророка ﷺ. Всё делаем за вас, вы платите только за барана. Оформите заказ за минуту.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tamam">
+<meta property="og:image" content="https://tamam-demos.website.yandexcloud.net/vay-baran/og.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script>try{var t=localStorage.getItem("vb-theme");if(!t)t=matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";document.documentElement.dataset.theme=t}catch(e){document.documentElement.dataset.theme="dark"}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: уверенный, тёплый, без пафоса. IDEA: тёмная витрина бренда из Instagram. PICTURE: живые фото баранов. COLOUR: чёрный, салатовый бренда, сливочный текст. TYPE: Unbounded + Manrope. */
+:root{--bg:#0b0c0a;--bg2:#121410;--card:#171a14;--line:rgba(255,255,255,.09);--ink:#f3f1e8;--ink2:#b9bdae;--mute:#7f8577;--lime:#c6f432;--lime2:#a8d81c;--lt:#c6f432;--bgr:11,12,10;--chip:rgba(23,26,20,.72);--wa:#25d366;--err:#ff6b5b;color-scheme:dark;
+ --r:24px;--ease:cubic-bezier(.22,.9,.24,1);--spring:cubic-bezier(.34,1.56,.64,1);--disp:'Unbounded',system-ui,sans-serif;--sans:'Manrope',system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+html[data-theme=light]{--bg:#f7f8f0;--bg2:#eef0e3;--card:#ffffff;--line:rgba(20,22,15,.1);--ink:#14160f;--ink2:#4b5040;--mute:#7a7f6e;--lt:#4d6a00;--bgr:247,248,240;--chip:rgba(255,255,255,.86);--err:#d63b2b;color-scheme:light}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+body{transition:background .4s,color .4s}
+html{scroll-behavior:smooth;background:var(--bg);-webkit-text-size-adjust:100%;scroll-padding-top:80px}
+body{font:400 16.5px/1.6 var(--sans);color:var(--ink);background:var(--bg);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img,svg{display:block;max-width:100%}a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit;color:inherit}
+.w{width:min(1200px,100% - 32px);margin:0 auto}
+.sec{padding:clamp(56px,7vw,84px) 0;position:relative}
+.kick{display:inline-flex;align-items:center;gap:10px;font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--lt)}
+.kick::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--lime);box-shadow:0 0 14px var(--lime)}
+h1,h2,h3{font-family:var(--disp);font-weight:700;line-height:1.08;letter-spacing:-.01em;text-wrap:balance}
+h2{font-size:clamp(30px,4.4vw,52px);margin:14px 0 14px}
+.lead{color:var(--ink2);font-size:17.5px;max-width:620px}
+.lime{color:var(--lt)}
+.btn{position:relative;overflow:hidden;isolation:isolate;display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;cursor:pointer;font-weight:800;font-size:15.5px;border-radius:999px;padding:17px 28px;transition:transform .35s var(--spring),box-shadow .35s,background .3s,color .3s}
+.btn::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg);transition:left .7s var(--ease);z-index:-1}
+.btn:hover::after{left:120%}.btn:hover{transform:translateY(-3px)}.btn:active{transform:scale(.97)}
+.btn-l{background:var(--lime);color:#111;box-shadow:0 16px 40px -14px rgba(198,244,50,.6)}
+.btn-l:hover{box-shadow:0 22px 50px -14px rgba(198,244,50,.8)}
+.btn-o{background:transparent;color:var(--ink);border:1.5px solid color-mix(in srgb,var(--ink) 25%,transparent)}
+.btn-o:hover{border-color:var(--lime);color:var(--lt)}
+.btn-wa{background:var(--wa);color:#04210d}
+.chip{border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:11px 18px;font-weight:700;font-size:14.5px;cursor:pointer;transition:all .3s var(--spring)}
+.chip:hover{border-color:rgba(198,244,50,.5);transform:translateY(-2px)}
+.chip[aria-pressed=true]{background:var(--lime);color:#111;border-color:var(--lime);box-shadow:0 10px 26px -12px rgba(198,244,50,.7)}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.rv.in{opacity:1;transform:none}.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
+@keyframes pop{40%{transform:scale(1.1)}}@keyframes shake{20%,60%{transform:translateX(-6px)}40%,80%{transform:translateX(6px)}}
+@keyframes floaty{50%{transform:translateY(-8px)}}
+.demo{background:var(--lime);color:#111;font-size:12.5px;text-align:center;padding:8px 14px;line-height:1.4;font-weight:600}
+.demo a{text-decoration:underline}
+.link{color:var(--lt);text-decoration:underline;text-underline-offset:3px;cursor:pointer;background:none;border:0;padding:0;font:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="ram" viewBox="0 0 295 265"><path fill="currentColor" fill-rule="evenodd" d="M34.7 259.3C34.5 259.0 34.2 258.0 34.0 257.3C33.0 252.0 31.6 249.1 29.2 246.8L27.4 245.2L27.2 242.5C27.0 240.0 26.5 237.3 25.6 234.2C25.4 233.4 25.1 232.2 25.0 231.3C24.3 227.1 23.0 220.8 22.5 218.8C22.2 217.9 22.0 216.7 22.0 216.2C22.0 215.3 21.2 211.0 20.5 207.8C20.3 206.7 19.8 204.5 19.5 202.8C19.1 201.1 18.5 199.2 18.0 198.3C17.2 196.9 16.5 195.4 15.7 193.0C15.5 192.4 14.9 189.7 14.5 187.0C13.7 181.8 13.6 181.6 11.4 176.3C10.6 174.4 10.0 172.7 10.0 172.4C10.0 172.2 9.8 171.6 9.5 171.1C8.6 169.3 8.0 167.6 8.0 167.1C8.0 166.8 7.5 165.1 7.0 163.3C6.1 160.4 6.0 159.8 6.0 155.2C6.0 150.2 6.3 148.4 7.5 146.0C8.6 143.8 8.7 142.9 8.0 141.0C7.6 140.0 7.2 138.9 7.1 138.5C7.0 138.1 6.7 137.5 6.4 137.2C6.2 136.8 6.0 136.3 6.0 136.0C6.0 135.7 5.8 135.0 5.5 134.5C5.2 133.9 5.0 133.2 5.0 132.9C5.0 132.5 4.8 131.5 4.5 130.6C2.9 124.6 3.0 119.9 4.6 114.8C5.5 111.7 7.5 108.6 10.4 105.5L12.3 103.4L12.3 101.1C12.4 90.4 17.4 82.2 27.0 77.2C29.9 75.7 37.4 73.3 39.2 73.3C39.7 73.3 40.5 72.8 41.2 72.1C45.3 68.1 52.0 63.9 58.3 61.5C59.2 61.2 60.1 60.8 60.5 60.6C61.2 60.3 65.2 59.3 68.5 58.6C71.5 57.9 83.4 58.0 87.2 58.8C91.2 59.5 94.8 60.6 96.8 61.5C97.3 61.8 98.0 62.0 98.3 62.0C98.6 62.0 99.1 62.2 99.5 62.5C100.6 63.2 101.8 63.3 102.7 62.8C103.1 62.6 103.7 62.3 104.0 62.1C104.3 62.0 104.7 61.7 105.0 61.5C106.0 60.7 109.3 59.0 109.9 59.0C110.3 59.0 110.7 58.9 110.9 58.7C112.3 57.3 123.3 55.0 128.5 55.0C132.6 55.0 142.0 56.5 144.1 57.6C144.6 57.8 145.2 58.0 145.6 58.0C145.9 58.0 146.6 58.2 147.1 58.5C147.6 58.8 148.2 59.0 148.4 59.0C148.5 59.0 150.0 59.6 151.6 60.4C154.2 61.6 156.0 63.0 156.0 63.8C156.0 64.8 161.6 70.7 164.8 73.1C168.0 75.5 174.5 78.6 176.9 79.0C178.0 79.1 179.3 79.4 179.8 79.6C181.2 80.2 190.4 80.1 192.8 79.5C197.4 78.3 198.6 77.9 201.6 76.4C207.2 73.7 211.7 68.1 213.4 61.7C214.3 58.3 214.3 52.5 213.4 50.3C211.3 45.2 209.4 43.7 202.7 41.7C201.3 41.3 199.6 40.8 199.0 40.5C196.7 39.7 195.5 39.3 194.3 39.0C191.7 38.4 189.8 37.5 189.7 36.8C189.6 35.7 194.0 31.4 196.5 30.2C201.4 27.9 208.4 27.2 213.6 28.7C217.2 29.7 217.6 29.2 214.9 27.1C206.6 20.7 198.1 19.6 188.8 23.9C182.4 26.8 177.6 35.1 178.1 42.3C178.5 48.0 181.6 53.2 185.6 55.2C187.3 56.0 187.9 56.1 191.2 56.1C194.7 56.2 194.9 56.1 196.3 55.2C198.3 53.9 199.6 52.5 200.4 50.6C201.2 48.8 201.8 48.6 203.1 49.9C207.0 54.1 206.3 60.5 201.6 64.9C196.8 69.3 187.5 70.6 180.2 68.0C170.6 64.6 164.3 58.3 160.8 48.3C159.7 45.2 158.9 39.0 159.1 35.4C159.9 24.3 165.3 14.5 174.5 7.9C179.2 4.4 185.4 1.7 189.8 1.2C190.8 1.0 192.3 0.7 193.2 0.4C196.7 -0.6 204.2 0.7 209.5 3.2C211.2 4.0 212.9 4.2 213.5 3.7C213.9 3.3 217.4 2.2 219.6 1.7C223.1 0.9 230.6 1.5 231.8 2.7C232.0 2.8 232.3 3.0 232.6 3.0C233.2 3.0 235.2 4.5 237.8 7.0C240.1 9.2 240.2 9.2 242.7 9.6C244.0 9.9 245.7 10.3 246.3 10.5C246.9 10.8 247.6 11.0 247.9 11.0C248.1 11.0 249.4 11.5 250.6 12.2C251.8 12.9 253.3 13.7 253.8 13.9C255.3 14.7 260.8 20.4 261.5 21.8C261.8 22.6 262.2 23.5 262.4 23.8C263.0 24.9 264.0 29.4 264.0 30.9C264.0 31.6 263.8 33.0 263.5 33.9C262.5 37.6 262.4 37.4 265.0 40.3C266.3 41.8 267.5 43.1 267.7 43.2C268.0 43.4 273.5 49.4 274.3 50.5C274.6 50.9 275.4 51.9 276.2 52.8C277.5 54.5 279.0 56.6 279.0 56.8C279.0 56.9 279.5 57.7 280.2 58.7C281.6 60.8 283.3 64.3 284.4 67.4C285.1 69.2 285.2 70.1 285.2 74.5L285.2 79.5L283.9 82.2C281.1 87.8 276.4 94.1 273.9 95.4C269.8 97.5 266.4 97.5 259.3 95.2C256.7 94.4 252.1 92.2 250.2 91.0C249.6 90.6 248.9 90.2 248.5 90.0C247.3 89.3 246.5 88.8 245.3 87.9C244.6 87.4 244.0 87.0 243.8 87.0C243.6 87.0 243.0 86.5 242.5 86.0C241.5 84.9 240.7 84.7 240.7 85.5C240.7 86.3 243.3 91.1 245.0 93.3C248.3 97.7 253.0 102.0 257.8 105.2C259.9 106.7 260.8 107.2 265.1 109.5C267.9 110.9 270.3 113.7 272.3 117.8C273.3 119.7 274.0 121.6 274.0 122.0C274.0 122.5 274.2 123.4 274.3 124.0C274.8 125.6 274.8 129.8 274.3 132.4C273.8 135.1 272.2 138.3 270.2 140.6C268.4 142.7 268.5 142.4 269.1 143.8C271.1 148.6 272.2 158.7 271.3 163.8C270.6 167.9 268.9 172.1 267.2 174.3C263.2 179.2 259.2 182.0 252.7 184.3L250.2 185.2L250.0 186.9C249.9 187.8 249.6 188.9 249.4 189.4C249.2 190.0 249.0 190.8 249.0 191.3C249.0 191.8 248.8 192.6 248.5 193.1C248.2 193.6 248.0 194.3 248.0 194.7C248.0 195.0 247.8 195.4 247.5 195.7C247.2 195.9 247.0 196.3 247.0 196.5C247.0 198.1 239.8 205.0 238.2 205.0C237.9 205.0 237.3 205.2 236.8 205.5C235.2 206.3 232.6 206.9 230.4 207.2C228.9 207.3 228.1 207.6 227.8 207.9C227.1 208.8 226.0 211.3 226.0 212.0C226.0 212.3 225.8 212.7 225.6 212.9C225.4 213.2 225.1 214.7 225.1 216.6C224.9 219.7 225.0 220.6 226.5 226.7C226.7 227.7 227.2 229.6 227.5 231.0C228.8 236.9 229.6 239.1 231.0 240.8C231.7 241.7 234.0 245.3 234.0 245.5C234.0 245.6 234.6 246.6 235.4 247.8C236.2 248.9 237.8 251.4 239.0 253.3C240.2 255.3 241.5 257.3 241.9 257.9C243.5 260.0 243.6 260.0 231.2 260.0C218.7 260.0 219.0 260.1 219.0 257.7C219.0 257.0 218.8 255.8 218.5 255.0C218.2 254.2 218.0 253.2 218.0 252.8C218.0 251.4 216.7 249.0 215.0 247.3C214.1 246.3 213.2 245.2 213.1 244.7C213.0 244.3 212.7 243.5 212.5 243.0C212.2 242.6 212.0 241.9 212.0 241.6C212.0 241.3 211.8 240.5 211.5 239.9C210.9 238.5 209.7 234.9 209.1 233.0C208.6 231.3 208.2 229.9 207.2 227.4L206.5 225.7L208.1 222.6C211.0 216.6 211.8 214.4 212.2 210.9C212.4 209.0 212.6 208.7 214.4 206.9C217.1 204.1 219.6 200.7 221.3 197.4C222.9 194.2 223.5 192.5 224.3 187.9C225.4 182.3 224.1 177.2 220.7 173.1C218.9 170.9 218.9 171.0 218.2 177.8C217.8 181.6 216.8 185.7 215.4 189.0C214.2 191.9 213.9 192.5 212.5 194.6C210.4 197.8 206.8 201.0 205.3 201.0C204.5 201.0 203.7 202.1 203.7 203.3C203.7 204.6 202.2 209.1 201.3 210.7C200.3 212.2 198.5 214.1 196.7 215.5C195.2 216.5 195.1 216.8 194.6 219.3C193.5 223.9 194.2 236.3 195.6 238.9C195.8 239.3 196.0 239.8 196.0 240.1C196.0 240.3 196.8 242.1 197.8 244.0C200.0 248.2 200.9 250.0 201.1 250.7C201.3 250.9 201.7 251.7 202.0 252.3C204.2 256.0 205.8 259.4 205.3 259.7C205.0 259.9 200.3 260.0 194.7 259.9C186.1 259.8 184.5 259.8 184.3 259.3C184.0 258.6 183.3 256.6 183.0 255.3C182.4 253.0 180.9 250.1 179.2 248.3C177.8 246.9 177.8 246.8 177.3 241.3C176.9 236.1 175.6 229.5 173.5 222.2C173.2 221.3 173.0 220.3 173.0 220.0C173.0 219.1 172.0 218.3 169.0 216.8C167.2 215.9 162.6 211.0 161.7 209.2C161.3 208.2 160.7 207.1 160.5 206.6C160.2 206.2 159.9 204.8 159.8 203.5C159.6 201.2 159.1 200.5 158.0 201.3C157.7 201.5 157.3 201.8 157.0 201.9C156.7 202.0 156.0 202.3 155.5 202.5C152.6 203.8 150.7 204.3 145.8 205.5C142.5 206.3 132.8 206.3 130.7 205.5C129.9 205.2 129.0 205.0 128.6 205.0C128.1 205.0 124.5 203.4 122.4 202.2C122.0 201.9 121.0 201.1 120.2 200.4C118.8 199.0 117.9 198.7 117.5 199.3C117.4 199.5 116.2 200.2 114.9 200.8C109.3 203.3 102.5 203.2 97.0 200.3C95.2 199.3 94.2 199.0 94.0 199.2C93.8 199.4 93.5 200.6 93.3 201.9C93.1 203.1 92.7 204.7 92.5 205.3C92.2 205.9 92.0 206.6 92.0 207.0C92.0 208.2 88.5 212.3 86.8 213.0C86.4 213.2 85.9 213.8 85.7 214.5C85.0 216.5 85.7 218.8 89.6 226.7C91.5 230.6 93.5 234.7 94.0 235.8C94.6 236.9 96.5 239.9 98.3 242.5C100.1 245.1 103.1 249.3 104.9 251.8C106.7 254.4 108.6 257.1 109.1 257.8C110.9 260.0 111.0 260.0 98.7 260.0C87.2 260.0 87.0 260.0 87.0 258.5C87.0 257.4 85.8 252.7 85.2 251.3C84.6 249.9 83.9 249.2 82.0 248.4C81.2 248.0 80.2 247.4 79.8 246.9C79.1 246.2 75.5 240.8 74.7 239.4C74.5 238.9 73.8 237.8 73.2 236.9C72.5 236.1 72.0 235.2 72.0 235.1C72.0 235.0 71.6 234.3 71.0 233.6C70.2 232.3 69.0 230.5 67.8 228.6C67.7 228.3 66.4 226.2 65.0 224.0C63.7 221.8 62.4 219.9 62.3 219.8C61.6 219.4 62.1 218.3 63.6 217.2C67.1 214.3 71.0 210.0 72.0 207.6C72.2 207.2 72.5 206.6 72.6 206.3C72.8 206.1 73.3 205.0 73.7 204.0C74.4 202.3 74.5 202.1 76.8 201.0C81.2 198.8 85.6 193.8 88.0 188.2C89.2 185.5 89.2 185.5 89.2 180.5C89.2 175.8 89.1 175.3 88.2 173.1C87.0 170.0 86.6 169.6 85.7 171.1C85.3 171.7 85.0 172.4 85.0 172.6C85.0 172.9 84.8 173.5 84.5 173.9C84.3 174.4 83.1 176.8 82.0 179.2C79.7 183.8 77.8 186.7 75.9 188.1C73.9 189.6 71.3 191.0 70.5 191.0C70.1 191.0 69.3 191.1 68.8 191.3C68.4 191.5 67.1 191.7 66.1 191.8C63.9 192.0 63.8 192.1 63.5 195.0C62.9 201.3 59.2 204.0 51.3 204.0L47.7 204.0L45.9 206.2C43.1 209.5 42.9 210.5 43.1 219.3C43.4 227.5 44.0 234.4 44.8 236.8C45.4 238.6 47.4 242.3 50.2 246.6C51.2 248.1 52.0 249.4 52.0 249.5C52.0 249.6 52.7 250.6 53.5 251.8C54.3 253.0 55.0 254.1 55.0 254.1C55.0 254.2 55.7 255.3 56.5 256.5C58.1 258.8 58.3 259.5 57.5 259.8C57.2 259.9 52.0 260.0 46.0 260.0C35.4 260.0 35.0 260.0 34.7 259.3Z"/></symbol><symbol id="word" viewBox="0 0 485 100"><path fill="currentColor" fill-rule="evenodd" d="M144.3 94.7C140.0 93.7 137.8 92.8 134.8 90.8C132.0 89.0 128.9 85.6 127.3 82.5C125.6 79.3 125.7 79.0 128.3 78.2C129.1 77.9 130.7 77.4 131.7 77.0C132.7 76.6 134.0 76.2 134.5 76.0C135.1 75.9 135.8 75.6 136.2 75.4C137.6 74.6 138.3 74.9 139.4 76.8C140.9 79.1 143.7 81.6 145.4 82.1C147.2 82.6 151.7 82.6 153.6 82.0C155.5 81.5 158.1 79.0 159.2 76.9C160.2 74.6 160.7 71.3 160.7 66.3L160.7 62.2L159.8 63.0C159.4 63.4 159.0 64.0 159.0 64.2C159.0 64.8 157.0 67.5 155.9 68.3C151.5 71.8 143.7 72.2 137.3 69.2C135.1 68.1 131.7 64.5 130.3 61.6C128.0 57.2 128.0 56.4 128.1 39.3L128.2 24.2L135.0 24.2L141.8 24.2L142.0 38.2C142.2 51.6 142.2 52.2 142.9 53.7C143.8 55.7 145.4 57.4 147.0 58.3C148.5 59.1 153.5 59.3 154.8 58.6C157.3 57.3 159.2 54.9 160.2 51.7C160.3 51.2 160.5 44.8 160.6 37.5L160.8 24.2L167.6 24.1C172.9 24.0 174.5 24.1 174.7 24.4C175.1 25.0 175.0 72.5 174.7 74.3C174.3 76.1 173.9 77.9 173.3 80.0C172.6 82.3 170.4 86.0 168.5 87.9C166.7 89.8 162.2 93.0 161.3 93.0C161.0 93.0 160.5 93.2 160.1 93.5C159.8 93.8 159.1 94.0 158.7 94.0C158.2 94.0 157.2 94.2 156.5 94.5C155.0 95.0 146.4 95.1 144.3 94.7ZM82.3 72.0C77.3 71.1 71.3 66.4 69.0 61.5C66.3 55.8 66.2 55.1 66.2 47.7C66.2 41.5 66.3 40.9 67.6 37.5C70.3 30.2 75.3 25.5 82.0 23.8C85.6 22.8 90.9 23.3 93.7 24.9C94.3 25.2 95.1 25.7 95.5 25.9C96.7 26.6 99.7 30.0 100.4 31.6C101.7 34.1 102.0 33.5 102.1 28.6L102.2 24.2L109.2 24.1C114.8 24.0 116.3 24.1 116.3 24.4C116.4 31.1 116.3 71.5 116.1 71.6C115.6 72.1 107.8 71.8 106.3 71.2C103.5 70.2 102.0 67.7 102.0 64.2C102.0 63.2 101.9 62.7 101.6 62.7C101.4 62.7 100.8 63.4 100.4 64.2C99.4 66.6 96.4 69.4 93.5 70.8C91.2 71.9 90.7 72.0 87.4 72.2C85.4 72.2 83.1 72.2 82.3 72.0ZM279.8 72.0C278.9 71.9 277.8 71.6 277.5 71.4C277.1 71.2 276.1 70.7 275.3 70.4C272.0 68.9 267.5 64.4 266.2 61.0C265.1 58.5 264.5 56.6 263.7 52.9C262.9 49.4 263.3 43.5 264.7 38.8C267.0 31.0 272.4 25.5 279.3 23.8C281.6 23.3 286.4 23.2 288.0 23.7C292.3 25.1 296.1 28.0 297.7 31.2C298.8 33.5 299.1 33.0 299.3 28.3L299.5 24.2L306.5 24.1C311.8 24.0 313.5 24.1 313.7 24.4C313.9 24.6 314.0 35.2 314.0 47.9C314.0 68.6 313.9 71.0 313.5 71.5C312.8 72.2 305.9 72.2 304.5 71.5C304.0 71.2 303.4 71.0 303.1 71.0C302.9 71.0 302.1 70.5 301.4 69.9C300.2 68.8 299.6 67.2 299.3 64.0C299.1 62.7 298.5 62.9 297.8 64.4C297.1 66.1 294.2 69.2 292.8 69.9C292.3 70.1 291.6 70.5 291.3 70.6C288.9 72.0 283.8 72.7 279.8 72.0ZM380.0 72.0C377.6 71.6 374.2 70.0 372.0 68.3C369.1 65.9 367.2 63.3 365.2 58.3C362.7 52.3 362.9 41.7 365.6 36.1C368.3 30.5 371.1 27.5 375.6 25.2C383.7 21.1 394.0 23.9 397.7 31.1C398.4 32.6 398.7 32.8 399.2 32.6C399.3 32.5 399.4 30.6 399.5 28.3L399.5 24.2L406.4 24.1C411.9 24.0 413.3 24.1 413.6 24.5C414.1 25.0 414.0 71.1 413.6 71.5C413.0 72.1 406.0 72.1 404.4 71.5C401.6 70.4 400.2 69.0 399.7 66.7C399.5 65.6 399.3 64.6 399.4 64.4C399.7 62.5 398.7 62.6 397.7 64.7C396.4 67.3 393.9 69.5 390.0 71.3C388.3 72.1 382.6 72.5 380.0 72.0ZM26.2 71.2C25.9 70.8 25.1 69.0 24.5 67.1C23.8 65.3 22.9 62.9 22.5 61.7C22.1 60.5 21.5 59.0 21.3 58.3C21.1 57.7 20.7 56.7 20.5 56.1C20.2 55.5 20.0 54.7 20.0 54.4C20.0 54.1 19.8 53.6 19.6 53.4C19.4 53.2 19.2 52.6 19.0 52.0C18.6 50.4 16.9 45.6 16.5 45.0C16.4 44.8 16.1 44.1 16.0 43.5C15.8 43.0 15.2 41.0 14.5 39.2C13.8 37.3 13.2 35.5 13.1 35.2C13.0 34.8 12.7 34.0 12.5 33.4C12.2 32.9 12.0 32.2 12.0 32.0C12.0 31.8 11.8 31.2 11.5 30.6C10.9 29.1 10.2 27.1 9.7 25.5C9.4 24.8 9.1 23.7 8.8 23.2C8.0 21.5 5.3 13.2 5.2 12.5C5.2 11.9 5.4 11.8 12.5 11.7C20.3 11.6 20.5 11.7 20.8 13.4C21.0 14.0 21.4 15.5 21.9 16.8C22.3 18.1 22.8 19.6 23.0 20.2C23.1 20.7 23.4 21.6 23.6 22.2C24.5 24.5 25.7 28.2 26.0 29.2C26.3 30.2 28.7 37.8 29.4 39.5C29.6 40.1 29.8 40.9 30.0 41.5C30.3 42.6 31.0 44.5 31.4 45.5C31.8 46.5 33.9 53.2 34.2 54.3C34.6 56.2 35.8 56.5 36.1 54.8C36.2 54.2 36.4 53.3 36.7 52.7C36.9 52.0 37.3 51.0 37.5 50.3C37.7 49.7 38.2 48.2 38.6 47.0C39.0 45.8 39.5 44.4 39.6 43.8C40.4 41.8 42.7 34.5 43.0 33.5C43.2 32.9 43.6 31.6 44.0 30.5C44.4 29.4 44.9 28.1 45.0 27.5C45.2 26.9 45.7 25.4 46.1 24.2C46.6 22.9 47.0 21.6 47.0 21.3C47.0 20.9 47.2 20.2 47.5 19.6C48.1 18.0 48.7 16.3 49.0 15.0C49.2 14.4 49.5 13.3 49.8 12.8L50.4 11.7L57.5 11.7C62.2 11.7 64.7 11.8 64.9 12.0C65.3 12.4 64.9 14.1 64.3 14.8C64.1 15.0 64.0 15.4 64.0 15.8C64.0 16.2 63.8 16.7 63.6 16.9C63.4 17.1 63.1 17.9 63.0 18.6C62.8 19.3 62.4 20.7 62.0 21.7C61.6 22.7 61.1 23.9 61.0 24.5C60.7 25.5 60.3 26.7 59.0 30.0C58.6 31.0 58.2 32.3 58.1 32.8C58.0 33.4 57.7 34.1 57.5 34.5C57.2 34.9 57.0 35.5 57.0 35.8C57.0 36.2 56.8 36.8 56.5 37.2C56.3 37.5 56.0 38.2 55.9 38.7C55.7 39.4 54.2 43.8 52.9 47.3C52.5 48.2 52.1 49.4 52.0 50.1C51.8 50.9 51.5 51.6 51.4 51.8C51.1 52.3 50.4 54.2 50.0 55.5C49.9 56.1 49.4 57.3 49.0 58.3C48.6 59.3 48.2 60.6 48.0 61.2C47.7 62.4 46.7 65.2 45.5 68.2C45.3 68.9 45.0 69.9 44.8 70.4C44.5 71.9 43.6 72.0 34.8 72.0L26.7 72.0L26.2 71.2ZM208.4 71.7C208.1 71.5 208.0 65.3 208.1 41.6L208.2 11.8L224.3 11.8C241.6 11.8 241.8 11.9 245.1 13.5C245.5 13.8 246.1 14.0 246.3 14.0C247.0 14.0 250.3 16.8 251.5 18.3C253.6 21.3 254.0 22.5 254.0 26.9C254.1 31.2 253.5 33.2 251.8 35.6C250.7 37.2 247.9 39.4 246.6 39.9C245.0 40.4 245.1 40.9 247.4 42.0C251.1 43.8 254.4 48.0 255.3 52.1C256.0 55.0 255.5 59.7 254.4 61.9C254.2 62.2 253.8 63.1 253.5 63.8C252.8 65.2 250.0 67.9 248.3 68.8C247.7 69.1 246.9 69.5 246.7 69.6C246.2 69.9 244.4 70.4 240.8 71.4C238.9 71.9 209.1 72.2 208.4 71.7ZM327.2 71.5C326.9 71.2 326.8 65.7 326.9 47.6L326.9 24.2L334.0 24.1L341.0 24.0L341.0 28.8C341.0 34.4 341.3 34.8 342.8 31.6C343.8 29.5 346.2 26.6 347.5 25.9C352.0 23.5 356.0 22.7 356.4 24.1C356.4 24.3 356.4 27.6 356.3 31.3L356.2 38.2L354.2 38.1C352.2 38.0 349.4 38.6 347.3 39.7C346.0 40.4 343.0 43.2 343.0 43.8C343.0 44.0 342.8 44.4 342.6 44.6C342.4 44.8 341.9 45.9 341.6 46.9C341.1 48.6 341.0 50.2 341.0 60.2C341.0 70.8 341.0 71.6 340.4 71.8C339.2 72.2 327.7 71.9 327.2 71.5ZM427.2 71.7C427.1 71.5 426.9 26.0 427.0 24.4C427.0 24.1 428.5 24.0 433.9 24.1L440.8 24.2L440.9 28.2C441.0 30.4 441.1 32.3 441.3 32.4C441.4 32.6 442.2 31.7 443.0 30.5C445.0 27.4 449.6 24.0 451.8 24.0C452.3 24.0 452.7 23.9 452.8 23.7C453.1 23.2 458.5 23.3 460.7 23.8C465.6 25.0 469.8 28.3 471.7 32.6C474.2 38.1 474.1 37.1 474.2 54.9C474.2 68.5 474.2 71.1 473.8 71.5C473.2 72.1 460.5 72.2 460.2 71.6C460.0 71.4 459.9 65.3 459.8 57.9C459.7 49.8 459.5 43.8 459.3 42.7C458.8 40.2 456.8 37.0 455.8 37.0C455.6 37.0 455.2 36.8 455.0 36.5C454.8 36.3 453.7 35.9 452.6 35.7C448.7 34.8 445.2 36.2 443.2 39.4C441.0 42.9 441.0 43.0 441.0 58.0C441.0 70.3 440.9 71.6 440.5 71.8C439.7 72.1 427.4 72.0 427.2 71.7ZM237.3 59.4C241.9 57.0 242.3 50.8 238.0 47.8L236.5 46.8L229.5 46.7C224.0 46.6 222.5 46.7 222.3 47.1C222.0 47.6 221.9 59.5 222.2 59.8C222.3 59.9 225.5 60.0 229.2 60.0C235.3 60.0 236.2 59.9 237.3 59.4ZM93.7 59.3C95.6 58.9 98.1 57.4 99.1 56.2C99.7 55.5 100.4 54.2 101.5 51.6C102.4 49.5 101.9 44.3 100.6 42.0C100.5 41.7 100.2 41.2 100.0 40.8C99.5 39.6 97.2 37.6 95.4 36.8C93.2 35.8 90.1 35.7 87.6 36.6C85.2 37.4 82.4 40.2 81.5 42.7C80.5 45.4 80.6 50.9 81.6 53.2C84.1 58.3 88.3 60.5 93.7 59.3ZM291.4 59.3C294.2 58.7 297.0 56.3 298.4 53.3C299.5 50.9 299.5 44.5 298.3 42.2C297.3 40.0 294.5 37.3 292.8 36.7C290.5 35.9 287.4 35.9 285.1 36.6C279.0 38.7 276.3 47.0 279.5 53.8C280.4 55.8 283.2 58.6 284.6 58.9C285.1 59.0 285.9 59.2 286.5 59.3C288.0 59.7 289.4 59.7 291.4 59.3ZM392.0 59.2C393.9 58.8 396.7 56.4 398.0 54.0C399.1 51.9 399.2 51.8 399.1 47.8C399.1 43.0 398.5 41.5 395.8 38.8C393.0 36.1 389.0 35.2 385.2 36.6C380.0 38.4 376.9 45.1 378.5 51.0C380.3 57.8 384.8 60.5 392.0 59.2ZM235.4 35.5C241.3 33.2 241.0 25.5 234.9 23.5C232.8 22.9 223.1 22.7 222.4 23.4C222.0 23.8 221.8 34.4 222.2 35.5C222.5 36.3 233.3 36.2 235.4 35.5Z"/></symbol></svg>
+<div class="demo">Демо-версия сайта, собрана студией <a href="https://tamam-site.website.yandexcloud.net/" target="_blank" rel="noopener">Tamam</a> специально для Vay Baran. Цены и тексты примерные, заменим на ваши.</div>
+
+<style>
+header{position:sticky;top:0;z-index:50;transition:background .4s,box-shadow .4s}
+header.sc{background:rgba(var(--bgr),.92);box-shadow:0 10px 30px -20px rgba(0,0,0,.5)}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+.logo{display:flex;align-items:center;gap:12px;font-family:var(--disp);font-weight:800;font-size:19px}
+.logo .lg{width:46px;height:46px;border-radius:50%;background:var(--lime);display:grid;place-items:center;color:#111;transition:transform .5s var(--spring);flex:none}
+.logo .lg svg{width:30px;height:27px}
+.logo .wm{width:118px;height:24px;color:var(--ink)}
+.lgc{background:var(--lime);color:#111;display:grid;place-items:center;border-radius:50%}
+.lgc svg{width:64%;height:58%}
+.thm{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--line);background:var(--card);cursor:pointer;display:grid;place-items:center;font-size:18px;transition:transform .5s var(--spring),border-color .3s}
+.thm:hover{border-color:var(--lime);transform:rotate(25deg)}
+.logo:hover .lg{transform:rotate(-12deg) scale(1.06)}
+.logo small{display:block;font:600 11px var(--sans);color:var(--mute);letter-spacing:.12em;text-transform:uppercase}
+.nv{display:flex;gap:4px}
+.nv a{padding:9px 14px;border-radius:999px;font-weight:700;font-size:14.5px;color:var(--ink2);position:relative;transition:color .25s,background .25s}
+.nv a:hover{color:var(--ink);background:rgba(255,255,255,.06)}
+.hd .btn{padding:12px 20px;font-size:14px}
+.hr{display:flex;gap:10px;align-items:center;flex:none}
+.mthm{display:flex;justify-content:space-between;align-items:center;width:100%;padding:15px 20px;border:0;border-top:1px solid var(--line);background:none;font-weight:700;cursor:pointer;text-align:left}
+.mthm b{color:var(--lt)}
+.burger{display:none;width:46px;height:46px;border-radius:14px;border:1.5px solid var(--line);background:var(--card);cursor:pointer;position:relative}
+.burger span{position:absolute;left:12px;right:12px;height:2px;background:var(--ink);border-radius:2px;transition:transform .35s var(--spring),opacity .25s}
+.burger span:nth-child(1){top:15px}.burger span:nth-child(2){top:22px}.burger span:nth-child(3){top:29px}
+header.open .burger span:nth-child(1){transform:translateY(7px) rotate(45deg)}header.open .burger span:nth-child(2){opacity:0}header.open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.mnav{display:none}
+@media (max-width:980px){.thm{width:46px;height:46px}}
+@media (max-width:980px){.nv,.hd .btn{display:none}.burger{display:block}.logo .wm{width:96px}
+ .mnav{display:grid;max-height:0;overflow:hidden;transition:max-height .5s var(--ease);background:var(--bg2)}
+ header.open .mnav{max-height:480px}
+ .mnav a{padding:15px 20px;font-weight:700;border-top:1px solid var(--line);transition:background .25s,color .25s,padding .3s}
+ .mnav a:hover{color:var(--lime);padding-left:28px}}
+</style>
+<header id="hdr">
+  <div class="w hd">
+    <a href="#top" class="logo" aria-label="Vay Baran"><span class="lg"><svg><use href="#ram"/></svg></span><svg class="wm" role="img" aria-label="Vay Baran"><use href="#word"/></svg></a>
+    <nav class="nv" aria-label="Разделы"><a href="#stories">Истории</a><a href="#order">Заказ</a><a href="#how">Как работаем</a><a href="#revs">Отзывы</a><a href="#faq">Вопросы</a></nav>
+    <div class="hr"><button class="thm" id="thm" type="button" aria-label="Сменить тему">🌙</button><a class="btn btn-l" href="#order">Оформить заказ</a><button class="burger" id="burger" aria-label="Меню" aria-expanded="false"><span></span><span></span><span></span></button></div>
+  </div>
+  <nav class="mnav" aria-label="Меню"><a href="#stories">Истории</a><a href="#order">Оформить заказ</a><a href="#seven">Седьмой день акики</a><a href="#how">Как работаем</a><a href="#revs">Отзывы</a><a href="#faq">Вопросы</a><a href="#contact">Контакты</a><button type="button" class="mthm" id="mthm">Тема <b id="mthmT">тёмная</b></button></nav>
+</header>
+
+<main id="top">
+<style>
+.hero{position:relative;display:flex;align-items:center;overflow:hidden;padding:clamp(28px,5vw,64px) 0 78px}
+.hph{position:absolute;inset:0 0 0 38%;background:#0b0c0a url("https://images.unsplash.com/photo-1611968712322-0c6f98958d81?w=1400&q=72&auto=format") center 30%/cover no-repeat;will-change:transform}
+.hph::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--bg) 0%,rgba(var(--bgr),.75) 22%,rgba(var(--bgr),.1) 55%,rgba(var(--bgr),.3) 100%),linear-gradient(0deg,var(--bg) 0%,transparent 30%)}
+.glow{position:absolute;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(198,244,50,.22),transparent 65%);left:-120px;top:-80px;pointer-events:none;animation:glw 9s ease-in-out infinite}
+@keyframes glw{50%{transform:translate(60px,40px) scale(1.1)}}
+.hero .w{position:relative;z-index:2}
+html[data-theme=light] .hph{background-color:var(--bg2);background-image:url("https://images.unsplash.com/photo-1554755209-85e44182e019?w=1400&q=72&auto=format");background-position:center 60%}
+html[data-theme=light] .blob,html[data-theme=light] .sum::before,html[data-theme=light] .igc::after{display:none}
+html[data-theme=light] .btn-l{box-shadow:0 12px 28px -14px rgba(80,110,0,.45)}
+html[data-theme=light] .kick::before{box-shadow:none}
+.hero h1{font-size:clamp(38px,6vw,82px);max-width:820px;margin:18px 0 20px}
+.hero h1 .ln{display:block;overflow:hidden}
+.hero h1 .ln>span{display:inline-block;transform:translateY(105%);animation:up 1s var(--ease) forwards}
+.hero h1 .ln:nth-child(2)>span{animation-delay:.12s}.hero h1 .ln:nth-child(3)>span{animation-delay:.24s}
+@keyframes up{to{transform:none}}
+.hero .lead{max-width:540px}
+.hcta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.hstats{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.hs{background:var(--chip);border:1px solid var(--line);border-radius:18px;padding:14px 18px;transition:transform .4s var(--spring),border-color .3s}
+.hs:hover{transform:translateY(-5px);border-color:rgba(198,244,50,.45)}
+.hs b{display:block;font:700 24px var(--disp);color:var(--lt)}
+.hs span{font-size:13px;color:var(--ink2)}
+.tick{position:absolute;left:0;right:0;bottom:0;z-index:3;background:var(--lime);color:#111;overflow:hidden;transform:rotate(-1.2deg) translateY(10px);box-shadow:0 -10px 40px -10px rgba(198,244,50,.5)}
+.tick div{display:flex;gap:40px;padding:13px 0;width:max-content;animation:mq 30s linear infinite;font:800 15px var(--disp);letter-spacing:.06em;white-space:nowrap}
+.tick i{font-style:normal;opacity:.55}
+@keyframes mq{to{transform:translateX(-50%)}}
+@media (max-width:760px){.hph{inset:0;opacity:.55}.hph::before{background:linear-gradient(0deg,var(--bg) 0%,rgba(var(--bgr),.55) 60%,rgba(var(--bgr),.8) 100%)}.hcta .btn{flex:1 1 100%}}
+</style>
+<section class="hero">
+  <div class="hph" id="hph" role="img" aria-label="Фото барана на тёмном фоне"></div>
+  <div class="w">
+    <span class="kick rv">Онлайн-сервис · акика · курбан · садака</span>
+    <h1><span class="ln"><span>Акика по Сунне.</span></span><span class="ln"><span class="lime">Всё делаем</span></span><span class="ln"><span>за вас.</span></span></h1>
+    <p class="lead rv d2">Выберите обряд, укажите имя, и мы проведём всё по Сунне Пророка ﷺ. Вы платите только за барана. Разделка, раздача мяса нуждающимся, сертификат и полный видеоотчёт бесплатно.</p>
+    <div class="hcta rv d3">
+      <a class="btn btn-l" href="#order">Оформить за минуту</a>
+      <a class="btn btn-o" href="https://www.instagram.com/vay_baran/" target="_blank" rel="noopener">Мы в Instagram</a>
+    </div>
+    <div class="hstats rv d3">
+      <div class="hs"><b data-count="50000" data-suf="+">50 000+</b><span>довольных семей</span></div>
+      <div class="hs"><b data-count="117" data-suf=" тыс.">117 тыс.</b><span>подписчиков в Instagram</span></div>
+      <div class="hs"><b data-count="4">4</b><span>услуги бесплатно: разделка, раздача, сертификат, видео</span></div>
+    </div>
+  </div>
+  <div class="tick" aria-hidden="true"><div id="tick"></div></div>
+</section>
+
+<style>
+.sts{display:flex;gap:22px;overflow-x:auto;padding:12px 4px 18px;scroll-snap-type:x mandatory;scrollbar-width:none;margin-top:30px}
+.sts::-webkit-scrollbar{display:none}
+.st{flex:none;scroll-snap-align:start;display:grid;justify-items:center;gap:10px;border:0;background:none;cursor:pointer;width:96px;text-align:center}
+.st .rg{width:88px;height:88px;border-radius:50%;padding:3px;background:conic-gradient(from 0deg,var(--lime),#7be08e,var(--lime2),var(--lime));transition:transform .4s var(--spring);position:relative}
+.st:hover .rg{transform:scale(1.08) rotate(-6deg)}
+.st.seen .rg{background:var(--mute)}
+.st .in2{width:100%;height:100%;border-radius:50%;border:3px solid var(--bg);display:grid;place-items:center;font-size:30px;background:var(--card) center/cover}
+.st span{font-size:13px;font-weight:700;color:var(--ink2)}
+.sv{position:fixed;inset:0;z-index:95;background:rgba(0,0,0,.86);display:grid;place-items:center;opacity:0;pointer-events:none;transition:opacity .3s}
+.sv.on{opacity:1;pointer-events:auto}
+.svb{position:relative;width:min(420px,100vw);height:min(760px,100svh);border-radius:22px;overflow:hidden;background:#111 center/cover;transform:scale(.92);transition:transform .45s var(--spring);display:flex;flex-direction:column;justify-content:flex-end}
+.sv.on .svb{transform:none}
+.svb::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,0) 30%,rgba(0,0,0,.2) 55%,rgba(0,0,0,.88) 100%)}
+.bars{position:absolute;top:12px;left:12px;right:12px;display:flex;gap:4px;z-index:2}
+.bars i{flex:1;height:3px;border-radius:3px;background:rgba(255,255,255,.3);overflow:hidden}
+.bars i b{display:block;height:100%;width:0;background:#fff}
+.svh{position:absolute;top:24px;left:14px;right:14px;display:flex;align-items:center;gap:10px;z-index:2;font-weight:800;font-size:14px}
+.svh .lg{width:34px;height:34px;border-radius:50%;background:var(--lime);color:#111;display:grid;place-items:center;font-size:8px;font-weight:800;line-height:1;text-align:center}
+.svh button{margin-left:auto;width:36px;height:36px;border-radius:50%;border:0;background:rgba(255,255,255,.16);color:#fff;font-size:20px;cursor:pointer}
+.svt{position:relative;z-index:2;padding:26px 24px 30px}
+.svt .em{font-size:44px;margin-bottom:8px}
+.svt h3{font-size:26px;margin-bottom:10px}
+.svt p{color:#e6e8de;font-size:16px}
+.svt .btn{margin-top:18px;width:100%}
+.tapl,.tapr{position:absolute;top:70px;bottom:120px;width:40%;z-index:1;cursor:pointer;border:0;background:transparent}
+.tapl{left:0}.tapr{right:0}
+</style>
+<section class="sec" id="stories" style="padding-top:110px">
+  <div class="w">
+    <span class="kick rv">Истории</span>
+    <h2 class="rv d1">Как в нашем Instagram, только по делу</h2>
+    <p class="lead rv d2">Нажмите на кружок: за 30 секунд поймёте, как всё устроено.</p>
+    <div class="sts rv d2" id="sts"></div>
+  </div>
+</section>
+<div class="sv" id="sv" role="dialog" aria-modal="true" aria-label="История"><div class="svb" id="svb"><div class="bars" id="bars"></div><div class="svh"><span class="lg lgc"><svg><use href="#ram"/></svg></span><span>vay_baran</span><button type="button" id="svx" aria-label="Закрыть">×</button></div><button class="tapl" id="tapl" aria-label="Назад"></button><button class="tapr" id="tapr" aria-label="Дальше"></button><div class="svt" id="svt"></div></div></div>
+
+<style>
+#order{background:var(--bg2)}
+.ord{display:grid;grid-template-columns:1.25fr .75fr;gap:24px;margin-top:34px;align-items:start}
+.pnl{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:clamp(20px,3vw,32px)}
+.stp{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.stp b{width:32px;height:32px;border-radius:50%;background:var(--lime);color:#111;display:grid;place-items:center;font-weight:800;flex:none}
+.stp span{font:700 18px var(--disp)}
+.blk{padding-bottom:22px;margin-bottom:22px;border-bottom:1px dashed var(--line)}
+.blk:last-child{border:0;margin:0;padding:0}
+.types{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.ty{border:1.5px solid var(--line);background:var(--bg2);border-radius:20px;padding:18px 16px;cursor:pointer;text-align:left;transition:all .35s var(--spring);position:relative;overflow:hidden}
+.ty::after{content:"";position:absolute;right:-30px;top:-30px;width:90px;height:90px;border-radius:50%;background:radial-gradient(circle,rgba(198,244,50,.25),transparent 70%);opacity:0;transition:opacity .3s}
+.ty:hover{transform:translateY(-4px);border-color:rgba(198,244,50,.4)}
+.ty[aria-pressed=true]{border-color:var(--lime);background:color-mix(in srgb,var(--lime) 12%,var(--card));box-shadow:0 18px 40px -24px rgba(198,244,50,.6)}
+.ty[aria-pressed=true]::after{opacity:1}
+.ty .ic{font-size:26px}.ty h3{font-size:17px;margin:8px 0 4px}.ty p{font-size:13px;color:var(--ink2);line-height:1.45}
+.row2{display:flex;flex-wrap:wrap;gap:10px}
+.cnt{display:inline-flex;align-items:center;gap:14px;background:var(--bg2);border:1.5px solid var(--line);border-radius:999px;padding:6px}
+.cnt button{width:40px;height:40px;border-radius:50%;border:0;background:color-mix(in srgb,var(--ink) 10%,transparent);font-size:20px;font-weight:800;cursor:pointer;transition:background .25s,transform .3s var(--spring)}
+.cnt button:hover{background:var(--lime);color:#111;transform:scale(1.08)}
+.cnt output{font:700 22px var(--disp);min-width:28px;text-align:center}
+.cnt output.bump{animation:pop .4s var(--spring)}
+.hint{font-size:13.5px;color:var(--ink2);margin-top:10px}
+.fl{position:relative;margin-bottom:14px}
+.fl input,.fl select,.fl textarea{width:100%;background:var(--bg2);border:1.5px solid var(--line);border-radius:16px;padding:22px 16px 9px;font-size:16px;outline:none;transition:border-color .25s,box-shadow .25s}
+.fl textarea{min-height:84px;resize:vertical}
+.fl label{position:absolute;left:17px;top:16px;color:var(--mute);pointer-events:none;transition:all .25s var(--ease);font-size:15.5px}
+.fl input:focus,.fl textarea:focus,.fl select:focus{border-color:var(--lime);box-shadow:0 0 0 4px rgba(198,244,50,.15)}
+.fl input:focus+label,.fl input:not(:placeholder-shown)+label,.fl textarea:focus+label,.fl textarea:not(:placeholder-shown)+label,.fl.sel label,.fl.f label{top:6px;font-size:11.5px;color:var(--lime)}
+.fl.bad input{border-color:var(--err);animation:shake .4s}
+.err{color:var(--err);font-size:13px;margin-top:6px;display:none}.err.on{display:block}
+.ph{display:flex;gap:8px}
+.ph .cc{flex:none;display:flex;background:var(--bg2);border:1.5px solid var(--line);border-radius:16px;overflow:hidden}
+.ph .cc button{border:0;background:none;padding:0 12px;font-weight:800;cursor:pointer;color:var(--mute);transition:background .25s,color .25s}
+.ph .cc button[aria-pressed=true]{background:var(--lime);color:#111}
+.ph .fl{flex:1;margin:0}
+.agree{display:flex;gap:12px;align-items:flex-start;font-size:13.5px;color:var(--ink2);margin:14px 0 6px;cursor:pointer;line-height:1.45}
+.agree input{position:absolute;opacity:0;pointer-events:none}
+.box{flex:0 0 24px;height:24px;border-radius:8px;border:2px solid var(--mute);display:grid;place-items:center;transition:all .3s var(--spring)}
+.box svg{width:13px;height:13px;stroke:#111;stroke-width:3.6;fill:none;stroke-dasharray:24;stroke-dashoffset:24;transition:stroke-dashoffset .35s .1s}
+.agree input:checked+.box{background:var(--lime);border-color:var(--lime);transform:scale(1.1)}
+.agree input:checked+.box svg{stroke-dashoffset:0}
+.agree input:focus-visible+.box{box-shadow:0 0 0 4px rgba(198,244,50,.25)}
+.agree.bad .box{border-color:var(--err);animation:shake .4s}
+.sum{position:sticky;top:96px;background:linear-gradient(160deg,color-mix(in srgb,var(--lime) 14%,var(--card)),var(--card));border:1px solid rgba(198,244,50,.25);border-radius:28px;padding:28px;overflow:hidden}
+.sum::before{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(198,244,50,.25),transparent 70%)}
+.sum small{color:var(--ink2);font-size:13px}
+.sum h3{font-size:24px;margin:6px 0 4px}
+.sum .tot{font:800 clamp(34px,4vw,46px) var(--disp);color:var(--lt);margin:16px 0 2px;letter-spacing:-.02em}
+.sum .tot.flash{animation:pop .45s var(--spring)}
+.sum ul{list-style:none;margin:18px 0;display:grid;gap:10px}
+.sum li{display:flex;justify-content:space-between;gap:10px;font-size:14.5px;border-bottom:1px solid var(--line);padding-bottom:9px}
+.sum li span{color:var(--ink2)}
+.sum .btn{width:100%}
+.ok{display:none;margin-top:12px;font-size:14px;color:var(--lt);font-weight:700}.ok.on{display:block;animation:pop .5s var(--spring)}
+@media (max-width:980px){.ord{grid-template-columns:1fr}.sum{position:relative;top:0}}
+@media (max-width:560px){.types{grid-template-columns:1fr}.ty{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;align-items:center}.ty .ic{grid-row:span 2}.ty h3{margin:0}}
+</style>
+<section class="sec" id="order">
+  <div class="w">
+    <span class="kick rv">Заказ за минуту</span>
+    <h2 class="rv d1">Соберите заказ сами</h2>
+    <p class="lead rv d2">Выберите обряд и количество баранов, впишите имя. Сразу увидите сумму, а заявка уйдёт нам в WhatsApp.</p>
+    <div class="ord">
+      <form class="pnl rv" id="form" novalidate>
+        <div class="blk"><div class="stp"><b>1</b><span>Что совершаем</span></div><div class="types" id="types"></div></div>
+        <div class="blk" id="bAkika"><div class="stp"><b>2</b><span>За кого</span></div>
+          <div class="row2" id="sex"><button type="button" class="chip" data-s="m" aria-pressed="true">Мальчик</button><button type="button" class="chip" data-s="f" aria-pressed="false">Девочка</button></div>
+          <p class="hint" id="sexH">По Сунне за мальчика два барана, за девочку один.</p>
+          <div class="fl" style="margin-top:14px"><input id="kid" maxlength="40" placeholder=" " autocomplete="off"><label for="kid">Имя ребёнка (для дуа)</label></div>
+        </div>
+        <div class="blk" id="bQty"><div class="stp"><b>2</b><span>Сколько баранов</span></div>
+          <div class="cnt"><button type="button" data-q="-1" aria-label="Меньше">−</button><output id="qty">1</output><button type="button" data-q="1" aria-label="Больше">+</button></div>
+          <div class="fl" style="margin-top:16px"><input id="who" maxlength="60" placeholder=" " autocomplete="off"><label for="who" id="whoL">От чьего имени</label></div>
+        </div>
+        <div class="blk"><div class="stp"><b>3</b><span>Ваши контакты</span></div>
+          <div class="fl" id="fN"><input id="nm" maxlength="40" autocomplete="name" placeholder=" "><label for="nm">Ваше имя</label><div class="err" id="nmErr">Напишите имя буквами, от 2 символов</div></div>
+          <div class="ph"><div class="cc" id="cc"><button type="button" data-c="7" aria-pressed="true">+7</button><button type="button" data-c="994" aria-pressed="false">+994</button></div>
+            <div class="fl" id="fP"><input id="ph" inputmode="tel" autocomplete="tel-national" placeholder=" " maxlength="16"><label for="ph">Телефон</label></div></div>
+          <div class="err" id="phErr">Введите номер полностью</div>
+          <label class="agree" id="fA"><input type="checkbox" id="agree"><i class="box"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></svg></i><span>Я даю <a href="#" class="link" data-doc="consent">согласие на обработку персональных данных</a> и принимаю <a href="#" class="link" data-doc="policy">политику конфиденциальности</a></span></label>
+          <div class="err" id="agErr">Нужно ваше согласие, иначе мы не сможем принять заявку</div>
+        </div>
+      </form>
+      <aside class="sum rv d1" aria-live="polite">
+        <small>Ваш заказ</small>
+        <h3 id="sT">Акика за мальчика</h3>
+        <small id="sS">2 барана</small>
+        <div class="tot" id="sTot">30 000 ₽</div>
+        <small>Пример цены. Подберём барана под ваш бюджет.</small>
+        <ul><li><span>Разделка</span><b>бесплатно</b></li><li><span>Раздача мяса нуждающимся</span><b>бесплатно</b></li><li><span>Сертификат</span><b>бесплатно</b></li><li><span>Видеоотчёт от выбора до раздачи</span><b>бесплатно</b></li></ul>
+        <button class="btn btn-l" type="submit" form="form">Отправить заявку в WhatsApp</button>
+        <div class="ok" id="ok">Готово! Открываем WhatsApp с вашей заявкой.</div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<style>
+.par{position:relative;min-height:72svh;display:grid;place-items:center;overflow:hidden;text-align:center;padding:90px 0}
+.par .pbg{position:absolute;inset:-18% 0;background:#1a1d16 url("https://images.unsplash.com/photo-1570219200417-705946338e9b?w=1800&q=70&auto=format") center/cover no-repeat;will-change:transform}
+.par::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,var(--bg2) 0%,rgba(11,12,10,.3) 22%,rgba(11,12,10,.45) 78%,var(--bg) 100%)}
+.par .w{position:relative;z-index:2}
+.par{display:block;padding:70px 0;min-height:0}
+.qrow{position:relative;z-index:2;overflow:hidden;padding:7px 0}
+.qrow>div{display:flex;gap:14px;width:max-content;animation:mq 60s linear infinite}
+.qrow.r2>div{animation-direction:reverse;animation-duration:70s}.qrow.r3>div{animation-duration:80s}
+.qrow span{white-space:nowrap;background:rgba(11,12,10,.55);border:1px solid rgba(255,255,255,.14);color:#f3f1e8;border-radius:999px;padding:9px 16px;font-size:14px;font-weight:600}
+.qrow span b{color:var(--lime);font-weight:800;margin-right:6px}
+.qrow.r3 span{background:rgba(198,244,50,.92);color:#111;border-color:transparent}
+.qrow.r3 span b{color:#111}
+.par q{display:block;font:800 clamp(30px,5.4vw,70px)/1.06 var(--disp);quotes:none;text-shadow:0 10px 40px rgba(0,0,0,.6);max-width:980px;margin:0 auto}
+.par q span{color:var(--lime)}
+.par p{margin-top:18px;color:#e2e5d8;font-weight:600}
+</style>
+<section class="par" aria-label="Наш принцип">
+  <div class="pbg" id="pbg" data-k=".18"></div>
+  <div class="qrow r1" aria-hidden="true"><div id="q1"></div></div>
+  <div class="w rv" style="margin:26px auto"><q>Сунна исполнена, <span>умма накормлена</span></q><p>Это наш принцип из шапки профиля</p></div>
+  <div class="qrow r2" aria-hidden="true"><div id="q2"></div></div>
+  <div class="qrow r3" aria-hidden="true"><div id="q3"></div></div>
+</section>
+
+<style>
+#seven .grid7{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center;margin-top:30px}
+.cal{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:28px}
+.cal input[type=date]{width:100%;background:var(--bg2);border:1.5px solid var(--line);border-radius:16px;padding:16px;font-size:17px;color-scheme:dark;outline:none;transition:border-color .25s}
+.cal input[type=date]:focus{border-color:var(--lime)}
+.res7{text-align:center;padding:30px 20px;border-radius:28px;background:radial-gradient(circle at 50% 0%,rgba(198,244,50,.18),transparent 60%),var(--card);border:1px solid rgba(198,244,50,.25)}
+.res7 .dd{font:800 clamp(40px,6vw,72px)/1 var(--disp);color:var(--lt);margin:12px 0}
+.res7 .dd.flash{animation:pop .5s var(--spring)}
+.res7 p{color:var(--ink2)}
+.days{display:flex;justify-content:center;gap:6px;margin:18px 0 6px}
+.days i{width:30px;height:30px;border-radius:50%;background:color-mix(in srgb,var(--ink) 10%,transparent);display:grid;place-items:center;font-style:normal;font-size:12px;font-weight:800;color:var(--mute);transition:all .4s var(--spring)}
+.days i.on{background:var(--lime);color:#111;transform:scale(1.15)}
+@media (max-width:860px){#seven .grid7{grid-template-columns:1fr}}
+</style>
+<section class="sec" id="seven">
+  <div class="w">
+    <span class="kick rv">Седьмой день</span>
+    <h2 class="rv d1">Когда делать акику?</h2>
+    <p class="lead rv d2">По Сунне акику совершают на седьмой день после рождения. Укажите дату рождения малыша, и мы посчитаем день.</p>
+    <div class="grid7">
+      <div class="cal rv"><label for="bd" style="font-weight:700;display:block;margin-bottom:10px">Дата рождения ребёнка</label><input type="date" id="bd"><p class="hint">Если седьмой день уже прошёл, акику можно совершить позже. Подробнее подскажем в WhatsApp.</p><a class="btn btn-l" href="#order" style="margin-top:16px;width:100%">Оформить акику</a></div>
+      <div class="res7 rv d1" aria-live="polite"><small style="color:var(--ink2)">Седьмой день</small><div class="dd" id="d7">выберите дату</div><div class="days" id="days"></div><p id="d7t">Мы напомним и всё сделаем вовремя.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+#how{background:var(--bg2)}
+.tl{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:40px}
+.tl::before{content:"";position:absolute;left:4%;right:4%;top:34px;height:2px;background:var(--line)}
+.tl .fillL{position:absolute;left:4%;top:34px;height:2px;width:0;background:var(--lime);box-shadow:0 0 14px var(--lime);transition:width 1.6s var(--ease)}
+.tl.in .fillL{width:92%}
+.tlc{position:relative;text-align:center;padding:0 6px}
+.tlc .n{width:68px;height:68px;margin:0 auto 18px;border-radius:50%;background:var(--card);border:2px solid var(--line);display:grid;place-items:center;font-size:28px;position:relative;z-index:1;transition:all .5s var(--spring)}
+.tl.in .tlc .n{border-color:var(--lime);box-shadow:0 0 0 8px rgba(198,244,50,.08)}
+.tlc:hover .n{transform:scale(1.1) rotate(-6deg)}
+.tlc h3{font-size:17px;margin-bottom:6px}.tlc p{font-size:14.5px;color:var(--ink2)}
+@media (max-width:860px){.tl{grid-template-columns:1fr 1fr;gap:28px 14px}.tl::before,.tl .fillL{display:none}}
+</style>
+<section class="sec" id="how">
+  <div class="w">
+    <span class="kick rv">Как это работает</span>
+    <h2 class="rv d1">Четыре шага, и Сунна исполнена</h2>
+    <div class="tl rv" id="tl"><span class="fillL"></span>
+      <div class="tlc"><div class="n">📝</div><h3>Заявка</h3><p>Выбираете обряд и пишете имя на сайте или в WhatsApp.</p></div>
+      <div class="tlc"><div class="n">🐏</div><h3>Оплата барана</h3><p>Только за барана. Подберём его под ваш бюджет.</p></div>
+      <div class="tlc"><div class="n">🤲</div><h3>Проведение</h3><p>Совершаем обряд по Сунне с вашим именем.</p></div>
+      <div class="tlc"><div class="n">🍲</div><h3>Раздача</h3><p>Мясо получают бедняки, сироты и нуждающиеся. Вам: сертификат и видеоотчёт.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.rsec{position:relative;overflow:hidden;padding:90px 0 100px}
+.rbg{position:absolute;inset:-12% 0;background:#14170f url("https://images.unsplash.com/photo-1554755209-85e44182e019?w=1800&q=65&auto=format") center/cover no-repeat;will-change:transform}
+.rsec::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 40%,rgba(var(--bgr),.6),rgba(var(--bgr),.93) 75%),linear-gradient(180deg,var(--bg2),transparent 18%,transparent 82%,var(--bg))}
+.rsec .w{position:relative;z-index:2;text-align:center}
+.blob{position:absolute;border-radius:50%;filter:blur(0);opacity:.5;pointer-events:none;z-index:1}
+.b1{width:320px;height:320px;left:8%;top:22%;background:radial-gradient(circle,rgba(198,244,50,.28),transparent 70%);animation:bl 14s ease-in-out infinite}
+.b2{width:420px;height:420px;right:4%;bottom:6%;background:radial-gradient(circle,rgba(120,224,142,.22),transparent 70%);animation:bl 18s ease-in-out infinite reverse}
+@keyframes bl{50%{transform:translate(50px,-40px) scale(1.15)}}
+.rcloud{position:relative;max-width:1120px;margin:34px auto 0;display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.rcloud.scat{display:block}
+.rcloud.scat .rchip{position:absolute}
+.rchip{font-size:13px;display:flex;align-items:center;gap:9px;border:1px solid var(--line);cursor:pointer;background:var(--chip);color:var(--ink);border-radius:999px;padding:6px 14px 6px 6px;white-space:nowrap;text-align:left;box-shadow:0 18px 40px -22px #000;animation:hang var(--t,7s) ease-in-out infinite;animation-delay:var(--dl,0s);--rot:0deg;--ax:0px;--ay:-8px;transition:border-color .3s,background .3s,box-shadow .3s,opacity .3s}
+.rchip:hover{border-color:var(--lime);background:var(--card);box-shadow:0 0 0 4px rgba(198,244,50,.12),0 24px 44px -20px #000;animation-play-state:paused}
+.rchip:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+.rchip.s1{font-size:11.5px;opacity:.85}.rchip.s3{font-size:14.5px}.rchip.s4{font-size:16.5px;padding:8px 18px 8px 8px}
+.rchip.em{padding:5px 12px 5px 5px}.rchip.em .rn{font-size:1.15em;letter-spacing:.04em}
+.rchip .av{flex:0 0 2.2em;height:2.2em;border-radius:50%;display:grid;place-items:center;color:#111;font-weight:800;font-size:.85em}
+.rchip .rn{display:block;font-weight:800;line-height:1.2}
+.rchip .rt2{display:block;font-size:.84em;color:var(--ink2);line-height:1.25}
+.rchip.act{opacity:0}
+@keyframes hang{0%,100%{transform:translate(0,0) rotate(var(--rot))}35%{transform:translate(var(--ax),var(--ay)) rotate(calc(var(--rot) * -.6))}70%{transform:translate(calc(var(--ax) * -.6),calc(var(--ay) * -.5)) rotate(var(--rot))}}
+.rempty{max-width:520px;margin:30px auto 0;padding:22px;border:1.5px dashed rgba(198,244,50,.4);border-radius:22px;color:var(--ink2)}
+.rov{position:fixed;inset:0;z-index:80;background:rgba(0,0,0,.6);opacity:0;pointer-events:none;transition:opacity .35s}
+.rov.on{opacity:1;pointer-events:auto}
+.rcard{position:fixed;left:0;top:0;width:min(520px,calc(100vw - 32px));background:var(--card);border:1px solid rgba(198,244,50,.3);border-radius:26px;padding:30px 28px 24px;box-shadow:0 40px 90px -30px #000;transform-origin:0 0;z-index:81;visibility:hidden}
+.rcard.on{visibility:visible}
+.rcard p{font-size:clamp(18px,2.4vw,22px);line-height:1.45;margin:10px 0 18px}
+.rcard .who{display:flex;align-items:center;gap:12px}
+.rcard .who .av{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;color:#111;font-weight:800}
+.rcard .who small{display:block;color:var(--mute);font-size:13px}
+.rcard .rx{position:absolute;top:12px;right:12px;width:36px;height:36px;border-radius:50%;border:0;background:color-mix(in srgb,var(--ink) 10%,transparent);color:var(--ink);cursor:pointer;font-size:20px;transition:transform .3s var(--spring)}
+.rcard .rx:hover{transform:rotate(90deg)}
+.rcard .nav2{display:flex;gap:8px;margin-top:18px}
+.rcard .nav2 button{flex:1;border:1px solid var(--line);background:transparent;border-radius:999px;padding:10px;cursor:pointer;font-weight:700;color:var(--lt);transition:background .25s}
+.rcard .nav2 button:hover{background:rgba(198,244,50,.1)}
+.qm{font:800 60px/0.6 var(--disp);color:var(--lt)}
+</style>
+<section class="rsec" id="revs">
+  <div class="rbg" id="rbg" data-k=".12"></div>
+  <div class="blob b1" aria-hidden="true"></div><div class="blob b2" aria-hidden="true"></div>
+  <div class="w">
+    <span class="kick rv">Отзывы</span>
+    <h2 class="rv d1">Что пишут подписчики</h2>
+    <p class="lead rv d2" style="margin:0 auto">Нажмите на любой отзыв, чтобы прочитать целиком</p>
+    <div class="rcloud" id="rcloud"></div>
+    <p class="hint" id="rsrc" style="margin-top:24px"></p>
+  </div>
+</section>
+<div class="rov" id="rov"></div>
+<div class="rcard" id="rcard" role="dialog" aria-modal="true" aria-label="Отзыв"><button class="rx" id="rx" type="button" aria-label="Закрыть">×</button><div id="rcB"></div><div class="nav2"><button type="button" id="rPrev">← Предыдущий</button><button type="button" id="rNext">Следующий →</button></div></div>
+
+<style>
+.ig{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
+.igc{background:linear-gradient(140deg,color-mix(in srgb,var(--lime) 12%,var(--card)),var(--card));border:1px solid var(--line);border-radius:30px;padding:30px;position:relative;overflow:hidden}
+.igc::after{content:"";position:absolute;inset:auto -40px -40px auto;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(198,244,50,.22),transparent 70%)}
+.igh{display:flex;align-items:center;gap:16px}
+.igh .lg{width:72px;height:72px;border-radius:50%;padding:3px;background:conic-gradient(var(--lime),#7be08e,var(--lime))}
+.igh .lg span{width:100%;height:100%;border-radius:50%;border:3px solid #161a12;background:var(--lime);color:#111;display:grid;place-items:center;font:800 11px/1 var(--disp);text-align:center}
+.igs{display:flex;gap:26px;margin:22px 0}
+.igs b{display:block;font:800 26px var(--disp)}.igs span{font-size:13px;color:var(--ink2)}
+.igb{font-size:15px;color:var(--ink2);white-space:pre-line}
+@media (max-width:860px){.ig{grid-template-columns:1fr}}
+</style>
+<section class="sec" id="insta">
+  <div class="w ig">
+    <div class="rv"><span class="kick">Instagram</span><h2>117 тысяч человек уже с нами</h2><p class="lead">Отчёты о раздаче, отзывы семей и ответы на вопросы публикуем в Instagram каждый день.</p><a class="btn btn-l" style="margin-top:24px" href="https://www.instagram.com/vay_baran/" target="_blank" rel="noopener">Подписаться</a></div>
+    <div class="igc rv d1"><div class="igh"><div class="lg"><span class="lgc" style="width:100%;height:100%;border:3px solid var(--card)"><svg><use href="#ram"/></svg></span></div><div><b style="font-size:18px">vay_baran</b><div style="color:var(--ink2);font-size:13px">Онлайн-сервис · акика · курбан · садака</div></div></div>
+      <div class="igs"><div><b>218</b><span>публикаций</span></div><div><b>117 тыс.</b><span>подписчиков</span></div></div>
+      <p class="igb">🟢 Акика по Сунне Пророка ﷺ
+🟢 50 000+ довольных семей
+🟢 Все делаем за вас
+🟢 Вы платите только за барана 🐏
+🟢 «Сунна исполнена, умма накормлена»</p></div>
+  </div>
+</section>
+
+<style>
+#faq{background:var(--bg2)}
+.faq{max-width:860px;margin:30px auto 0;display:grid;gap:12px}
+.acc{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;transition:border-color .3s}
+.acc.open{border-color:rgba(198,244,50,.45)}
+.acc .q{width:100%;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 22px;border:0;background:none;cursor:pointer;text-align:left;font-weight:800;font-size:16.5px}
+.acc .pl{flex:none;width:30px;height:30px;border-radius:50%;background:color-mix(in srgb,var(--ink) 10%,transparent);position:relative;transition:transform .45s var(--spring),background .3s}
+.acc .pl::before,.acc .pl::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:2px;background:var(--ink);transform:translate(-50%,-50%)}
+.acc .pl::after{transform:translate(-50%,-50%) rotate(90deg);transition:transform .45s var(--spring)}
+.acc.open .pl{background:var(--lime);transform:rotate(180deg)}.acc.open .pl::before,.acc.open .pl::after{background:#111}.acc.open .pl::after{transform:translate(-50%,-50%) rotate(0)}
+.acc .a{display:grid;grid-template-rows:0fr;transition:grid-template-rows .5s var(--ease)}
+.acc.open .a{grid-template-rows:1fr}
+.acc .a>div{overflow:hidden}
+.acc .a p{padding:0 22px 20px;color:var(--ink2)}
+</style>
+<section class="sec" id="faq">
+  <div class="w">
+    <div style="text-align:center"><span class="kick rv">Вопросы</span><h2 class="rv d1">Частые вопросы</h2></div>
+    <div class="faq" id="faqL"></div>
+  </div>
+</section>
+
+<style>
+.cnts{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px}
+.ci{display:flex;gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px;transition:transform .4s var(--spring),border-color .3s}
+.ci:hover{transform:translateY(-5px);border-color:rgba(198,244,50,.45)}
+.ci .ic{flex:none;width:52px;height:52px;border-radius:16px;background:color-mix(in srgb,var(--ink) 10%,transparent);display:grid;place-items:center;font-size:24px;transition:background .3s,transform .4s var(--spring)}
+.ci:hover .ic{background:var(--lime);transform:rotate(-8deg)}
+.ci b{display:block}.ci span{font-size:14px;color:var(--ink2)}
+@media (max-width:860px){.cnts{grid-template-columns:1fr}}
+</style>
+<section class="sec" id="contact">
+  <div class="w">
+    <span class="kick rv">Контакты</span>
+    <h2 class="rv d1">Остались вопросы? Пишите</h2>
+    <div class="cnts">
+      <a class="ci rv" href="https://wa.me/79289193932?text=%D0%90%D1%81%D1%81%D0%B0%D0%BB%D1%8F%D0%BC%D1%83%20%D0%B0%D0%BB%D0%B5%D0%B9%D0%BA%D1%83%D0%BC!%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%81%D0%BE%D0%B2%D0%B5%D1%80%D1%88%D0%B8%D1%82%D1%8C%20%D0%B0%D0%BA%D0%B8%D0%BA%D1%83." target="_blank" rel="noopener"><div class="ic">💬</div><div><b>WhatsApp</b><span>+7 928 919-39-32 · заказы и вопросы</span></div></a>
+      <a class="ci rv d1" href="https://www.instagram.com/vay_baran/" target="_blank" rel="noopener"><div class="ic">📸</div><div><b>Instagram</b><span>@vay_baran · отчёты каждый день</span></div></a>
+      <a class="ci rv d2" href="#order"><div class="ic">🐏</div><div><b>Заказ на сайте</b><span>сумма сразу, заявка за минуту</span></div></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<style>
+footer{border-top:1px solid var(--line);padding:40px 0 120px;font-size:14px;color:var(--ink2)}
+footer .w{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:flex-start}
+.fdocs{display:flex;flex-wrap:wrap;gap:6px 16px;margin-bottom:8px}
+.fdocs a,footer .tm{color:var(--lt);text-decoration:underline;text-underline-offset:3px}
+.dock{position:fixed;right:18px;bottom:18px;z-index:60;display:flex;flex-direction:column;gap:12px;align-items:flex-end}
+.fab{width:60px;height:60px;border-radius:50%;display:grid;place-items:center;border:0;cursor:pointer;transition:transform .4s var(--spring);position:relative}
+.fab:hover{transform:scale(1.1) rotate(-6deg)}
+.fab.wa{background:var(--wa)}
+.fab.wa::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid var(--wa);animation:ringp 2.4s infinite}
+@keyframes ringp{to{transform:scale(1.6);opacity:0}}
+.fab.hp{background:var(--lime);color:#111}
+.fab .badge-n{position:absolute;top:-3px;right:-3px;width:20px;height:20px;border-radius:50%;background:#ff6b5b;color:#fff;font-size:12px;font-weight:800;display:grid;place-items:center;transform:scale(0);transition:transform .4s var(--spring)}
+.fab.hp.ping .badge-n{transform:scale(1)}
+.nudge{position:fixed;right:90px;bottom:24px;z-index:61;width:min(300px,calc(100vw - 120px));background:var(--card);border:1px solid rgba(198,244,50,.35);border-radius:20px 20px 6px 20px;padding:16px;box-shadow:0 24px 60px -20px #000;opacity:0;transform:translateY(16px) scale(.96);pointer-events:none;transition:all .45s var(--spring)}
+.nudge.on{opacity:1;transform:none;pointer-events:auto}
+.nudge p{font-size:15px;margin-bottom:10px;padding-right:18px}
+.nudge .x{position:absolute;top:8px;right:8px;width:26px;height:26px;border-radius:50%;border:0;background:color-mix(in srgb,var(--ink) 10%,transparent);color:var(--ink);cursor:pointer}
+.qb,.qr{display:flex;flex-wrap:wrap;gap:6px}
+.qb button,.qr button{border:1px solid rgba(198,244,50,.5);background:transparent;color:var(--lt);border-radius:999px;padding:6px 12px;font-size:13px;font-weight:700;cursor:pointer;transition:background .25s,transform .3s var(--spring)}
+.qb button:hover,.qr button:hover{background:rgba(198,244,50,.12);transform:translateY(-2px)}
+.chat{position:fixed;right:18px;bottom:92px;z-index:62;width:min(390px,calc(100vw - 24px));height:min(580px,calc(100svh - 120px));display:flex;flex-direction:column;background:var(--card);border:1px solid rgba(198,244,50,.3);border-radius:24px;box-shadow:0 30px 80px -20px #000;overflow:hidden;opacity:0;transform:translateY(20px) scale(.97);transform-origin:bottom right;pointer-events:none;transition:all .45s var(--spring)}
+.chat.open{opacity:1;transform:none;pointer-events:auto}
+.ch-h{display:flex;align-items:center;gap:12px;padding:16px 18px;background:var(--lime);color:#111}
+.ch-h .avt{width:42px;height:42px;border-radius:50%;background:#111;display:grid;place-items:center}
+.ch-h b{display:block;font-size:15px}.ch-h small{font-size:12px;font-weight:600}
+.ch-x{margin-left:auto;width:34px;height:34px;border-radius:50%;border:0;background:rgba(0,0,0,.12);cursor:pointer;font-size:20px}
+.ch-b{flex:1;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:10px}
+.m{max-width:86%;padding:11px 14px;border-radius:18px;font-size:14.5px;line-height:1.5;animation:mIn .35s var(--spring)}
+@keyframes mIn{from{opacity:0;transform:translateY(8px) scale(.96)}}
+.m.bot{background:color-mix(in srgb,var(--ink) 8%,var(--card));border-bottom-left-radius:6px;align-self:flex-start}
+.m.me{background:var(--lime);color:#111;border-bottom-right-radius:6px;align-self:flex-end;font-weight:600}
+.m.typing span{display:inline-block;width:7px;height:7px;margin:0 2px;border-radius:50%;background:var(--ink2);animation:dot 1s infinite}
+.m.typing span:nth-child(2){animation-delay:.15s}.m.typing span:nth-child(3){animation-delay:.3s}
+@keyframes dot{50%{transform:translateY(-5px);opacity:.4}}
+.acts{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.acts button,.acts a{border:0;background:var(--lime);color:#111;border-radius:999px;padding:7px 12px;font-size:13px;font-weight:800;cursor:pointer}
+.acts a.wa{background:var(--wa);color:#04210d}
+.qr{padding:0 14px 10px}
+.ch-f{display:flex;gap:8px;padding:12px;border-top:1px solid var(--line)}
+.ch-f input{flex:1;background:var(--bg2);border:1.5px solid var(--line);border-radius:999px;padding:12px 16px;font-size:16px;outline:none}
+.ch-f input:focus{border-color:var(--lime)}
+.ch-f button{width:46px;height:46px;border-radius:50%;border:0;background:var(--lime);cursor:pointer;display:grid;place-items:center}
+.ck{position:fixed;left:16px;bottom:16px;z-index:65;width:min(420px,calc(100vw - 110px));background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px 18px;box-shadow:0 24px 60px -24px #000;display:flex;gap:14px;align-items:center;font-size:13.5px;color:var(--ink2);transform:translateY(140%);opacity:0;transition:transform .6s var(--spring),opacity .4s}
+.ck.on{transform:none;opacity:1}.ck .btn{padding:11px 18px;font-size:14px;flex:none}
+.docv{position:fixed;inset:0;z-index:96;background:rgba(0,0,0,.7);display:grid;place-items:center;padding:16px;opacity:0;pointer-events:none;transition:opacity .3s}
+.docv.on{opacity:1;pointer-events:auto}
+.docw{background:var(--card);border:1px solid var(--line);border-radius:24px;width:min(720px,100%);max-height:86svh;display:flex;flex-direction:column;transform:translateY(24px) scale(.97);transition:transform .45s var(--spring)}
+.docv.on .docw{transform:none}
+.doch{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 22px;border-bottom:1px solid var(--line)}
+.doch h3{font-size:20px}
+.doch button{width:38px;height:38px;border-radius:50%;border:0;background:color-mix(in srgb,var(--ink) 10%,transparent);color:var(--ink);font-size:20px;cursor:pointer;flex:none}
+#docB{padding:18px 22px 24px;overflow:auto;font-size:15px;color:var(--ink2)}
+#docB h4{color:var(--ink);font-size:15.5px;margin:14px 0 4px}
+#docB .dis{margin-top:18px;padding:12px 14px;border-radius:12px;background:color-mix(in srgb,var(--lime) 12%,var(--card));font-size:13px}
+@media (max-width:560px){.ck{flex-direction:column;align-items:stretch;width:calc(100vw - 32px);bottom:90px}.chat{right:12px;bottom:88px}}
+@media (hover:none),(pointer:coarse){.rchip{animation:none}.glow,.blob{animation:none}.hph,.pbg,.rbg{will-change:auto}}
+</style>
+<footer>
+  <div class="w">
+    <a href="#top" class="logo" aria-label="Vay Baran"><span class="lg"><svg><use href="#ram"/></svg></span><svg class="wm" role="img" aria-label="Vay Baran"><use href="#word"/></svg></a>
+    <div><div class="fdocs"><a href="#" data-doc="policy">Политика конфиденциальности</a><a href="#" data-doc="consent">Согласие на обработку данных</a><a href="#" data-doc="terms">Условия заказа</a></div>
+    Реквизиты: добавим (ИНН, ОГРН) · Информация на сайте не является публичной офертой · Фото: Unsplash<br>Сайт: <a class="tm" href="https://tamam-site.website.yandexcloud.net/" target="_blank" rel="noopener">Tamam</a></div>
+  </div>
+</footer>
+
+<div class="dock">
+  <a class="fab wa" href="https://wa.me/79289193932?text=%D0%90%D1%81%D1%81%D0%B0%D0%BB%D1%8F%D0%BC%D1%83%20%D0%B0%D0%BB%D0%B5%D0%B9%D0%BA%D1%83%D0%BC!%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%81%D0%BE%D0%B2%D0%B5%D1%80%D1%88%D0%B8%D1%82%D1%8C%20%D0%B0%D0%BA%D0%B8%D0%BA%D1%83." target="_blank" rel="noopener" aria-label="WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 13.9c-.2.6-1.3 1.2-1.8 1.2s-1 .3-3.4-.7a11.7 11.7 0 0 1-4.6-4.1c-.4-.6-1-1.7-1-2.8s.6-1.7.9-2c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 1.9c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l1.8.9c.3.1.5.2.5.3.1.2.1.8-.1 1.4z"/></svg></a>
+  <button class="fab hp" id="hpBtn" type="button" aria-label="Помощник" aria-expanded="false"><span class="badge-n">1</span><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M8.5 11h.01M12 11h.01M15.5 11h.01"/></svg></button>
+</div>
+<div class="nudge" id="nudge" role="status"><button class="x" id="nx" aria-label="Закрыть">×</button><p>Ассаляму алейкум! 🐏 Я помощник сайта Vay Baran. Подсказать про акику, курбан или садаку?</p><div class="qb" id="nqb"><button type="button">Что такое акика?</button><button type="button">Сколько стоит</button><button type="button">Как заказать</button></div></div>
+<div class="chat" id="chat" role="dialog" aria-label="Помощник сайта"><div class="ch-h"><div class="avt"><svg style="width:28px;height:25px;color:var(--lime)"><use href="#ram"/></svg></div><div><b>Помощник Vay Baran</b><small>Отвечает сразу</small></div><button class="ch-x" id="chX" aria-label="Закрыть">×</button></div><div class="ch-b" id="chB"></div><div class="qr" id="qr"></div><form class="ch-f" id="chF"><input id="chI" maxlength="200" placeholder="Напишите вопрос" autocomplete="off" aria-label="Вопрос"><button aria-label="Отправить"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4z"/></svg></button></form></div>
+<div class="ck" id="ck" role="region" aria-label="Cookie"><span>Мы используем cookie, чтобы сайт работал корректно. Подробнее в <a href="#" class="link" data-doc="policy">политике конфиденциальности</a>.</span><button type="button" class="btn btn-l" id="ckOk">Принять</button></div>
+<div class="docv" id="doc" role="dialog" aria-modal="true" aria-labelledby="docH"><div class="docw"><div class="doch"><h3 id="docH">Документ</h3><button type="button" id="docX" aria-label="Закрыть">×</button></div><div id="docB"></div></div></div>
+
+<script>
+(function(){
+"use strict";
+var D=document,$=function(s){return D.querySelector(s)},$$=function(s){return [].slice.call(D.querySelectorAll(s))};
+function safe(f){try{f()}catch(e){if(window.console)console.warn(e)}}
+var RM=matchMedia('(prefers-reduced-motion: reduce)').matches,TOUCH=matchMedia('(hover:none),(pointer:coarse)').matches;
+var WAN='79289193932',WAL='https://wa.me/'+WAN;function wa(t){return WAL+'?text='+encodeURIComponent(t)}
+var PRICE=15000; /* пример цены за барана, заменим на вашу */
+function rub(n){return Math.round(n).toLocaleString('ru-RU').replace(/[\u00a0\u202f,]/g,' ')+' ₽'}
+function pl(n,f){n=Math.abs(n)%100;var a=n%10;if(n>10&&n<20)return f[2];if(a>1&&a<5)return f[1];if(a===1)return f[0];return f[2]}
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+
+/* появление */
+var io=null;
+safe(function(){
+  io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12}):null;
+  window.__rv=function(){$$('.rv:not(.in)').forEach(function(el){io?io.observe(el):el.classList.add('in')})};window.__rv();
+  setTimeout(function(){$$('.rv').forEach(function(el){if(el.getBoundingClientRect().top<innerHeight)el.classList.add('in')})},1200);
+});
+/* шапка */
+safe(function(){var h=$('#hdr'),b=$('#burger');addEventListener('scroll',function(){h.classList.toggle('sc',scrollY>10)},{passive:true});
+  b.addEventListener('click',function(){var o=h.classList.toggle('open');b.setAttribute('aria-expanded',o)});
+  $$('.mnav a').forEach(function(a){a.addEventListener('click',function(){h.classList.remove('open');b.setAttribute('aria-expanded',false)})})});
+/* тема */
+safe(function(){var b=$('#thm'),h=D.documentElement;function ic(){var l=h.dataset.theme==='light';b.textContent=l?'🌙':'☀️';b.setAttribute('aria-label',l?'Включить тёмную тему':'Включить светлую тему');$('#mthmT').textContent=l?'светлая':'тёмная'}ic();
+  function tg(){h.dataset.theme=h.dataset.theme==='light'?'dark':'light';try{localStorage.setItem('vb-theme',h.dataset.theme)}catch(e){}ic()}b.addEventListener('click',tg);$('#mthm').addEventListener('click',tg)});
+/* бегущая строка */
+safe(function(){var t='АКИКА <i>●</i> КУРБАН <i>●</i> САДАКА <i>●</i> СУННА ИСПОЛНЕНА, УММА НАКОРМЛЕНА <i>●</i> ВЫ ПЛАТИТЕ ТОЛЬКО ЗА БАРАНА <i>●</i> ';$('#tick').innerHTML=t+t+t+t});
+/* счётчики */
+safe(function(){if(RM)return;$$('[data-count]').forEach(function(el){var to=+el.dataset.count,suf=el.dataset.suf||'';var ob=new IntersectionObserver(function(es){if(!es[0].isIntersecting)return;ob.disconnect();var t0=null;function st(ts){if(!t0)t0=ts;var k=Math.min(1,(ts-t0)/1400),v=Math.round(to*(1-Math.pow(1-k,3)));el.textContent=v.toLocaleString('ru-RU').replace(/[\u00a0\u202f,]/g,' ')+suf;if(k<1)requestAnimationFrame(st)}requestAnimationFrame(st)});ob.observe(el)})});
+/* параллакс фото (только компьютер) */
+safe(function(){if(RM||TOUCH)return;var hp=$('#hph'),L=[[$('#pbg'),.18],[$('#rbg'),.12]],tk=false;
+  function ap(){var y=scrollY;hp.style.transform='translate3d(0,'+(y*.28)+'px,0) scale(1.04)';
+    L.forEach(function(x){var r=x[0].parentNode.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;var c=(r.top+r.height/2-innerHeight/2);x[0].style.transform='translate3d(0,'+(-c*x[1])+'px,0)'});tk=false}
+  addEventListener('scroll',function(){if(!tk){tk=true;requestAnimationFrame(ap)}},{passive:true});ap()});
+
+/* истории */
+safe(function(){
+  var ST=[
+   {t:'Акика',e:'👶',bg:'https://images.unsplash.com/photo-1611968712322-0c6f98958d81?w=700&q=60&auto=format',s:[['👶','Что такое акика','Жертвоприношение в благодарность Аллаху за рождение ребёнка. Желательная Сунна Пророка ﷺ.'],['🐏','Сколько баранов','За мальчика два барана, за девочку один. Совершают на седьмой день после рождения.'],['🤲','Мы всё сделаем','Вы называете имя ребёнка, мы проводим обряд и раздаём мясо нуждающимся.']]},
+   {t:'Курбан',e:'🕋',bg:'https://images.unsplash.com/photo-1570219200417-705946338e9b?w=700&q=60&auto=format',s:[['🕋','Курбан-байрам','Жертвоприношение в дни праздника. Заявки лучше оставить заранее.'],['📝','Укажите имя','От чьего имени совершается курбан, столько баранов, сколько нужно.'],['🍲','Раздача','Мясо получают нуждающиеся, вы получаете отчёт.']]},
+   {t:'Садака',e:'🤲',bg:'https://images.unsplash.com/photo-1554755209-85e44182e019?w=700&q=60&auto=format',s:[['🤲','Садака бараном','Можно совершить в любой день: за здоровье, за благополучие, за умерших родных.'],['🍲','Умма накормлена','Мясо раздаём нуждающимся семьям.']]},
+   {t:'Раздача',e:'🍲',bg:'https://images.unsplash.com/photo-1570219200417-705946338e9b?w=700&q=60&auto=format',s:[['🍲','Куда идёт мясо','Раздаём нуждающимся: так Сунна исполнена, а умма накормлена.'],['📸','Видеоотчёт','Снимаем всё: от выбора барана до передачи мяса. Видео и сертификат присылаем вам в личные сообщения.']]},
+   {t:'Как заказать',e:'📝',bg:'https://images.unsplash.com/photo-1554755209-85e44182e019?w=700&q=60&auto=format',s:[['1️⃣','Выберите обряд','Акика, курбан или садака, и количество баранов.'],['2️⃣','Оплатите барана','Только барана, подберём под ваш бюджет. Остальное бесплатно.'],['3️⃣','Видео и сертификат','Проводим всё по Сунне, присылаем полный видеоотчёт и сертификат.']]},
+   {t:'Отзывы',e:'⭐',bg:'https://images.unsplash.com/photo-1611968712322-0c6f98958d81?w=700&q=60&auto=format',s:[['⭐','50 000+ семей','Столько семей уже доверили нам свой обряд. Многие обращаются снова, даже живя далеко от республики.']]}
+  ];
+  $('#sts').innerHTML=ST.map(function(s,i){return '<button type="button" class="st" data-i="'+i+'"><span class="rg"><span class="in2">'+s.e+'</span></span><span>'+s.t+'</span></button>'}).join('');
+  var sv=$('#sv'),cur=0,sl=0,tm=null,DUR=5200;
+  function show(){var s=ST[cur],x=s.s[sl];$('#svb').style.backgroundImage='url("'+s.bg+'")';
+    $('#bars').innerHTML=s.s.map(function(_,j){return '<i><b style="width:'+(j<sl?100:0)+'%"></b></i>'}).join('');
+    $('#svt').innerHTML='<div class="em">'+x[0]+'</div><h3>'+x[1]+'</h3><p>'+x[2]+'</p>'+(sl===s.s.length-1?'<a class="btn btn-l" href="#order" id="svGo">Оформить заказ</a>':'');
+    var go=$('#svGo');if(go)go.onclick=function(){close()};
+    var b=$('#bars').children[sl].firstChild;clearTimeout(tm);
+    if(!RM){b.style.transition='none';b.style.width='0';void b.offsetWidth;b.style.transition='width '+DUR+'ms linear';b.style.width='100%'}else b.style.width='100%';
+    tm=setTimeout(next,DUR)}
+  function next(){var s=ST[cur];if(sl<s.s.length-1){sl++;show()}else{$$('.st')[cur].classList.add('seen');if(cur<ST.length-1){cur++;sl=0;show()}else close()}}
+  function prev(){if(sl>0){sl--;show()}else if(cur>0){cur--;sl=0;show()}else show()}
+  function open(i){cur=i;sl=0;sv.classList.add('on');show();$('#svx').focus({preventScroll:true})}
+  function close(){clearTimeout(tm);sv.classList.remove('on');$$('.st')[cur].classList.add('seen')}
+  $('#sts').addEventListener('click',function(e){var b=e.target.closest('.st');if(b)open(+b.dataset.i)});
+  $('#tapr').onclick=next;$('#tapl').onclick=prev;$('#svx').onclick=close;
+  sv.addEventListener('click',function(e){if(e.target===sv)close()});
+  addEventListener('keydown',function(e){if(!sv.classList.contains('on'))return;if(e.key==='Escape')close();if(e.key==='ArrowRight')next();if(e.key==='ArrowLeft')prev()});
+});
+
+/* конструктор заказа */
+var S={t:'akika',sex:'m',q:1};
+var TY={akika:['👶','Акика','Благодарность за рождение ребёнка'],kurban:['🕋','Курбан','Жертвоприношение в дни праздника'],sadaka:['🤲','Садака','Бараном, в любой день']};
+function calc(){
+  var n=S.t==='akika'?(S.sex==='m'?2:1):S.q;
+  $('#bAkika').hidden=S.t!=='akika';$('#bQty').hidden=S.t==='akika';
+  $('#whoL').textContent=S.t==='kurban'?'От чьего имени курбан':'Намерение или от чьего имени';
+  $('#sT').textContent=S.t==='akika'?('Акика за '+(S.sex==='m'?'мальчика':'девочку')):TY[S.t][1];
+  $('#sS').textContent=n+' '+pl(n,['баран','барана','баранов']);
+  var t=$('#sTot');t.textContent=rub(n*PRICE);t.classList.remove('flash');void t.offsetWidth;t.classList.add('flash');
+  $('#qty').textContent=S.q;
+  return n;
+}
+safe(function(){
+  $('#types').innerHTML=Object.keys(TY).map(function(k){return '<button type="button" class="ty" data-t="'+k+'" aria-pressed="'+(k===S.t)+'"><span class="ic">'+TY[k][0]+'</span><h3>'+TY[k][1]+'</h3><p>'+TY[k][2]+'</p></button>'}).join('');
+  $$('.ty').forEach(function(b){b.onclick=function(){S.t=b.dataset.t;$$('.ty').forEach(function(x){x.setAttribute('aria-pressed',x===b)});calc()}});
+  $$('#sex .chip').forEach(function(b){b.onclick=function(){S.sex=b.dataset.s;$$('#sex .chip').forEach(function(x){x.setAttribute('aria-pressed',x===b)});calc()}});
+  $$('[data-q]').forEach(function(b){b.onclick=function(){S.q=Math.max(1,Math.min(20,S.q+(+b.dataset.q)));var o=$('#qty');o.classList.remove('bump');void o.offsetWidth;o.classList.add('bump');calc()}});
+  calc();
+  /* телефон +7 / +994 */
+  var cc='7',ph=$('#ph'),nm=$('#nm');
+  var MAX={'7':10,'994':9};
+  function fmt(d){if(cc==='7'){var s='';if(d.length)s='('+d.slice(0,3);if(d.length>=3)s+=') '+d.slice(3,6);if(d.length>=6)s+='-'+d.slice(6,8);if(d.length>=8)s+='-'+d.slice(8,10);return s}
+    var s2='';if(d.length)s2='('+d.slice(0,2);if(d.length>=2)s2+=') '+d.slice(2,5);if(d.length>=5)s2+='-'+d.slice(5,7);if(d.length>=7)s2+='-'+d.slice(7,9);return s2}
+  function digits(){var d=ph.value.replace(/\D/g,'');return d.slice(0,MAX[cc])}
+  $$('#cc button').forEach(function(b){b.onclick=function(){cc=b.dataset.c;$$('#cc button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});ph.value=fmt(digits());ph.focus()}});
+  ph.addEventListener('input',function(){ph.value=fmt(digits());$('#fP').classList.remove('bad');$('#phErr').classList.remove('on')});
+  ph.addEventListener('keydown',function(e){if(e.key.length===1&&!/[0-9]/.test(e.key)&&!e.ctrlKey&&!e.metaKey)e.preventDefault()});
+  function nameOnly(el){el.addEventListener('input',function(){var v=el.value.replace(/[^A-Za-zА-Яа-яЁёƏəĞğİıŞşÇçÖöÜü\s\-]/g,'').replace(/\s{2,}/g,' ');if(v)v=v.charAt(0).toUpperCase()+v.slice(1);el.value=v})}
+  nameOnly(nm);nameOnly($('#kid'));
+  nm.addEventListener('input',function(){$('#fN').classList.remove('bad');$('#nmErr').classList.remove('on')});
+  $('#agree').addEventListener('change',function(){$('#fA').classList.remove('bad');$('#agErr').classList.remove('on')});
+  $('#form').addEventListener('submit',function(e){e.preventDefault();var ok=true;
+    if(nm.value.trim().length<2){$('#fN').classList.remove('bad');void nm.offsetWidth;$('#fN').classList.add('bad');$('#nmErr').classList.add('on');ok=false}
+    var d=digits(),er=$('#phErr');
+    if(d.length<MAX[cc]){er.textContent='Введите номер полностью: '+MAX[cc]+' цифр после +'+cc;$('#fP').classList.remove('bad');void ph.offsetWidth;$('#fP').classList.add('bad');er.classList.add('on');ok=false}
+    if(!$('#agree').checked){$('#fA').classList.remove('bad');void $('#fA').offsetWidth;$('#fA').classList.add('bad');$('#agErr').classList.add('on');ok=false}
+    if(!ok){$('#fN').scrollIntoView({behavior:RM?'auto':'smooth',block:'center'});return}
+    var n=calc(),t='Ассаляму алейкум! Заявка с сайта\nОбряд: '+$('#sT').textContent+'\nБаранов: '+n+(S.t==='akika'&&$('#kid').value.trim()?'\nИмя ребёнка: '+$('#kid').value.trim():'')+(S.t!=='akika'&&$('#who').value.trim()?'\nОт чьего имени: '+$('#who').value.trim():'')+'\nИмя: '+nm.value.trim()+'\nТелефон: +'+cc+' '+ph.value;
+    $('#ok').classList.add('on');setTimeout(function(){location.href=wa(t)},700);
+  });
+});
+
+/* седьмой день */
+safe(function(){
+  var M=['января','февраля','марта','апреля','мая','июня','июля','августа','сентября','октября','ноября','декабря'];
+  $('#days').innerHTML=[1,2,3,4,5,6,7].map(function(i){return '<i>'+i+'</i>'}).join('');
+  var bd=$('#bd'),t=new Date();bd.max=t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0');
+  bd.addEventListener('change',function(){if(!bd.value)return;var p=bd.value.split('-'),b=new Date(+p[0],+p[1]-1,+p[2]),d=new Date(b);d.setDate(d.getDate()+6);
+    var now=new Date();now.setHours(0,0,0,0);var left=Math.round((d-now)/864e5),el=$('#d7');
+    el.textContent=d.getDate()+' '+M[d.getMonth()];el.classList.remove('flash');void el.offsetWidth;el.classList.add('flash');
+    var passed=Math.min(7,Math.max(0,Math.round((now-b)/864e5)+1));
+    $$('#days i').forEach(function(x,i){setTimeout(function(){x.classList.toggle('on',i<passed)},i*90)});
+    $('#d7t').textContent=left>0?'Осталось '+left+' '+pl(left,['день','дня','дней'])+'. Оформите заранее, и мы всё сделаем вовремя.':left===0?'Седьмой день сегодня! Напишите нам, успеем.':'Седьмой день уже прошёл, но акику можно совершить и позже. Напишите, подскажем.'});
+});
+
+/* шаги */
+safe(function(){var tl=$('#tl');if('IntersectionObserver' in window){var o=new IntersectionObserver(function(es){if(es[0].isIntersecting){tl.classList.add('in');o.disconnect()}},{threshold:.4});o.observe(tl)}else tl.classList.add('in')});
+
+/* отзывы: облако, нажал и приближается */
+var RV=[
+ ['karib2095','комментарий в Instagram','Акика для сына','Ас-саляму аляйкум ва рахмату-Ллахи ва баракяту. Давно подписан на ребят, решил обратиться именно к ним. Буквально вчера написал им по поводу акики для сына, и уже сегодня они всё организовали и решили это дело. Отправляли практически каждый шаг в видео формате. Ребята большие молодцы. ДжазакаЛлаху хайран. Пусть Всевышний примет ваш труд.'],
+ ['za_rema6904','комментарий в Instagram','Обращались раз шесть','Вы большие молодцы, мы ваши клиенты, раз пять или шесть обращались к вам, живя за пределами своей республики, и очень, очень довольны вами, и очень всё аккуратно делали.'],
+ ['khamis_a.k.y','комментарий в Instagram','Подобрали под бюджет','Ассаламу алейкум, спасибо большое, одному ребёнку совершили акику. Ин ша Аллах в следующем месяце второму ребёнку хочу резать. Написала в вацап, всё сами сделали и раздали, показали барашку на сумму, которую я смогла оплатить, остальное сами сделали и видео скинули. Да будет доволен Всевышний Аллах этими парнями.'],
+ ['lejla67091','комментарий в Instagram','Не разбрасывается словами','Сулумбек, золотой души человек ❤️ всем помогает, кому тяжело. Да воздаст ему Аллах! 🤲 Единственный парень, который не разбрасывается словами.'],
+ ['adam__evlloev','комментарий в Instagram','Честный человек','Я знаю этого пацана, очень честный человек, красавчик.'],
+ ['marat_abdurakhmanov','комментарий в Instagram','Удобный сервис','Очень удобный сервис для ленивых как я.'],
+ ['ramilya__76','комментарий в Instagram','Удобно для мам','Я одинокая мама сына, это очень удобно для одиноких, то, что вы делаете.'],
+ ['eset1086','комментарий в Instagram','Хорошо, что вы есть','Маша Аллах, хорошо что вы есть в нашей республике.'],
+ ['indira__cakes__','комментарий в Instagram','Думаете о нуждающихся','Да воздаст Всевышний всем благом, кто думает о нуждающихся. И вам тоже спасибо.'],
+ ['khalimat5399','комментарий в Instagram','Так держать','Умница, сынок, так держать, Аллах вам в помощь 🤲'],
+ ['malina58406','комментарий в Instagram','Аллах доволен','Пусть Аллах будет вами доволен.'],
+ ['sheikhov.absolute.bjj05','комментарий в Instagram','Ма ша Аллах','Ма ша Аллах 💪'],
+ ['_____fariza________','комментарий в Instagram','Молодцы ребята','Дал маьлях долд 🤲, молодцы ребята'],
+ ['pugovka.detki.95','комментарий в Instagram','Воздаст благом','Пусть Всевышний примет ваше добро и воздаст благом 🤲'],
+ ['_hasiev600','комментарий в Instagram','Воздаст благом','Пусть Всевышний воздаст благом 🤲'],
+ ['marishkaaa_555','комментарий в Instagram','Пусть примет','Пусть Всевышний примет 🤲'],
+ ['khava_khamkhoyeva','комментарий в Instagram','Наградит нас всех','Пусть Аллах наградит нас всех'],
+ ['sh.djannat.a','комментарий в Instagram','Благие дела','Ма шаа Аллах, пусть Аллах примет все благие дела 🤲'],
+ ['marina.alibeqova','комментарий в Instagram','Прекрасный человек','МаШаАллах 🤲 Какой прекрасный человек. Пусть Всевышний примет 🤲'],
+ ['i_s_s_a_33_13','комментарий в Instagram','Приумножит','Ма ша Аллах, пусть Аллах приумножит 🔥🔥'],
+ ['shamil97048','комментарий в Instagram','Воздаст вдвойне','Пусть Всевышний Аллах воздаст тебе вдвойне, брат мой ❤️'],
+ ['rizvan_shakhgereev_','комментарий в Instagram','Аллахумма барик','Аллох1умма барик'],
+ ['faridabinaliyeva','комментарий в Instagram','👍🤲','👍🤲',1],
+ ['professional.006','комментарий в Instagram','🔥🔥🔥','🔥🔥🔥🔥🔥',1],
+ ['penguin.2610336','комментарий в Instagram','🔥','🔥',1],
+ ['zkodzoeva_7213','комментарий в Instagram','👏👏👏','👏👏👏👏👏👏👏',1],
+ ['berkat_avto','комментарий в Instagram','🔥🔥🔥','🔥🔥🔥',1],
+ ['mohmmad.chaniev','комментарий в Instagram','👏👏','👏👏',1],
+ ['fati000666','комментарий в Instagram','🔥👏','🔥🔥🔥👏👏👏',1],
+ ['coffeemayda','комментарий в Instagram','🔥🔥🔥','🔥🔥🔥',1],
+ ['bekow_ismail','комментарий в Instagram','🔥🔥','🔥🔥',1],
+ ['ruslan492535','комментарий в Instagram','👏🔥','👏👏👏🔥🔥🔥',1],
+ ['shamilsgh','комментарий в Instagram','👏👏👏','👏👏👏',1],
+ ['makhach0007','комментарий в Instagram','🔥🔥','🔥🔥',1],
+ ['ozdoev____6666','комментарий в Instagram','🔥🔥🔥','🔥🔥🔥',1],
+ ['zkodzoeva_7213 ','комментарий в Instagram','🤲🤲','🤲🤲🤲🤲🤲',1]
+];
+safe(function(){
+  var COL=['#c6f432','#7be08e','#e8d36a','#f2a65a','#9fd8f0','#d7b8ff'];
+  function ini(n){var p=n.trim().split(/\s+/);return ((p[0]||'?')[0]+((p[1]||'')[0]||'')).toUpperCase()}
+  if(!RV.length){$('#rcloud').innerHTML='<div class="rempty">Здесь будут настоящие отзывы ваших подписчиков из комментариев и актуальных. Подставим их, когда вы одобрите демо.</div>';return}
+  $('#rsrc').textContent='Отзывы взяты из комментариев под вашими роликами в Instagram @vay_baran';
+  $('#rcloud').innerHTML=RV.map(function(r,i){return '<button type="button" class="rchip rv'+(r[4]?' em':(r[3].length>140?' big':''))+'" data-i="'+i+'" style="--t:'+(6+(i%5))+'s;--dl:-'+(i*.6)+'s"><span class="av" style="background:'+COL[i%COL.length]+'">'+esc(ini(r[0].replace(/[^a-zA-Zа-яА-Я]/g,' ')))+'</span><span><span class="rn">'+(r[4]?esc(r[3]):esc(r[0]))+'</span>'+(r[4]?'':'<span class="rt2">'+esc(r[2])+'</span>')+'</span></button>'}).join('');
+  window.__rv();
+  safe(function(){var Q=RV.filter(function(r){return !r[4]}).map(function(r){var ps=r[3].replace(/[🤲❤️💪🔥👍]/g,'').split(/[.!]/).map(function(x){return x.trim()}).filter(function(x){return x.length>12&&!/^(а?с+ ?-?с?ал|ассалам)/i.test(x)});var t=ps[0]||r[3];if(t.length>70)t=t.slice(0,68).replace(/\s\S*$/,'')+'…';return '<span><b>@'+esc(r[0].trim())+'</b>'+esc(t)+'</span>'});
+    function fill(id,a){var h=a.join('');$(id).innerHTML=h+h}var n=Math.ceil(Q.length/3);fill('#q1',Q.slice(0,n));fill('#q2',Q.slice(n,2*n));fill('#q3',Q.slice(2*n))});
+  function rnd(seed){return function(){seed=(seed*16807)%2147483647;return (seed-1)/2147483646}}
+  function layout(){var box=$('#rcloud'),ch=$$('#rcloud .rchip');
+    if(innerWidth<400){box.classList.remove('scat');box.style.height='';ch.forEach(function(c){c.style.left=c.style.top=''});return}
+    box.classList.add('scat');var r=rnd(20251209),W=box.clientWidth;
+    ch.forEach(function(c){c.classList.remove('s1','s3','s4');var k=r();if(c.classList.contains('em'))c.classList.add(k<.5?'s1':'s3');else if(c.classList.contains('big'))c.classList.add('s4');else if(k<.3)c.classList.add('s1');else if(k>.75)c.classList.add('s3');
+      c.style.setProperty('--rot',((r()-.5)*8).toFixed(1)+'deg');c.style.setProperty('--ax',((r()-.5)*18).toFixed(0)+'px');c.style.setProperty('--ay',(-5-r()*10).toFixed(0)+'px')});
+    var sz=ch.map(function(c){return [c.offsetWidth,c.offsetHeight]}),area=sz.reduce(function(a,b){return a+(b[0]+28)*(b[1]+28)},0);
+    var H=Math.max(320,Math.round(area/W*1.75)),placed=[],tries=0;
+    function fits(x,y,w,h){for(var j=0;j<placed.length;j++){var q=placed[j];if(x<q[0]+q[2]+20&&x+w+20>q[0]&&y<q[1]+q[3]+18&&y+h+18>q[1])return false}return true}
+    for(var i=0;i<ch.length;i++){var w=sz[i][0],h=sz[i][1],ok=false;
+      for(var t=0;t<400&&!ok;t++){var x=12+r()*Math.max(1,W-w-24),y=10+r()*Math.max(1,H-h-20);if(fits(x,y,w,h)){placed.push([x,y,w,h]);ok=true}}
+      if(!ok){H+=60;placed=[];i=-1;if(++tries>12)break}}
+    placed.forEach(function(q,i){ch[i].style.left=q[0].toFixed(0)+'px';ch[i].style.top=q[1].toFixed(0)+'px'});box.style.height=H+'px'}
+  layout();var lt=null;addEventListener('resize',function(){clearTimeout(lt);lt=setTimeout(layout,150)});
+  if(D.fonts&&D.fonts.ready)D.fonts.ready.then(layout);
+  var card=$('#rcard'),ov=$('#rov'),curI=-1,busy=false;
+  function fill(i){var r=RV[i];$('#rcB').innerHTML='<div class="qm">“</div><p>'+esc(r[3])+'</p><div class="who"><span class="av" style="background:'+COL[i%COL.length]+'">'+esc(ini(r[0]))+'</span><div><b>'+esc(r[0])+'</b><small>'+esc(r[1])+'</small></div></div>'}
+  function chip(i){return $('.rchip[data-i="'+i+'"]')}
+  function fromChip(i){var c=chip(i).getBoundingClientRect(),w=card.offsetWidth,h=card.offsetHeight;return 'translate('+c.left+'px,'+c.top+'px) scale('+(c.width/w)+','+(c.height/h)+')'}
+  function center(){var w=card.offsetWidth,h=card.offsetHeight;return 'translate('+((innerWidth-w)/2)+'px,'+((innerHeight-h)/2)+'px) scale(1)'}
+  function open(i){if(busy)return;if(curI>-1&&curI!==i){close(function(){open(i)});return}
+    curI=i;fill(i);card.style.transition='none';card.classList.add('on');card.style.opacity='0';card.style.transform=fromChip(i);void card.offsetWidth;
+    chip(i).classList.add('act');ov.classList.add('on');busy=true;
+    card.style.transition=RM?'none':'transform .55s cubic-bezier(.2,.9,.25,1.12),opacity .25s';card.style.opacity='1';card.style.transform=center();
+    setTimeout(function(){busy=false;$('#rx').focus({preventScroll:true})},RM?0:560)}
+  function close(cb){if(curI<0)return;var i=curI;busy=true;card.style.transition=RM?'none':'transform .4s cubic-bezier(.4,0,.2,1),opacity .4s';card.style.transform=fromChip(i);card.style.opacity='0';if(!cb)ov.classList.remove('on');
+    setTimeout(function(){card.classList.remove('on');chip(i).classList.remove('act');curI=-1;busy=false;if(cb)cb();else chip(i).focus({preventScroll:true})},RM?0:400)}
+  $('#rcloud').addEventListener('click',function(e){var b=e.target.closest('.rchip');if(b)open(+b.dataset.i)});
+  ov.addEventListener('click',function(){close()});$('#rx').addEventListener('click',function(){close()});
+  $('#rNext').addEventListener('click',function(){var n=(curI+1)%RV.length;close(function(){open(n)})});
+  $('#rPrev').addEventListener('click',function(){var n=(curI-1+RV.length)%RV.length;close(function(){open(n)})});
+  addEventListener('keydown',function(e){if(e.key==='Escape'&&curI>-1)close()});
+  addEventListener('resize',function(){if(curI>-1&&!busy){card.style.transition='none';card.style.transform=center()}});
+});
+
+/* вопросы */
+safe(function(){
+  var F=[['Что такое акика?','Акика: жертвоприношение в благодарность Аллаху за рождение ребёнка, желательная Сунна Пророка ﷺ. Её совершают на седьмой день после рождения.'],
+   ['Сколько баранов нужно на акику?','По Сунне за мальчика два барана, за девочку один.'],
+   ['Что если седьмой день уже прошёл?','Акику можно совершить и позже. Напишите нам, подскажем.'],
+   ['Что значит «платите только за барана»?','Разделка, раздача мяса, сертификат и видеоотчёт для вас бесплатны, вы оплачиваете только барана.'],
+   ['Куда идёт мясо?','Раздаём нуждающимся. Отчёты о раздаче публикуем в Instagram.'],
+   ['Как я узнаю, что всё сделано?','Снимаем полный видеоотчёт: от выбора барана до передачи мяса. Видео и сертификат присылаем вам в личные сообщения.'],['Что если бюджет небольшой?','Напишите, сколько можете потратить: подберём барана на эту сумму, а всё остальное сделаем бесплатно.'],['Можно совершить садаку за умерших родных?','Садаку можно совершить за умерших родных. По вопросам фикха лучше уточнить у имама, а по процессу ответим в WhatsApp.'],
+   ['Можно заказать из другого города или страны?','Да, сервис онлайн: заказ и оплата удалённо, всё делаем за вас.'],
+   ['Как оплатить?','Способы оплаты подскажет менеджер в WhatsApp при оформлении: +7 928 919-39-32.']];
+  $('#faqL').innerHTML=F.map(function(f,i){return '<div class="acc rv"><button type="button" class="q" aria-expanded="false" aria-controls="a'+i+'">'+f[0]+'<span class="pl" aria-hidden="true"></span></button><div class="a" id="a'+i+'"><div><p>'+f[1]+'</p></div></div></div>'}).join('');
+  $$('.acc .q').forEach(function(b){b.addEventListener('click',function(){var q=b.parentNode,o=!q.classList.contains('open');$$('.acc.open').forEach(function(x){if(x!==q){x.classList.remove('open');x.querySelector('.q').setAttribute('aria-expanded',false)}});q.classList.toggle('open',o);b.setAttribute('aria-expanded',o)})});
+  window.__rv();
+});
+
+/* документы и cookie */
+safe(function(){
+  var DIS='<p class="dis">Шаблон подготовлен на основе публичных требований законодательства РФ. Перед использованием рекомендуется проверка юристом.</p>';
+  var OP='онлайн-сервис Vay Baran (наименование, ИНН и ОГРН добавим после согласования)';
+  var DOCS={policy:['Политика конфиденциальности','<p>Редакция от «__» ______ 20__ г.</p><h4>1. Общие положения</h4><p>Политика составлена по Федеральному закону № 152-ФЗ «О персональных данных» и действует для данных, которые оператор получает через этот сайт. Оператор: '+OP+'.</p><h4>2. Какие данные</h4><p>Имя, телефон, имя ребёнка или иное имя для обряда, которые вы указываете в форме; технические данные: cookie, сведения о браузере.</p><h4>3. Зачем</h4><p>Чтобы принять и выполнить заказ, связаться с вами и прислать отчёт.</p><h4>4. Основание</h4><p>Ваше согласие, которое вы даёте отдельно, отмечая галочку у формы.</p><h4>5. Как обрабатываем</h4><p>Сбор, запись, хранение, уточнение, использование, удаление. Заявку вы отправляете сами через WhatsApp: данные передаются через этот сервис по его правилам. Базы с данными граждан РФ хранятся на территории РФ.</p><h4>6. Сроки</h4><p>До выполнения заказа или до отзыва согласия, затем данные удаляются в течение 30 дней, если закон не требует иного.</p><h4>7. Ваши права</h4><p>Вы можете узнать, уточнить или удалить свои данные и отозвать согласие, написав нам в WhatsApp.</p><h4>8. Cookie</h4><p>Сайт использует cookie и хранилище браузера для корректной работы. Отключить можно в настройках браузера.</p>'],
+   consent:['Согласие на обработку персональных данных','<p>Отмечая галочку и отправляя заявку, я свободно, своей волей и в своём интересе даю согласие оператору: '+OP+' на обработку моих персональных данных.</p><h4>Какие данные</h4><p>Имя, номер телефона, имена, которые я указываю для обряда.</p><h4>Цели</h4><p>Приём и выполнение заказа, обратная связь, отправка отчёта.</p><h4>Действия</h4><p>Сбор, запись, хранение, уточнение, использование, удаление, с использованием средств автоматизации и без них.</p><h4>Срок и отзыв</h4><p>До достижения целей или до отзыва. Отозвать согласие можно сообщением в WhatsApp.</p>'],
+   terms:['Условия заказа','<h4>1. Заявка</h4><p>Заявка на сайте ни к чему вас не обязывает: менеджер свяжется, подтвердит заказ и сумму.</p><h4>2. Цены</h4><p>Цены на сайте указаны для примера и не являются публичной офертой (ст. 437 ГК РФ). Итоговую стоимость сообщает менеджер.</p><h4>3. Выполнение</h4><p>Обряд проводится после подтверждения и оплаты. Отчёт о проведении присылаем вам.</p>']};
+  var dv=$('#doc');function show(k){var d=DOCS[k];$('#docH').textContent=d[0];$('#docB').innerHTML=d[1]+DIS;dv.classList.add('on');$('#docB').scrollTop=0;$('#docX').focus({preventScroll:true})}
+  D.addEventListener('click',function(e){var a=e.target.closest('[data-doc]');if(a){e.preventDefault();show(a.dataset.doc)}});
+  $('#docX').onclick=function(){dv.classList.remove('on')};dv.addEventListener('click',function(e){if(e.target===dv)dv.classList.remove('on')});
+  addEventListener('keydown',function(e){if(e.key==='Escape')dv.classList.remove('on')});
+  var ck=$('#ck'),seen=null;try{seen=localStorage.getItem('vb-ck')}catch(e){}
+  window.__ck=function(){if(!seen&&!ck.dataset.done)ck.classList.add('on')};
+  if(!seen)setTimeout(window.__ck,TOUCH?15000:1400);
+  $('#ckOk').onclick=function(){ck.dataset.done='1';ck.classList.remove('on');try{localStorage.setItem('vb-ck','1')}catch(e){}};
+});
+
+/* помощник сайта */
+safe(function(){
+  var chat=$('#chat'),hb=$('#hpBtn'),body=$('#chB'),inp=$('#chI'),qr=$('#qr'),nudge=$('#nudge'),greeted=false;
+  function sess(k,v){try{if(v===undefined)return sessionStorage.getItem(k);sessionStorage.setItem(k,v)}catch(e){return null}}
+  function norm(s){return s.toLowerCase().replace(/ё/g,'е').replace(/[^a-zа-я0-9 ]/g,' ').replace(/\s+/g,' ').trim()}
+  var DEF=['Что такое акика?','Сколько стоит','Как заказать','Куда идёт мясо','Будет отчёт?'];
+  var GR=/^(а?с+ ?с?ал(а|я)(а|я)?м( ?алейкум| ?алейкам| ?алайкум)?|салам|салям|ассалам|привет(ик|ствую)?|здравствуй(те)?|здрасте|здрасьте|добр(ый|ое|ого) (день|вечер|утро|дня|вечера|утра)|доброе утро|хай|хелло|ку|hi|hello|hey|salam|privet)( |$)/;
+  var K=[
+   {k:/^(а?с+ ?с?ал(а|я)(а|я)?м|салам|салям|ассалам|salam)/,a:'Ва алейкум ассалам ва рахматуллахи ва баракатух! 🤝 Я помощник сайта Vay Baran. Подскажу про акику, курбан и садаку и помогу оформить заказ.',n:DEF},
+   {k:/^(привет|здравств|здрасте|здрасьте|добр|хай|хелло|ку$|hi|hello|hey|privet)/,a:'Здравствуйте! 👋 Я помощник сайта Vay Baran. Подскажу про акику, курбан и садаку и помогу оформить заказ.',n:DEF},
+   {k:/как (дела|ты|вы|поживаете)|как сам/,a:'Альхамдулиллях, всё хорошо! 😊 Чем помочь?',n:DEF},
+   {k:/(ты|вы).{0,6}(бот|ии|робот|нейросет|человек|живой|оператор)|кто (ты|вы|это)/,a:'🙂 Я помощник этого сайта: отвечаю по готовой информации. Я не человек. Если нужен живой ответ, менеджер на связи в WhatsApp.',n:['Написать менеджеру']},
+   {k:/нет (денег|финанс|возможн)|мало денег|небольш.{0,3} бюджет|дорого|не хватает|сколько смогу/,a:'🤲 Напишите, сколько можете потратить: подберём барана на эту сумму, а разделку, раздачу, сертификат и видео сделаем бесплатно.',n:['Написать менеджеру'],act:{wa:1}},
+   {k:/цен|стоит|стоимост|сколько (будет|за|по|обойд)|почем|прайс|бюджет/,a:'💰 Вы платите только за барана, остальное бесплатно. Цена зависит от барана, подберём под ваш бюджет. Пример суммы видно сразу в конструкторе заказа.',n:['Как заказать','Написать менеджеру'],act:{to:'#order',label:'Открыть конструктор',wa:1}},
+   {k:/что такое акик|акика это|зачем акик/,a:'👶 Акика: жертвоприношение в благодарность Аллаху за рождение ребёнка, желательная Сунна Пророка ﷺ. Совершают на седьмой день после рождения.',n:['Сколько баранов','Седьмой день','Как заказать']},
+   {k:/сколько баран|мальчик|девочк|два барана|один баран/,a:'🐏 По Сунне на акику за мальчика два барана, за девочку один.',n:['Седьмой день','Как заказать'],act:{to:'#order',label:'Оформить акику'}},
+   {k:/седьм|7 (день|дн)|когда (делать|совершать) акик|прош(е|ё)л|позже|опоздал/,a:'📅 Акику совершают на седьмой день после рождения. Если он уже прошёл, акику можно сделать позже. На сайте есть расчёт седьмого дня по дате рождения.',n:['Как заказать'],act:{to:'#seven',label:'Посчитать день'}},
+   {k:/акик/,a:'👶 Акика за мальчика: два барана, за девочку: один. Укажите имя ребёнка, и мы всё сделаем по Сунне.',n:['Седьмой день','Сколько стоит'],act:{to:'#order',label:'Оформить акику'}},
+   {k:/курбан|байрам|ид аль адх|праздник/,a:'🕋 Курбан совершаем в дни праздника. Укажите, от чьего имени и сколько баранов, и лучше оформить заранее.',n:['Сколько стоит','Как заказать'],act:{to:'#order',label:'Оформить курбан'}},
+   {k:/садак|за умерш|за здоров|за родител|за маму|за папу/,a:'🤲 Садаку бараном можно совершить в любой день: за здоровье, за благополучие, за умерших родных. Мясо раздаём нуждающимся.',n:['Как заказать'],act:{to:'#order',label:'Оформить садаку'}},
+   {k:/запис|заказ|оформ|хочу|как сделать|как купить/,a:'📝 Это быстро: выберите обряд в конструкторе, впишите имя и телефон. Заявка уйдёт нам в WhatsApp.',n:['Сколько стоит','Будет отчёт?'],act:{to:'#order',label:'Оформить заказ'}},
+   {k:/мяс|раздач|кому (отда|разда)|нуждающ|бедн|сирот/,a:'🍲 Мясо раздаём беднякам, сиротам и нуждающимся мусульманам, бесплатно. Так Сунна исполнена, а умма накормлена.',n:['Будет отчёт?','Как заказать']},
+   {k:/себе|забрать мяс|доставк/,a:'🚚 Если хотите получить часть мяса себе, спросите менеджера: он подскажет, как это лучше сделать.',n:['Написать менеджеру'],act:{wa:1}},
+   {k:/отч(е|ё)т|видео|фото|доказ|как узна|увидеть|сертификат/,a:'📸 Снимаем полный видеоотчёт: от выбора барана до передачи мяса. Видео и сертификат присылаем вам в личные сообщения, бесплатно.',n:['Как заказать','Куда идёт мясо']},
+   {k:/за (покойн|умерш)|умершую|умершего|за маму|за папу|за родител/,a:'🤲 Садаку можно совершить за умерших родных. По вопросам фикха (например, про акику за умершего) лучше уточнить у имама.',n:['Как заказать'],act:{to:'#order',label:'Оформить садаку'}},
+   {k:/возраст|какого года|сколько лет баран|сколько месяц/,a:'🐏 Подбираем барана, подходящего по шариату. Если есть вопрос по фикху, уточните у имама, а какие бараны есть сейчас, подскажет менеджер.',n:['Написать менеджеру'],act:{wa:1}},
+   {k:/где (вы|наход|это)|адрес|из какого|откуда вы|из москв|республик/,a:'🌍 Сервис работает онлайн: заказ и оплата удалённо, всё делаем за вас. Где проходит обряд, подскажет менеджер.',n:['Написать менеджеру'],act:{wa:1}},
+   {k:/имя|от чьего|намерен|ният/,a:'✍️ Укажите имя ребёнка (для акики) или того, от чьего имени совершается обряд. Мы проведём его с этим намерением.',n:['Как заказать'],act:{to:'#order',label:'Оформить'}},
+   {k:/по сунне|халял|правильно|шариат|имам/,a:'☪️ Всё проводим по Сунне Пророка ﷺ. Если есть вопросы по фикху, лучше уточнить у имама, а по процессу ответит менеджер.',n:['Написать менеджеру']},
+   {k:/город|страна|издалек|из москв|из другого|онлайн|удал(е|ё)нн|за границ/,a:'🌍 Сервис онлайн: можно заказать из любого города и страны, всё делаем за вас.',n:['Как заказать']},
+   {k:/оплат|карт|перевод|налич|предоплат/,a:'💳 Способы оплаты подскажет менеджер в WhatsApp при оформлении. Вы платите только за барана.',n:['Написать менеджеру'],act:{wa:1}},
+   {k:/когда (будет|сделает|проведет)|срок|как быстро|сколько ждать/,a:'⏱ Сроки подтвердит менеджер после заявки. Для акики ориентируемся на седьмой день.',n:['Седьмой день','Написать менеджеру']},
+   {k:/вес|какой баран|порода|размер|крупн/,a:'🐏 Какие бараны сейчас доступны и сколько они весят, подскажет менеджер.',n:['Написать менеджеру'],act:{wa:1}},
+   {k:/скидк|дешевл|акци/,a:'🙂 Про акции лучше спросить менеджера в WhatsApp.',n:['Написать менеджеру'],act:{wa:1}},
+   {k:/отзыв|довольн|доверя|надежн|правда|обман/,a:'⭐ Нам уже доверились 50 000+ семей. Отзывы на сайте и в наших актуальных в Instagram.',n:['Instagram'],act:{to:'#revs',label:'Читать отзывы'}},
+   {k:/инст|instagram|подпис/,a:'📸 Наш Instagram: @vay_baran, там отчёты о раздаче и отзывы.',n:['Как заказать'],act:{to:'#insta',label:'Instagram'}},
+   {k:/написать менеджеру|менеджер|оператор|живой человек|связат/,a:'Нажмите кнопку ниже, откроется наш WhatsApp 👇',n:DEF,act:{wa:1}},
+   {k:/телефон|номер|ватсап|вацап|whatsapp|позвон/,a:'💬 WhatsApp: +7 928 919-39-32. Можно сразу написать кнопкой ниже.',n:DEF,act:{wa:1}},
+   {k:/^(ок|окей|ok|понял|поняла|ясно|хорошо|ладно|ага|супер|класс|отлично)( |$)/,a:'👍 Если появятся вопросы, я здесь. Оформить заказ?',n:['Как заказать']},
+   {k:/спасиб|благодар|баракаллах|джазак|рахмат|спс/,a:'Ва фикум баракаллах! 😊 Если что, я здесь.',n:['Как заказать']},
+   {k:/пока|до свидан|всего доброго|ма ас салам/,a:'Всего доброго! Пусть Аллах примет ваши благие дела 🤲',n:['Как заказать']}
+  ];
+  function setQR(l){qr.innerHTML='';(l||DEF).forEach(function(t){var b=D.createElement('button');b.type='button';b.textContent=t;qr.appendChild(b)})}
+  function add(html,who){var m=D.createElement('div');m.className='m '+who;m.innerHTML=html;body.appendChild(m);body.scrollTop=body.scrollHeight;return m}
+  function actions(m,act){if(!act)return;var box=D.createElement('div');box.className='acts';
+    if(act.to){var b=D.createElement('button');b.type='button';b.textContent=act.label;b.onclick=function(){openChat(false);$(act.to).scrollIntoView({behavior:'smooth'})};box.appendChild(b)}
+    if(act.wa){var a=D.createElement('a');a.className='wa';a.target='_blank';a.rel='noopener';a.href=wa('Ассаляму алейкум! Вопрос с сайта: '+(m.dataset.q||''));a.textContent='Написать в WhatsApp';box.appendChild(a)}
+    m.appendChild(box)}
+  function reply(q){if(!q)return;add(esc(q),'me');setQR([]);
+    var ty=add('<span></span><span></span><span></span>','bot typing'),n=norm(q),hit=null,pre='';
+    var rest=n.replace(GR,'').trim();
+    if(rest&&rest!==n&&rest.length>2){pre=/^(а?с+ ?с?ал|салам|салям|ассалам|salam)/.test(n)?'Ва алейкум ассалам! ':'Здравствуйте! ';n=rest}
+    for(var i=0;i<K.length;i++){if(K[i].k.test(n)){hit=K[i];break}}
+    var txt=pre+(hit?hit.a:'🤔 Этого я точно не знаю и не буду гадать. Лучше спросите менеджера, он ответит быстро.');
+    setTimeout(function(){ty.remove();var m=add(esc(txt),'bot');m.dataset.q=q;actions(m,hit?hit.act:{wa:1});setQR(hit?hit.n:['Что такое акика?','Сколько стоит','Написать менеджеру'])},Math.min(1500,450+txt.length*6))}
+  function openChat(o){chat.classList.toggle('open',o);hb.setAttribute('aria-expanded',o);hb.classList.remove('ping');nudge.classList.remove('on');
+    if(o){sess('vb-nudge','1');if(!greeted){greeted=true;add('Ассаляму алейкум ва рахматуллахи ва баракатух! 🐏 Я помощник сайта Vay Baran. Подскажу про акику, курбан, садаку и помогу оформить заказ. Что вас интересует?','bot');setQR(DEF)}if(!TOUCH)setTimeout(function(){inp.focus({preventScroll:true})},350)}}
+  hb.addEventListener('click',function(){openChat(!chat.classList.contains('open'))});
+  $('#chX').addEventListener('click',function(){openChat(false);if(TOUCH&&window.__ck)setTimeout(window.__ck,600)});
+  $('#chF').addEventListener('submit',function(e){e.preventDefault();var q=inp.value.trim();inp.value='';reply(q)});
+  qr.addEventListener('click',function(e){if(e.target.tagName==='BUTTON')reply(e.target.textContent)});
+  var AC=null,pend=false;
+  function ding(){try{var t=AC.currentTime;[[987.8,0],[1318.5,.11],[1760,.22]].forEach(function(n){var o=AC.createOscillator(),g=AC.createGain();o.type='sine';o.frequency.value=n[0];g.gain.setValueAtTime(0,t+n[1]);g.gain.linearRampToValueAtTime(.13,t+n[1]+.015);g.gain.exponentialRampToValueAtTime(.0001,t+n[1]+.8);o.connect(g);g.connect(AC.destination);o.start(t+n[1]);o.stop(t+n[1]+.9)})}catch(e){}}
+  function unlock(){try{if(!AC){var C=window.AudioContext||window.webkitAudioContext;if(C)AC=new C()}if(AC&&AC.state==='suspended')AC.resume();if(pend&&AC){pend=false;setTimeout(ding,60)}}catch(e){}}
+  ['pointerdown','keydown','touchstart','scroll','wheel'].forEach(function(ev){addEventListener(ev,unlock,{passive:true})});
+  if(!sess('vb-auto'))setTimeout(function(){if(chat.classList.contains('open'))return;sess('vb-auto','1');openChat(true);hb.classList.add('ping');if(AC&&AC.state==='running')ding();else pend=true},3000);
+  $('#nx').addEventListener('click',function(){nudge.classList.remove('on');sess('vb-nudge','1')});
+  $('#nqb').addEventListener('click',function(e){if(e.target.tagName==='BUTTON'){var q=e.target.textContent;openChat(true);setTimeout(function(){reply(q)},400)}});
+  addEventListener('keydown',function(e){if(e.key==='Escape')openChat(false)});
+});
+})();
+</script>
+</body>
+</html>
