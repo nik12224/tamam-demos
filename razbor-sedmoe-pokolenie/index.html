@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#0B1E3A">
+  <title>Разбор для «Седьмого поколения» · Tamam</title>
+  <meta name="description" content="Как человеку из Telegram или с карт найти занятия на Братиславской, 22 и записаться.">
+  <meta property="og:title" content="Разбор для «Седьмого поколения», Москва">
+  <meta property="og:description" content="Что ищут в Москве, как видно медресе в 2ГИС и как упростить запись из Telegram.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Tamam">
+  <meta property="og:url" content="https://tamam-demos.website.yandexcloud.net/razbor-sedmoe-pokolenie/">
+  <meta property="og:image" content="https://tamam-demos.website.yandexcloud.net/razbor-sedmoe-pokolenie/og.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0b1e3a;
+      --card: #142944;
+      --text: #f1f6fc;
+      --muted: #b3c3d8;
+      --accent: #3fdde8;
+      --line: #314763;
+      --green: #81e3b7;
+      --rose: #ffb5bc;
+      --body-font: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --label-font: ui-monospace, Menlo, Consolas, monospace;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 var(--body-font); }
+    a { color: var(--accent); text-underline-offset: .2em; }
+    a:hover { color: #a4f7fc; }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
+    h1, h2, h3, p, dl, dd { margin: 0; }
+    h1, h2, h3 { line-height: 1.13; letter-spacing: -.035em; text-wrap: balance; }
+    h1 { max-width: 950px; font-size: clamp(2.45rem, 6vw, 5rem); }
+    h2 { font-size: clamp(1.85rem, 4.4vw, 3.35rem); }
+    h3 { font-size: 1.32rem; }
+    .wrap { width: min(1080px, calc(100% - 72px)); margin-inline: auto; }
+    .hero { background: radial-gradient(ellipse at 92% 0%, #143b55 0%, transparent 65%); }
+    .masthead { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding-top: 24px; }
+    .brand { width: 106px; height: auto; display: block; }
+    .place, .meta, .source, footer { color: var(--muted); font-size: .85rem; }
+    .intro { padding-block: clamp(48px, 8vw, 92px) clamp(48px, 7vw, 80px); }
+    .label { display: flex; align-items: center; gap: .8rem; margin-bottom: 15px; color: var(--accent); font: .75rem/1.4 var(--label-font); letter-spacing: .15em; text-transform: uppercase; }
+    .label::before { content: ""; width: 22px; height: 1px; background: currentColor; }
+    .lead { max-width: 690px; margin-top: 20px; color: var(--muted); font-size: clamp(1.06rem, 2vw, 1.27rem); }
+    .meta { display: flex; flex-wrap: wrap; column-gap: 22px; row-gap: 5px; margin-top: 29px; }
+    .meta strong { color: var(--text); }
+    .section { padding-block: clamp(42px, 7vw, 76px); border-top: 1px solid var(--line); }
+    .section h2 + p { margin-top: 14px; max-width: 730px; }
+    .grid { display: grid; gap: 13px; margin-top: 24px; }
+    .three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .card, .metric { background: var(--card); border: 1px solid var(--line); border-radius: 15px; padding: 22px; }
+    .metric { display: flex; flex-direction: column; }
+    .metric dt { order: 2; color: var(--muted); line-height: 1.4; margin-top: 8px; }
+    .metric dd { color: var(--accent); font-size: clamp(2rem, 4.8vw, 3.5rem); font-weight: 750; letter-spacing: -.065em; line-height: 1.02; }
+    .metric a { color: inherit; }
+    .quiet, .card p, details p { color: var(--muted); }
+    .card h3 + p { margin-top: 10px; }
+    .source { display: block; margin-top: 11px; }
+    .source a { color: inherit; }
+    .source a:hover { color: var(--accent); }
+    .note { margin-top: 18px; border: 1px solid #2a6880; background: #102e49; padding: 18px 21px; border-radius: 12px; }
+    .note p + a { display: inline-block; margin-top: 8px; }
+    .findings { display: grid; gap: 10px; margin-top: 15px; }
+    details { background: var(--card); border: 1px solid var(--line); border-radius: 12px; }
+    summary { display: flex; align-items: center; gap: 11px; min-height: 52px; padding: 12px 17px; cursor: pointer; font-weight: 670; list-style: none; }
+    summary::-webkit-details-marker { display: none; }
+    summary::after { content: "+"; margin-left: auto; color: var(--accent); font: 1.15rem/1 var(--label-font); }
+    details[open] summary::after { content: "−"; }
+    details[open] p { padding: 0 17px 16px; }
+    details:hover { border-color: #53809a; }
+    .dot { flex: 0 0 7px; width: 7px; height: 7px; background: var(--green); border-radius: 50%; }
+    .dot.attention { background: var(--rose); }
+    .step-id { display: block; margin-bottom: 12px; color: var(--accent); font: .8rem/1.2 var(--label-font); }
+    .step h3 { min-height: 2.26em; }
+    .finish { margin: 0 auto; padding-block: 0 54px; }
+    .panel { padding: clamp(26px, 5vw, 52px); text-align: center; background: radial-gradient(ellipse at top, #173f59, #112946 70%); border: 1px solid #2a6880; border-radius: 20px; }
+    .panel p { max-width: 520px; margin: 13px auto 0; color: var(--muted); }
+    .button { display: inline-flex; justify-content: center; align-items: center; min-height: 46px; margin-top: 21px; padding: 9px 22px; border-radius: 99px; background: #37dc80; color: #052519; text-decoration: none; font-weight: 750; }
+    .button:hover { background: #75edaa; color: #052519; }
+    footer { padding: 20px 0 30px; border-top: 1px solid var(--line); }
+    @media (max-width: 690px) {
+      .wrap { width: calc(100% - 40px); }
+      .two, .three { grid-template-columns: 1fr; }
+      .metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .card, .metric { padding: 17px; }
+      .step h3 { min-height: 0; }
+    }
+    @media (max-width: 365px) {
+      .wrap { width: calc(100% - 32px); }
+      h1 { font-size: 2.05rem; }
+      .metric { padding: 13px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+    @media print {
+      :root { color-scheme: light; --bg: #fff; --card: #f4f7fb; --text: #0b1e3a; --muted: #374e69; --accent: #096a75; --line: #c4d1dd; }
+      .hero, .panel, .note { background: #fff; }
+      .brand { display: none; }
+      .section, .intro { padding-block: 22px; }
+      .card, .metric, details, .panel { break-inside: avoid; }
+    }
+    .demand-groups { display: grid; gap: 16px; margin-top: 24px; }
+    .demand-chart { margin: 0; }
+    .demand-chart ul { padding: 0; margin: 19px 0 0; list-style: none; }
+    .demand-chart li {
+      display: grid;
+      grid-template-columns: minmax(9rem, 2fr) minmax(0, 4fr) 5ch;
+      align-items: center;
+      gap: 10px;
+      padding: 7px 0;
+    }
+    .demand-chart li > span:first-child { color: var(--muted); }
+    .bar-track { height: 11px; overflow: hidden; border-radius: 99px; background: var(--line); }
+    .bar-track > span { display: block; width: var(--bar-width); height: 100%; border-radius: inherit; background: linear-gradient(90deg, #14b8c4, #3fdde8); }
+    .count { justify-self: end; color: var(--text); font: 1rem/1.2 var(--label-font); font-variant-numeric: tabular-nums; }
+    .search-table { width: 100%; margin-top: 22px; text-align: left; border-collapse: collapse; }
+    .search-table :is(th, td) { vertical-align: top; border-bottom: 1px solid var(--line); padding: 12px 14px; }
+    .search-table thead th { color: var(--muted); font: .75rem/1.4 var(--label-font); letter-spacing: .08em; text-transform: uppercase; }
+    .search-table tbody th { font-weight: 600; }
+    .search-table td:nth-child(2) { color: var(--accent); font-weight: 650; }
+    .search-table tr[data-found="true"] { background: #102e49; }
+    @media (max-width: 580px) {
+      .demand-chart li {
+        grid-template-columns: minmax(0, 1fr) 5ch;
+        row-gap: 3px;
+      }
+      .demand-chart li > span:first-child { grid-column: 1 / -1; }
+      .search-table :is(th, td) { padding: 9px 6px; font-size: .85rem; overflow-wrap: anywhere; }
+    }
+
+    .demand-summary { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .demand-heading { margin-top: 34px; font-size: clamp(1.55rem, 3.2vw, 2.24rem); }
+    @media(max-width: 690px) {
+      .demand-summary { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <div class="masthead">
+        <img class="brand" src="data:image/png;base64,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ywgwAowAI9A0BFggNQ1aLpgRYAQYAUagHgRYINWDFudlBBgBRoARaBoCLJCaBi0XzAgwAowAI1APAiyQ6kGL8zICjAAjcDIh8MADFE9MSzrmALvn5VjA5qZtF2KBdDINLm4rI8AIMAJ1IPDAjh2IQWh+IK15HkEj9+FR/Jnvd3nrRusoJnHWyV36iZ/gjIwAI8AIMAInDQKv3XNoo1SpU+MGY6YUlUpHf3DGCgpi3bBQWScNmNxQRoARYAQYgXkiQCHGbrhBIVg7T2LmCSU/zggwAowAI8AIMAKMACPACDACjAAjwAgwAowAI8AIMAKMACPACDACjAAjwAgwAowAI8AIMAKMACPACDACjAAjwAgwAowAI8AIMAKMACPACDACjAAjwAgwAowAI8AIMAKMACPACDACjAAjwAgwAowAI8AIMAKMACPACDACjAAjwAgwAowAI8AIMAKMACPACDACjAAjwAgwAowAI8AIMAKMACPACDACjAAjwAgwAowAI8AIMAKMACPACDACjAAjwAgwAowAI8AIMAKMACPACDACjAAjwAgwAowAI8AIMAKMACOwsAj8f7SMimQKRY1oAAAAAElFTkSuQmCC" alt="Tamam" width="420" height="129">
+        <span class="place">Москва · Марьино</span>
+      </div>
+      <div class="intro">
+        <p class="label">Разбор · Tamam</p>
+        <h1>«Седьмое поколение». Как найти ваши занятия и записаться</h1>
+        <p class="lead">Я проверил, что ищут в Яндексе, как ваша карточка видна в 2ГИС и что находит будущий ученик в Telegram. В анонсе спектакля была прямая ссылка на билеты. Для занятий можно сделать такой же понятный путь.</p>
+        <div class="meta">
+          <span>Подготовил <strong>Заур, Tamam</strong></span>
+          <time datetime="2026-12-11">11 декабря 2026</time>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" aria-labelledby="facts">
+      <div class="wrap">
+        <p class="label">Главное в цифрах</p>
+        <h2 id="facts">Вас уже находят и читают</h2>
+        <dl class="grid three metrics">
+          <div class="metric">
+            <dt>подписчиков в <a href="https://t.me/moepokolenie">Telegram</a></dt>
+            <dd>≈2 000</dd>
+          </div>
+          <div class="metric">
+            <dt>отзывов в доступной карточке <a href="https://yandex.ru/maps/org/sedmoye_pokoleniye/173449206480/reviews/">Яндекс Карт</a></dt>
+            <dd>57</dd>
+          </div>
+          <div class="metric">
+            <dt>разных контакта указаны на <a href="https://2gis.ru/moscow/firm/70000001052424296">2ГИС</a> и в <a href="https://yandex.ru/maps/org/sedmoye_pokoleniye/173449206480/">Яндекс Картах</a></dt>
+            <dd>2</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+
+    <section class="section" aria-labelledby="demand">
+      <div class="wrap">
+        <p class="label">Яндекс Вордстат</p>
+        <h2 id="demand">Что ищут в Москве за 30 дней</h2>
+        <p class="quiet">Москва, все устройства, с 7 ноября по 6 декабря 2026 года.</p>
+        <dl class="grid metrics demand-summary"><div class="metric"><dt>курсы арабского языка</dt><dd>1 788</dd></div><div class="metric"><dt>таджвид</dt><dd>1 340</dd></div><div class="metric"><dt>курсы по изучению Корана</dt><dd>320</dd></div><div class="metric"><dt>медресе в Москве</dt><dd>148</dd></div></dl>
+        <p class="source">Поисковые запросы могут пересекаться, поэтому их частотности не складываются. Длина полосы сравнивает запросы внутри одной группы.</p>
+        <h3 class="demand-heading">Что именно ищут</h3>
+        <div class="demand-groups"><figure class="card demand-chart"><figcaption><h3>Арабский язык</h3></figcaption><ul><li><span>курсы арабского языка</span><span class="bar-track" aria-hidden="true"><span style="--bar-width:100.00%"></span></span><span class="count">1 788</span></li><li><span>онлайн курс арабского языка</span><span class="bar-track" aria-hidden="true"><span style="--bar-width:58.50%"></span></span><span class="count">1 046</span></li><li><span>курсы по изучению арабского языка</span><span class="bar-track" aria-hidden="true"><span style="--bar-width:7.33%"></span></span><span class="count">131</span></li><li><span>курсы арабского языка в Москве</span><span class="bar-track" aria-hidden="true"><span style="--bar-width:5.87%"></span></span><span class="count">105</span></li><li><span>курсы арабского языка для начинающих</span><span class="bar-track" aria-hidden="true"><span style="--bar-width:2.46%"></span></span><span class="count">44</span></li></ul><span class="source"><a href="https://wordstat.yandex.ru/?pageType=top-queries&amp;query=%D0%BA%D1%83%D1%80%D1%81%D1%8B+%D0%B0%D1%80%D0%B0%D0%B1%D1%81%D0%BA%D0%BE%D0%B3%D0%BE+%D1%8F%D0%B7%D1%8B%D0%BA%D0%B0&amp;regions=213">Смотреть выдачу Вордстата</a></span></figure><figure class="card demand-chart"><figcaption><h3>Изучение Корана и медресе</h3></figcaption><ul><li><span>курсы по изучению Корана</span><span class="bar-track" aria-hidden="true"><span style="--bar-width:100.00%"></span></span><span class="count">320</span></li><li><span>медресе в Москве</span><span class="bar-track" aria-hidden="true"><span style="--bar-width:46.25%"></span></span><span class="count">148</span></li><li><span>мусульманская медресе</span><span class="bar-track" aria-hidden="true"><span style="--bar-width:35.62%"></span></span><span class="count">114</span></li><li><span>школа медресе</span><span class="bar-track" aria-hidden="true"><span style="--bar-width:28.12%"></span></span><span class="count">90</span></li><li><span>онлайн курсы Корана</span><span class="bar-track" aria-hidden="true"><span style="--bar-width:14.69%"></span></span><span class="count">47</span></li><li><span>курсы по чтению Корана</span><span class="bar-track" aria-hidden="true"><span style="--bar-width:5.31%"></span></span><span class="count">17</span></li></ul><span class="source"><a href="https://wordstat.yandex.ru/?pageType=top-queries&amp;query=%D0%BA%D1%83%D1%80%D1%81%D1%8B+%D0%9A%D0%BE%D1%80%D0%B0%D0%BD%D0%B0&amp;regions=213">Запросы о Коране</a> · <a href="https://wordstat.yandex.ru/?pageType=top-queries&amp;query=%D0%BC%D0%B5%D0%B4%D1%80%D0%B5%D1%81%D0%B5&amp;regions=213">Запросы о медресе</a></span></figure><figure class="card demand-chart"><figcaption><h3>Таджвид</h3></figcaption><ul><li><span>таджвид</span><span class="bar-track" aria-hidden="true"><span style="--bar-width:100.00%"></span></span><span class="count">1 340</span></li><li><span>правила таджвида</span><span class="bar-track" aria-hidden="true"><span style="--bar-width:15.90%"></span></span><span class="count">213</span></li><li><span>уроки таджвида</span><span class="bar-track" aria-hidden="true"><span style="--bar-width:8.58%"></span></span><span class="count">115</span></li><li><span>Коран с таджвидом</span><span class="bar-track" aria-hidden="true"><span style="--bar-width:5.67%"></span></span><span class="count">76</span></li><li><span>онлайн таджвид</span><span class="bar-track" aria-hidden="true"><span style="--bar-width:2.54%"></span></span><span class="count">34</span></li></ul><span class="source"><a href="https://wordstat.yandex.ru/?pageType=top-queries&amp;query=%D1%82%D0%B0%D0%B4%D0%B6%D0%B2%D0%B8%D0%B4&amp;regions=213">Смотреть выдачу Вордстата</a></span></figure></div>
+        <div class="note"><p><strong>Для вас полезнее запросы с явным намерением учиться.</strong> «Медресе в Москве» и «уроки таджвида» ближе к записи, чем общий запрос «таджвид». Если вы ведёте такие занятия, стоит описать в карточках программу, уровень и условия записи.</p></div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="search-check">
+      <div class="wrap">
+        <p class="label">Находят ли вас</p>
+        <h2 id="search-check">Проверка поиска в 2ГИС</h2>
+        <p class="quiet">Проверил выдачу 2ГИС по Москве 11 декабря 2026 года. Каждая фраза открывает соответствующий поиск.</p>
+        <table class="search-table">
+          <thead><tr><th scope="col">Запрос</th><th scope="col">Ваша карточка</th><th scope="col">Что видно</th></tr></thead>
+          <tbody><tr data-found="true"><th scope="row"><a href="https://2gis.ru/moscow/search/%D0%BC%D0%B5%D0%B4%D1%80%D0%B5%D1%81%D0%B5">медресе</a></th><td>5-е место</td><td>Выдача показывает 11 мест. Карточка на Братиславской, 22 видна сразу. Среди результатов выше «Рисалят», «Имама Аль-Бухари» и «Аль-Фатиха».</td></tr><tr data-found="false"><th scope="row"><a href="https://2gis.ru/moscow/search/%D0%BA%D1%83%D1%80%D1%81%D1%8B%20%D0%B0%D1%80%D0%B0%D0%B1%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%8F%D0%B7%D1%8B%D0%BA%D0%B0">курсы арабского языка</a></th><td>Нет в первых 12</td><td>Выдача показывает 81 мест. Вверху языковые школы, библиотека и учебные центры.</td></tr><tr data-found="false"><th scope="row"><a href="https://2gis.ru/moscow/search/%D0%BA%D1%83%D1%80%D1%81%D1%8B%20%D0%9A%D0%BE%D1%80%D0%B0%D0%BD%D0%B0">курсы Корана</a></th><td>Нет в первых 12</td><td>Выдача показывает 29 мест. Вверху карточки организаций с названием «Курс».</td></tr><tr data-found="false"><th scope="row"><a href="https://2gis.ru/moscow/search/%D1%82%D0%B0%D0%B4%D0%B6%D0%B2%D0%B8%D0%B4">таджвид</a></th><td>Нет среди 3 результатов</td><td>Сервис предлагает карточки с созвучными названиями, например «Тадж» и «Тадж экспресс».</td></tr></tbody>
+        </table>
+        <p class="source">Позиции относятся к этой проверке и могут меняться в зависимости от области карты и настроек поиска.</p>
+        <div class="note"><p><strong>По «медресе» вас уже видно.</strong> Чтобы человек, который приходит из этой выдачи, мог записаться, полезно показать в карточке актуальные занятия, расписание и один понятный контакт.</p></div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="channel">
+      <div class="wrap">
+        <p class="label">Telegram</p>
+        <h2 id="channel">Как читатель доходит до записи</h2>
+        <div class="grid two">
+          <article class="card">
+            <h3>Для событий такой путь уже есть</h3>
+            <p>В анонсе спектакля указаны дата, время и место. Там же есть прямая ссылка на билеты. Читатель сразу понимает, куда нажать.</p>
+            <span class="source"><a href="https://t.me/moepokolenie/6271">Анонс спектакля</a> · <a href="https://t.me/s/moepokolenie">Открытая лента</a></span>
+          </article>
+          <article class="card">
+            <h3>Расписание занятий трудно найти с первого захода</h3>
+            <p>В шапке видны адрес и ссылка на бот для садаки. В открытой ленте я увидел анонсы и отчёты о мероприятиях. Актуального расписания групп и прямого контакта для записи на занятия в просмотренной части не нашёл.</p>
+            <span class="source"><a href="https://t.me/moepokolenie">Шапка канала</a> · <a href="https://t.me/s/moepokolenie">Открытая лента</a></span>
+          </article>
+        </div>
+        <div class="note">
+          <p><strong>Что можно сделать сразу.</strong> Закрепить один пост «Занятия на Братиславской». В нём собрать актуальные группы, для кого они, дни и время, статус набора и ссылку на запись. Из новых анонсов вести в тот же пост.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="maps">
+      <div class="wrap">
+        <p class="label">Карты</p>
+        <h2 id="maps">Что видит человек на картах</h2>
+        <p class="quiet">Обе карточки ведут на Братиславскую, 22. На обеих стоит указать, как попасть на занятия.</p>
+        <div class="findings">
+          <details open>
+            <summary><span class="dot" aria-hidden="true"></span>Яндекс Карты показывают, что у вас учатся</summary>
+            <p>В карточке есть рубрики «Учебный центр» и «Медресе». Один из родителей описал детский летний интенсив 2026 года. Этот отзыв помогает понять, какой опыт у центра уже есть. <a href="https://yandex.ru/maps/org/sedmoye_pokoleniye/173449206480/reviews/">Посмотреть отзывы</a></p>
+          </details>
+          <details>
+            <summary><span class="dot attention" aria-hidden="true"></span>В 2ГИС уже указано «Медресе»</summary>
+            <p>По названию рубрики уже понятно, что здесь можно учиться. В описании полезно перечислить действующие группы и указать, как узнать расписание и записаться. <a href="https://2gis.ru/moscow/firm/70000001052424296">Открыть карточку 2ГИС</a></p>
+          </details>
+          <details>
+            <summary><span class="dot attention" aria-hidden="true"></span>Уточнить контакт для записи</summary>
+            <p>В 2ГИС и Яндекс Картах показаны разные номера. Если они отвечают за разные вопросы, подпишите, куда писать именно по занятиям. Этот же контакт можно указать в закрепе. <a href="https://yandex.ru/maps/org/sedmoye_pokoleniye/173449206480/">Открыть Яндекс Карты</a></p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="steps">
+      <div class="wrap">
+        <p class="label">Что сделать</p>
+        <h2 id="steps">Три шага по порядку</h2>
+        <div class="grid three">
+          <article class="card step">
+            <span class="step-id">01</span>
+            <h3>Собрать занятия в одном закрепе</h3>
+            <p>Опубликовать действующие группы, возраст или уровень, расписание и статус набора. Если запись закрыта, указать, где появится следующий анонс.</p>
+          </article>
+          <article class="card step">
+            <span class="step-id">02</span>
+            <h3>Связать карты с записью</h3>
+            <p>Дополнить карточки кратким описанием занятий и указать рабочий контакт. В анонсах Telegram давать ту же ссылку для записи.</p>
+          </article>
+          <article class="card step">
+            <span class="step-id">03</span>
+            <h3>Упростить повторяющиеся ответы</h3>
+            <p>Если один и тот же вопрос о группах и времени приходит часто, добавить к закрепу короткие ответы. Если ручной записи станет много, можно попробовать простую форму на одной группе.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap finish" aria-labelledby="next">
+      <div class="panel">
+        <h2 id="next">Показать, как будет выглядеть закреп?</h2>
+        <p>Могу собрать пример для одной вашей группы. Достаточно знать, кто может записаться и открыт ли сейчас набор.</p>
+        <a class="button" href="https://wa.me/79026274705?text=%D0%97%D0%B0%D1%83%D1%80%2C%20%D0%BF%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D0%BB%D0%B8%20%D1%80%D0%B0%D0%B7%D0%B1%D0%BE%D1%80.%20%D0%9F%D0%BE%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%2C%20%D0%BF%D0%BE%D0%B6%D0%B0%D0%BB%D1%83%D0%B9%D1%81%D1%82%D0%B0%2C%20%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80%20%D0%B7%D0%B0%D0%BA%D1%80%D0%B5%D0%BF%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D1%88%D0%B5%D0%B9%20%D0%B3%D1%80%D1%83%D0%BF%D0%BF%D1%8B.">Написать Зауру в WhatsApp</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      Заур · <a href="https://tamam-site.website.yandexcloud.net/">Tamam</a>. Обзор по открытым страницам <a href="https://t.me/s/moepokolenie">Telegram</a>, <a href="https://2gis.ru/moscow/firm/70000001052424296">2ГИС</a>, <a href="https://yandex.ru/maps/org/sedmoye_pokoleniye/173449206480/">Яндекс Карт</a> и <a href="https://wordstat.yandex.ru/">Яндекс Вордстата</a>. Сведения о текущем наборе уточняются у центра.
+    </div>
+  </footer>
+</body>
+</html>
