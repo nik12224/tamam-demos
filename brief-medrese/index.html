@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Бриф на сайт для медресе</title>
-<meta name="claude:search" content="Анкета из 10 вопросов для заказчика сайта: короткие поля и галочки. По кнопке ответы собираются в одно сообщение для WhatsApp. Тёмно-синий дизайн студии Tamam, рассчитан на телефон. Другие названия: бриф, опросник, анкета на сайт.">
+<title>Бриф: сайт Аль-Калям и Ихсан</title>
+<meta name="claude:search" content="Анкета из 10 вопросов для заказчика: правки к сайту, структура сайта для школы и дочернего медресе, номера для заявок, материалы, бюджет и сроки. Короткие поля и галочки, ответы собираются в одно сообщение для WhatsApp. Тёмно-синий дизайн студии Tamam, рассчитан на телефон. Другие названия: бриф, опросник, анкета на сайт.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Tamam">
-<meta property="og:title" content="Бриф на сайт для медресе">
+<meta property="og:title" content="Бриф: сайт Аль-Калям и Ихсан">
 <meta property="og:description" content="10 коротких вопросов, на всё уйдёт около 5 минут. Ответы отправятся в WhatsApp.">
 <meta property="og:image" content="https://tamam-demos.website.yandexcloud.net/brief-medrese/og.jpg">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
@@ -20,25 +20,12 @@
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:17px;line-height:1.5;padding:20px 16px 60px;-webkit-font-smoothing:antialiased}
 .w{max-width:620px;margin:0 auto}
-</style>
-</head>
-<body>
-<div class="w">
-<style>
 .eb{color:var(--ac);font-size:13px;letter-spacing:.12em;text-transform:uppercase;font-weight:600}
 h1{font-size:30px;line-height:1.15;margin:8px 0 10px;letter-spacing:-.02em}
 .lead{color:var(--mut);margin-bottom:8px}
 .bar{height:6px;background:var(--line);border-radius:3px;margin:18px 0 4px;overflow:hidden}
 .bar i{display:block;height:100%;width:0;background:var(--ac);transition:width .3s}
 .cnt{color:var(--mut);font-size:13px;margin-bottom:6px}
-</style>
-<div class="eb">Tamam · бриф</div>
-<h1>Расскажите о вашем медресе</h1>
-<p class="lead">10 коротких вопросов, на всё уйдёт около 5 минут. Где неудобно писать, ставьте галочки. На что не знаете ответ, оставьте пустым.</p>
-<div class="bar"><i id="pb"></i></div>
-<div class="cnt" id="pc">Заполнено 0 из 10</div>
-
-<style>
 .q{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 16px;margin-top:14px}
 .q h2{font-size:18px;line-height:1.3;margin-bottom:4px}
 .q .n{color:var(--ac);font-size:13px;font-weight:600;margin-bottom:6px}
@@ -53,48 +40,7 @@ input[type=text]:focus,textarea:focus{outline:none;border-color:var(--ac)}
 .ch span{display:inline-block;padding:11px 15px;border:1px solid var(--line);border-radius:99px;font-size:15.5px;background:#0B1E3A;transition:background .2s,border-color .2s,color .2s}
 .ch input:checked+span{background:var(--ac);border-color:var(--ac);color:#04222a;font-weight:600}
 .ch input:focus-visible+span{outline:2px solid var(--ac);outline-offset:2px}
-</style>
-
-<div class="q"><div class="n">Вопрос 1 из 10</div><h2>Как называется медресе и где оно находится?</h2>
-<input type="text" id="q1a" maxlength="80" placeholder="Название" autocomplete="off">
-<input type="text" id="q1b" maxlength="80" placeholder="Город и адрес" autocomplete="off">
-<div class="h" style="margin:12px 0 8px">Сколько у вас филиалов?</div>
-<div class="ch"><label><input type="radio" name="q1f" id="q1f1" value="Один адрес"><span>Один адрес</span></label><label><input type="radio" name="q1f" id="q1f2" value="2 или 3"><span>2 или 3</span></label><label><input type="radio" name="q1f" id="q1f3" value="Больше трёх"><span>Больше трёх</span></label></div></div>
-
-<div class="q"><div class="n">Вопрос 2 из 10</div><h2>Для кого нужен сайт?</h2><div class="h">Можно выбрать несколько</div>
-<div class="ch"><label><input type="checkbox" id="q2a" value="Родители"><span>Родители</span></label><label><input type="checkbox" id="q2b" value="Сами ученики"><span>Сами ученики</span></label><label><input type="checkbox" id="q2c" value="Новые поступающие"><span>Новые поступающие</span></label><label><input type="checkbox" id="q2d" value="Взрослые"><span>Взрослые</span></label></div>
-<input type="text" id="q2t" maxlength="120" placeholder="Другое, если есть" autocomplete="off"></div>
-
-<div class="q"><div class="n">Вопрос 3 из 10</div><h2>Какие направления и курсы у вас есть?</h2><div class="h">Для кого они и на какой возраст</div>
-<textarea id="q3" maxlength="600" placeholder="Например: Коран, арабский язык, основы религии"></textarea></div>
-
-<div class="q"><div class="n">Вопрос 4 из 10</div><h2>Как люди узнают о вас и записываются сейчас?</h2><div class="h">Можно выбрать несколько</div>
-<div class="ch"><label><input type="checkbox" id="q4a" value="WhatsApp"><span>WhatsApp</span></label><label><input type="checkbox" id="q4b" value="Instagram"><span>Instagram</span></label><label><input type="checkbox" id="q4c" value="Telegram"><span>Telegram</span></label><label><input type="checkbox" id="q4d" value="Звонок"><span>Звонок</span></label><label><input type="checkbox" id="q4e" value="Приходят лично"><span>Приходят лично</span></label><label><input type="checkbox" id="q4f" value="По рекомендации"><span>По рекомендации</span></label><label><input type="checkbox" id="q4g" value="Карты (2ГИС, Яндекс)"><span>Карты (2ГИС, Яндекс)</span></label></div></div>
-
-<div class="q"><div class="n">Вопрос 5 из 10</div><h2>О чём вас спрашивают чаще всего?</h2><div class="h">Вопросы, на которые приходится отвечать каждый раз заново</div>
-<textarea id="q5" maxlength="600" placeholder="Например: когда набор, сколько стоит, какое расписание"></textarea></div>
-
-<div class="q"><div class="n">Вопрос 6 из 10</div><h2>Что главное должен делать сайт?</h2><div class="h">Выберите одно</div>
-<div class="ch"><label><input type="radio" name="q6" id="q6a" value="Принимать заявки"><span>Принимать заявки</span></label><label><input type="radio" name="q6" id="q6b" value="Записывать на пробный урок"><span>Запись на пробный урок</span></label><label><input type="radio" name="q6" id="q6c" value="Показывать расписание и цены"><span>Расписание и цены</span></label><label><input type="radio" name="q6" id="q6d" value="Рассказывать о медресе"><span>Рассказать о медресе</span></label></div>
-<input type="text" id="q6t" maxlength="120" placeholder="Другое" autocomplete="off"></div>
-
-<div class="q"><div class="n">Вопрос 7 из 10</div><h2>Что у вас уже есть для сайта?</h2><div class="h">Можно выбрать несколько</div>
-<div class="ch"><label><input type="checkbox" id="q7a" value="Логотип"><span>Логотип</span></label><label><input type="checkbox" id="q7b" value="Фото"><span>Фото</span></label><label><input type="checkbox" id="q7c" value="Видео"><span>Видео</span></label><label><input type="checkbox" id="q7d" value="Тексты"><span>Тексты</span></label><label><input type="checkbox" id="q7e" value="Расписание"><span>Расписание</span></label><label><input type="checkbox" id="q7f" value="Отзывы"><span>Отзывы</span></label><label><input type="checkbox" id="q7g" value="Пока ничего"><span>Пока ничего</span></label></div></div>
-
-<div class="q"><div class="n">Вопрос 8 из 10</div><h2>Какие сайты вам нравятся?</h2><div class="h">Пришлите ссылки и напишите, что понравилось. Что точно не хотите видеть?</div>
-<textarea id="q8" maxlength="600" placeholder="Ссылки и пара слов"></textarea></div>
-
-<div class="q"><div class="n">Вопрос 9 из 10</div><h2>Бюджет и сроки</h2>
-<input type="text" id="q9a" maxlength="60" placeholder="На какую сумму рассчитываете?" autocomplete="off">
-<input type="text" id="q9b" maxlength="60" placeholder="К какой дате нужен сайт?" autocomplete="off"></div>
-
-<div class="q"><div class="n">Вопрос 10 из 10</div><h2>Кто решает и кто будет обновлять сайт?</h2>
-<div class="h" style="margin-bottom:8px">Решение принимает</div>
-<div class="ch"><label><input type="radio" name="q10a" id="q10a1" value="Я один"><span>Я один</span></label><label><input type="radio" name="q10a" id="q10a2" value="Вместе с кем-то"><span>Вместе с кем-то</span></label></div>
-<div class="h" style="margin:14px 0 8px">Обновлять сайт</div>
-<div class="ch"><label><input type="radio" name="q10b" id="q10b1" value="Хочу сам"><span>Хочу сам</span></label><label><input type="radio" name="q10b" id="q10b2" value="Пусть делает студия"><span>Пусть делает студия</span></label><label><input type="radio" name="q10b" id="q10b3" value="Пока не знаю"><span>Пока не знаю</span></label></div></div>
-
-<style>
+.sub{color:var(--mut);font-size:14px;margin:14px 0 8px}
 .me{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 16px;margin-top:14px}
 .me h2{font-size:18px;margin-bottom:4px}
 .btn{display:flex;align-items:center;justify-content:center;width:100%;margin-top:14px;padding:16px;border-radius:14px;font-size:17px;font-weight:600;text-decoration:none;border:0;cursor:pointer;font-family:inherit;transition:transform .2s,box-shadow .2s}
@@ -105,6 +51,55 @@ input[type=text]:focus,textarea:focus{outline:none;border-color:var(--ac)}
 .ok{color:var(--ac);font-size:14px;margin-top:8px;min-height:20px}
 .note{color:var(--mut);font-size:13.5px;margin-top:16px;text-align:center}
 </style>
+</head>
+<body>
+<div class="w">
+<div class="eb">Tamam · бриф</div>
+<h1>Несколько вопросов о ваших медресе</h1>
+<p class="lead">10 коротких вопросов, на всё уйдёт около 5 минут. Где неудобно писать, ставьте галочки. На что не знаете ответ, оставьте пустым.</p>
+<div class="bar"><i id="pb"></i></div>
+<div class="cnt" id="pc">Заполнено 0 из 10</div>
+
+<div class="q"><div class="n">Вопрос 1 из 10</div><h2>Что поправить на сайте, который мы вам показали?</h2><div class="h">Можно выбрать несколько и описать</div>
+<div class="ch"><label><input type="checkbox" id="q1a" value="Тексты"><span>Тексты</span></label><label><input type="checkbox" id="q1b" value="Дизайн и цвета"><span>Дизайн и цвета</span></label><label><input type="checkbox" id="q1c" value="Фото"><span>Фото</span></label><label><input type="checkbox" id="q1d" value="Разделы и порядок"><span>Разделы и порядок</span></label><label><input type="checkbox" id="q1e" value="Контакты"><span>Контакты</span></label><label><input type="checkbox" id="q1f" value="Всё устраивает"><span>Всё устраивает</span></label></div>
+<textarea id="q1t" maxlength="700" placeholder="Что именно поправить"></textarea></div>
+
+<div class="q"><div class="n">Вопрос 2 из 10</div><h2>Как связать Аль-Калям и Ихсан на сайте?</h2><div class="h">Выберите одно</div>
+<div class="ch"><label><input type="radio" name="q2" id="q2a" value="Один сайт: Аль-Калям главный, Ихсан внутри"><span>Один сайт, Аль-Калям главный, Ихсан внутри</span></label><label><input type="radio" name="q2" id="q2b" value="Два отдельных сайта"><span>Два отдельных сайта</span></label><label><input type="radio" name="q2" id="q2c" value="Пока не знаю"><span>Пока не знаю</span></label></div></div>
+
+<div class="q"><div class="n">Вопрос 3 из 10</div><h2>Медресе в четырёх посёлках</h2><div class="h">В каких посёлках они находятся, какие адреса и что о каждом показать на сайте</div>
+<textarea id="q3" maxlength="700" placeholder="Посёлок, адрес, чем отличается"></textarea></div>
+
+<div class="q"><div class="n">Вопрос 4 из 10</div><h2>Какие направления есть в Аль-Калям?</h2><div class="h">Чем занимается школа и какую помощь оказывает мусульманам</div>
+<textarea id="q4" maxlength="700" placeholder="Перечислите направления"></textarea></div>
+
+<div class="q"><div class="n">Вопрос 5 из 10</div><h2>Преподаватели и индивидуальный подход</h2><div class="h">Показываем ли учителей на сайте?</div>
+<div class="ch"><label><input type="radio" name="q5" id="q5a" value="Да, с фото и описанием"><span>Да, с фото и описанием</span></label><label><input type="radio" name="q5" id="q5b" value="Да, только имена"><span>Да, только имена</span></label><label><input type="radio" name="q5" id="q5c" value="Нет"><span>Нет</span></label></div>
+<textarea id="q5t" maxlength="600" placeholder="Как у вас устроен индивидуальный подход к ученику?"></textarea></div>
+
+<div class="q"><div class="n">Вопрос 6 из 10</div><h2>Номера для заявок</h2><div class="h">Сейчас заявки приходят в WhatsApp и по звонку. Вы хотите добавить второй номер</div>
+<input type="text" id="q6a" maxlength="40" placeholder="Основной номер" autocomplete="off">
+<input type="text" id="q6b" maxlength="40" placeholder="Второй номер" autocomplete="off">
+<div class="sub">Куда принимать второй номер?</div>
+<div class="ch"><label><input type="radio" name="q6" id="q6c" value="WhatsApp"><span>WhatsApp</span></label><label><input type="radio" name="q6" id="q6d" value="Звонки"><span>Звонки</span></label><label><input type="radio" name="q6" id="q6e" value="И то и другое"><span>И то и другое</span></label></div></div>
+
+<div class="q"><div class="n">Вопрос 7 из 10</div><h2>Что ещё добавить на сайт?</h2><div class="h">Можно выбрать несколько</div>
+<div class="ch"><label><input type="checkbox" id="q7a" value="Расписание"><span>Расписание</span></label><label><input type="checkbox" id="q7b" value="Цены"><span>Цены</span></label><label><input type="checkbox" id="q7c" value="Запись онлайн"><span>Запись онлайн</span></label><label><input type="checkbox" id="q7d" value="Отзывы"><span>Отзывы</span></label><label><input type="checkbox" id="q7e" value="Новости и объявления"><span>Новости и объявления</span></label><label><input type="checkbox" id="q7f" value="Фотогалерея"><span>Фотогалерея</span></label><label><input type="checkbox" id="q7g" value="Карта и адреса"><span>Карта и адреса</span></label></div>
+<input type="text" id="q7t" maxlength="120" placeholder="Другое" autocomplete="off"></div>
+
+<div class="q"><div class="n">Вопрос 8 из 10</div><h2>Что у вас уже есть для сайта?</h2><div class="h">Можно выбрать несколько</div>
+<div class="ch"><label><input type="checkbox" id="q8a" value="Логотип"><span>Логотип</span></label><label><input type="checkbox" id="q8b" value="Фото"><span>Фото</span></label><label><input type="checkbox" id="q8c" value="Видео"><span>Видео</span></label><label><input type="checkbox" id="q8d" value="Тексты"><span>Тексты</span></label><label><input type="checkbox" id="q8e" value="Расписание"><span>Расписание</span></label><label><input type="checkbox" id="q8f" value="Пока ничего"><span>Пока ничего</span></label></div></div>
+
+<div class="q"><div class="n">Вопрос 9 из 10</div><h2>Бюджет и сроки</h2>
+<input type="text" id="q9a" maxlength="60" placeholder="На какую сумму рассчитываете?" autocomplete="off">
+<input type="text" id="q9b" maxlength="60" placeholder="К какой дате нужен сайт?" autocomplete="off"></div>
+
+<div class="q"><div class="n">Вопрос 10 из 10</div><h2>Кто решает и кто будет обновлять сайт?</h2>
+<div class="h" style="margin-bottom:8px">Решение принимает</div>
+<div class="ch"><label><input type="radio" name="q10a" id="q10a1" value="Я один"><span>Я один</span></label><label><input type="radio" name="q10a" id="q10a2" value="Вместе с кем-то"><span>Вместе с кем-то</span></label></div>
+<div class="sub">Обновлять сайт</div>
+<div class="ch"><label><input type="radio" name="q10b" id="q10b1" value="Хочу сам"><span>Хочу сам</span></label><label><input type="radio" name="q10b" id="q10b2" value="Пусть делает студия"><span>Пусть делает студия</span></label><label><input type="radio" name="q10b" id="q10b3" value="Пока не знаю"><span>Пока не знаю</span></label></div></div>
+
 <div class="me"><h2>Как к вам обращаться?</h2>
 <input type="text" id="nm" maxlength="60" placeholder="Ваше имя" autocomplete="name">
 <div class="err" id="er"></div>
@@ -121,14 +116,14 @@ function val(id){var e=$(id);return e?e.value.trim():""}
 function chk(ids){return ids.filter(function(i){return $(i).checked}).map(function(i){return $(i).value})}
 function rad(name){var e=document.querySelector('input[name="'+name+'"]:checked');return e?e.value:""}
 var Q=[
- ["1. Медресе",function(){var a=[val("q1a"),val("q1b"),rad("q1f")&&("филиалов: "+rad("q1f"))].filter(Boolean);return a.join(", ")}],
- ["2. Для кого сайт",function(){return chk(["q2a","q2b","q2c","q2d"]).concat(val("q2t")?[val("q2t")]:[]).join(", ")}],
- ["3. Направления и курсы",function(){return val("q3")}],
- ["4. Как записываются сейчас",function(){return chk(["q4a","q4b","q4c","q4d","q4e","q4f","q4g"]).join(", ")}],
- ["5. Частые вопросы",function(){return val("q5")}],
- ["6. Главное для сайта",function(){return [rad("q6"),val("q6t")].filter(Boolean).join(", ")}],
- ["7. Что уже есть",function(){return chk(["q7a","q7b","q7c","q7d","q7e","q7f","q7g"]).join(", ")}],
- ["8. Понравившиеся сайты",function(){return val("q8")}],
+ ["1. Что поправить на сайте",function(){return chk(["q1a","q1b","q1c","q1d","q1e","q1f"]).concat(val("q1t")?[val("q1t")]:[]).join(", ")}],
+ ["2. Аль-Калям и Ихсан",function(){return rad("q2")}],
+ ["3. Медресе в посёлках",function(){return val("q3")}],
+ ["4. Направления Аль-Калям",function(){return val("q4")}],
+ ["5. Преподаватели",function(){return [rad("q5")&&("на сайте: "+rad("q5")),val("q5t")&&("индивидуальный подход: "+val("q5t"))].filter(Boolean).join("; ")}],
+ ["6. Номера для заявок",function(){return [val("q6a")&&("основной: "+val("q6a")),val("q6b")&&("второй: "+val("q6b")),rad("q6")&&("второй номер для: "+rad("q6"))].filter(Boolean).join(", ")}],
+ ["7. Что добавить",function(){return chk(["q7a","q7b","q7c","q7d","q7e","q7f","q7g"]).concat(val("q7t")?[val("q7t")]:[]).join(", ")}],
+ ["8. Что уже есть",function(){return chk(["q8a","q8b","q8c","q8d","q8e","q8f"]).join(", ")}],
  ["9. Бюджет и сроки",function(){return [val("q9a")&&("бюджет: "+val("q9a")),val("q9b")&&("срок: "+val("q9b"))].filter(Boolean).join(", ")}],
  ["10. Решение и обновление",function(){return [rad("q10a")&&("решает: "+rad("q10a")),rad("q10b")&&("обновлять: "+rad("q10b"))].filter(Boolean).join(", ")}]
 ];
