@@ -227,14 +227,14 @@ footer a{color:#E5C16C;text-decoration:underline;text-underline-offset:3px}
       <article class="kpi"><span>Всего наборов</span><strong id="kTotal">0</strong></article>
       <article class="kpi"><span>Открытые сейчас</span><strong id="kOpen">0</strong></article>
       <article class="kpi"><span>В архиве</span><strong id="kArch">0</strong></article>
-      <article class="kpi"><span>Активных филиала</span><strong>2</strong></article>
+      <article class="kpi"><span>Направлений</span><strong>12</strong></article>
     </section>
 
     <section class="toolbar" aria-label="Фильтрация и поиск наборов">
-      <div class="seg" id="brFilter" role="group" aria-label="Фильтр по филиалам">
-        <button type="button" class="on" data-br="all">Все филиалы</button>
-        <button type="button" data-br="grozny">Грозный</button>
-        <button type="button" data-br="gudermes">Гудермес</button>
+      <div class="seg" id="brFilter" role="group" aria-label="Фильтр по формату">
+        <button type="button" class="on" data-br="all">Все форматы</button>
+        <button type="button" data-br="grozny">Очно</button>
+        <button type="button" data-br="online">Онлайн</button>
       </div>
       <div class="seg" id="stFilter" role="group" aria-label="Фильтр по статусу">
         <button type="button" class="on" data-st="all">Все статусы</button>
@@ -266,20 +266,16 @@ footer a{color:#E5C16C;text-decoration:underline;text-underline-offset:3px}
             <span class="sec-lbl">1. Данные группы</span>
             <div class="fgrid-2" style="margin-bottom:10px">
               <div class="fld">
-                <label for="gBranch">Филиал</label>
+                <label for="gBranch">Формат</label>
                 <select id="gBranch" required>
-                  <option value="grozny">Грозный (Ассиновская, 4)</option>
-                  <option value="gudermes">Гудермес (84-й Морской Бр., 37)</option>
+                  <option value="grozny">Очно, Грозный</option>
+                  <option value="online">Онлайн, только для женщин</option>
+                  <option value="both">Грозный и онлайн для женщин</option>
                 </select>
               </div>
               <div class="fld">
                 <label for="gDir">Направление</label>
-                <select id="gDir" required>
-                  <option value="Обучение чтению Корана">Обучение чтению Корана</option>
-                  <option value="Повышение квалификации учителей">Повышение квалификации учителей</option>
-                  <option value="Обучение на преподавание">Обучение на преподавание</option>
-                  <option value="Обучение на иджазу">Обучение на иджазу</option>
-                </select>
+                <select id="gDir" required><option value="Дети с 7 лет">Дети с 7 лет</option><option value="Чтение с нуля">Чтение с нуля</option><option value="Полный Коран">Полный Коран</option><option value="Тасхих">Тасхих</option><option value="Хифз: джуз Амма">Хифз: джуз Амма</option><option value="Хифз: весь Коран">Хифз: весь Коран</option><option value="Сарф и нахв">Сарф и нахв</option><option value="Арабский язык">Арабский язык</option><option value="Преподавательский курс">Преподавательский курс</option><option value="Преподавательский курс, 2 уровень">Преподавательский курс, 2 уровень</option><option value="Иджаза">Иджаза</option><option value="Методический курс">Методический курс</option></select>
               </div>
             </div>
             <div class="fld">
@@ -420,14 +416,47 @@ function applyTheme(t){D.documentElement.dataset.theme=t;ls('aljazariy-theme',t)
 applyTheme(D.documentElement.dataset.theme==='dark'?'dark':'light');
 $('#themeBtn').onclick=function(){applyTheme(D.documentElement.dataset.theme==='dark'?'light':'dark')};
 
-var STORE_KEY='aljazariy-enrollments-v2';
+var STORE_KEY='aljazariy-enrollments-v3';
+/* 12 направлений центра: сроки прислал центр 21.12 */
+var DIRS={
+  'Дети с 7 лет':{cat:'kids',dur:'срок уточнит администратор'},
+  'Чтение с нуля':{cat:'adult',dur:'7-8 месяцев'},
+  'Полный Коран':{cat:'adult',dur:'10 месяцев'},
+  'Тасхих':{cat:'adult',dur:'индивидуально: 3 месяца, 6 месяцев или год'},
+  'Хифз: джуз Амма':{cat:'adult',dur:'индивидуально'},
+  'Хифз: весь Коран':{cat:'adult',dur:'индивидуально, от полутора лет'},
+  'Сарф и нахв':{cat:'adult',dur:'долгий курс, срок не определён'},
+  'Арабский язык':{cat:'adult',dur:'срок не определён'},
+  'Преподавательский курс':{cat:'teach',dur:'6 месяцев'},
+  'Преподавательский курс, 2 уровень':{cat:'teach',dur:'6 месяцев'},
+  'Иджаза':{cat:'teach',dur:'год-полтора, индивидуально'},
+  'Методический курс':{cat:'teach',dur:'сейчас не ведётся'}
+};
+var FMT={grozny:'Очно, Грозный (Ассиновская, 4)',online:'Онлайн (только для женщин)',both:'Грозный и онлайн для женщин'};
+function dplus(n){var d=new Date();d.setDate(d.getDate()+n);return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
+function mk(id,br,dir,title,schedule,days,closed){return {id:id,branch:br,branchName:FMT[br==='online'?'online':'grozny'],dir:dir,title:title,schedule:schedule,deadline:dplus(days),manualClosed:!!closed}}
 var DEFAULTS=[
-  {id:1,branch:'grozny',branchName:'Грозный (Ассиновская, 4)',dir:'Обучение чтению Корана',title:'Чтение Корана с нуля',schedule:'Пн, Ср, Пт · 18:00-19:30 (пример)',deadline:'2026-12-25',manualClosed:false},
-  {id:2,branch:'gudermes',branchName:'Гудермес (84-й Морской Бригады, 37)',dir:'Обучение чтению Корана',title:'Таджвид и исправление чтения',schedule:'Вт, Чт, Сб · 14:00-15:30 (пример)',deadline:'2026-12-28',manualClosed:false},
-  {id:3,branch:'grozny',branchName:'Грозный (Ассиновская, 4)',dir:'Повышение квалификации учителей',title:'Повышение квалификации учителей',schedule:'Сб · 10:00-13:00 (пример)',deadline:'2026-12-30',manualClosed:false},
-  {id:4,branch:'grozny',branchName:'Грозный (Ассиновская, 4)',dir:'Обучение на преподавание',title:'Подготовка преподавателей (осенний поток)',schedule:'Пн, Ср · 16:00-17:30 (пример)',deadline:'2026-11-30',manualClosed:false}
+  mk(1,'grozny','Дети с 7 лет','Коран для детей с 7 лет (мальчики)','Вт, Чт, Сб · 10:00-11:30 (пример)',9),
+  mk(15,'grozny','Дети с 7 лет','Коран для детей с 7 лет (девочки)','Пн, Ср, Пт · 14:00-15:30 (пример)',11),
+  mk(2,'grozny','Чтение с нуля','Чтение Корана с нуля (мужская группа)','Пн, Ср, Пт · 17:00-18:30 (пример)',5),
+  mk(3,'both','Чтение с нуля','Чтение Корана с нуля (женская группа)','Вт, Чт · 11:00-12:30 (пример)',12),
+  mk(4,'both','Полный Коран','Полный Коран (женская группа)','Пн, Ср · 14:00-15:30 (пример)',10),
+  mk(5,'online','Тасхих','Тасхих: исправление чтения','Вт, Пт · 11:00-12:00 (пример)',14),
+  mk(6,'grozny','Хифз: джуз Амма','Хифз: джуз Амма','Пн, Ср, Пт · 15:00-16:00 (пример)',8),
+  mk(7,'grozny','Хифз: весь Коран','Хифз: весь Коран','Пн, Вт, Ср, Чт, Пт · 10:00-12:00 (пример)',15),
+  mk(8,'grozny','Сарф и нахв','Сарф и нахв','Вт, Чт · 17:30-19:00 (пример)',11),
+  mk(9,'grozny','Арабский язык','Арабский язык','Сб · 12:00-14:00 (пример)',13),
+  mk(10,'both','Преподавательский курс','Преподавательский курс','Вт, Пт · 16:00-17:30 (пример)',7),
+  mk(11,'grozny','Преподавательский курс, 2 уровень','Преподавательский курс, 2 уровень','Сб · 10:00-12:00 (пример)',16),
+  mk(12,'grozny','Иджаза','Иджаза','Индивидуальный график с устазом',20),
+  mk(13,'grozny','Методический курс','Методический курс','Сейчас не ведётся',-30,true),
+  mk(14,'grozny','Преподавательский курс','Преподавательский курс (осенний поток)','Пн, Ср · 16:00-17:30 (пример)',-21)
 ];
-
+function isOnlineItem(x){return x.branch==='online'||x.branch==='both'}
+function dirCat(x){return (DIRS[x.dir]||{cat:'adult'}).cat}
+function dirDur(x){return (DIRS[x.dir]||{dur:''}).dur}
+function fmtShortLabel(x){return x.branch==='online'?'Онлайн · только для женщин':(x.branch==='both'?'Грозный и онлайн для женщин':'Грозный · Ассиновская, 4')}
+function maleOrKids(title,dir){return /мужск|мужчин/i.test(title||'')||(DIRS[dir]&&DIRS[dir].cat==='kids')}
 function load(){
   try{var raw=ls(STORE_KEY);if(raw){var arr=JSON.parse(raw);if(Array.isArray(arr))return arr}}catch(_){}
   return DEFAULTS.map(function(x){return Object.assign({},x)});
@@ -442,7 +471,7 @@ function todayISO(){var d=new Date(),y=d.getFullYear(),m=String(d.getMonth()+1).
 function fmtDate(iso){if(!iso)return '';var p=iso.split('-');return p.length===3?p[2]+'.'+p[1]+'.'+p[0]:iso}
 function fmtShort(iso){if(!iso)return '';var p=iso.split('-');return p.length===3?p[2]+'.'+p[1]:iso}
 function isArchived(x){return !!x.manualClosed||(x.deadline&&x.deadline<todayISO())}
-function branchLabel(b){return b==='gudermes'?'Гудермес (84-й Морской Бригады, 37)':'Грозный (Ассиновская, 4)'}
+function branchLabel(b){return b==='online'?'Онлайн, только для женщин':(b==='both'?'Грозный и онлайн для женщин':'Очно, Грозный (Ассиновская, 4)')}
 
 function showToast(msg){
   var el=$('#toast');el.textContent=msg;el.classList.add('on');
@@ -458,7 +487,8 @@ function render(){
 
   var q=filter.q.trim().toLowerCase();
   var list=items.filter(function(x){
-    if(filter.br!=='all'&&x.branch!==filter.br)return false;
+    if(filter.br==='online'&&!isOnlineItem(x))return false;
+    if(filter.br==='grozny'&&x.branch==='online')return false;
     var arch=isArchived(x);
     if(filter.st==='open'&&arch)return false;
     if(filter.st==='arch'&&!arch)return false;
@@ -479,7 +509,7 @@ function render(){
       +  '<div class="ac-top"><span class="ac-br">'+esc(branchLabel(x.branch))+'</span><span class="st '+(arch?'arch':'open')+'">'+(arch?'Архив':'Открыт')+'</span></div>'
       +  '<h2 class="ac-title">'+esc(x.title)+'</h2>'
       +  '<div class="ac-meta">'
-      +    '<div><strong>Направление:</strong> '+esc(x.dir)+'</div>'
+      +    '<div><strong>Направление:</strong> '+esc(x.dir)+' ('+esc(dirDur(x))+')</div>'
       +    '<div><strong>График:</strong> '+esc(x.schedule)+'</div>'
       +    '<div><strong>Статус даты:</strong> '+esc(reason)+'</div>'
       +  '</div>'
@@ -592,7 +622,7 @@ function renderDayButtons(){
   $$('#wPresets button').forEach(function(b){b.classList.toggle('on',b.dataset.days===key)});
 }
 function updateBuilderPreview(){
-  var br=$('#gBranch').value==='gudermes'?'Гудермес · 84-й Морской Бр., 37':'Грозный · Ассиновская, 4';
+  var br=branchLabel($('#gBranch').value);
   var arch=$('#gClosed').checked||(builder.deadline<todayISO());
   $('#pvBr').textContent=br;
   $('#pvSt').className='st '+(arch?'arch':'open');
@@ -668,10 +698,10 @@ function openModal(item){
   $('#modalTitle').textContent=item?'Редактировать набор':'Добавить новый набор';
   $('#gId').value=item?item.id:'';
   $('#gBranch').value=item?item.branch:'grozny';
-  $('#gDir').value=item?item.dir:'Обучение чтению Корана';
+  $('#gDir').value=item?item.dir:'Чтение с нуля';
   $('#gTitle').value=item?item.title:'';
   $('#gClosed').checked=!!(item&&item.manualClosed);
-  parseScheduleIntoBuilder(item?item.schedule:'Пн, Ср, Пт · 18:00-19:30');
+  parseScheduleIntoBuilder(item?item.schedule:'Пн, Ср, Пт · 17:00-18:30');
   calObj.setISO(item?item.deadline:'2026-12-31');
   updateBuilderPreview();
   mod.classList.add('on');
@@ -689,10 +719,11 @@ $('#groupForm').onsubmit=function(e){
   var br=$('#gBranch').value;
   var title=$('#gTitle').value.trim();
   if(!title)return;
+  if(br!=='grozny'&&maleOrKids(title,$('#gDir').value)){showToast('Онлайн только для женщин: для мужской или детской группы выберите «Очно, Грозный»');$('#gBranch').focus();return}
   var obj={
     id:id||Date.now(),
     branch:br,
-    branchName:branchLabel(br),
+    branchName:FMT[br==='online'?'online':'grozny'],
     dir:$('#gDir').value,
     title:title,
     schedule:buildScheduleString(),
