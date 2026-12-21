@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ориенттир: 10 языков и подготовка к ОГЭ/ЕГЭ во Владикавказе (демо-концепт)</title>
+<meta name="description" content="Демо-концепт сайта лингвистического центра «Ориенттир», Владикавказ, Ватутина 58: подбор группы, расписание, цены, запись и помощник.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:title" content="Ориенттир: языки и ОГЭ/ЕГЭ во Владикавказе">
+<meta property="og:description" content="Выберите язык и группу за минуту: время, цена и запись в одном месте. Демо-концепт Tamam.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tamam: демо">
+<meta property="og:image" content="https://tamam-demos.website.yandexcloud.net/orienttir/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F3F5F0" id="themeColor">
+<meta property="og:url" content="https://tamam-demos.website.yandexcloud.net/orienttir/">
+<meta property="og:locale" content="ru_RU">
+<script>
+(function(){var t;try{t=localStorage.getItem('orienttir-theme')}catch(e){}
+if(t!=='light'&&t!=='dark')t=(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';
+document.documentElement.setAttribute('data-theme',t);
+var m=document.getElementById('themeColor');if(m)m.content=t==='dark'?'#0E1613':'#F3F5F0'})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600;700&family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Тема из мира клиента: горы Владикавказа. Светлая: утро и хвоя. Тёмная: ночь в горах. */
+:root,[data-theme="light"]{
+  --bg:#F3F5F0; --bg-2:#E7ECE4; --surface:#FFFFFF; --surface-2:#F8FAF6;
+  --ink:#14201B; --ink-2:#4A5852; --line:#D9E0D6; --line-2:#C5CFC2;
+  --pine:#1D5A47; --pine-h:#164838; --on-pine:#FFFFFF; --pine-soft:#DCEBE3;
+  --sun:#F0B23A; --on-sun:#14201B;
+  --ok:#17603F; --ok-bg:#DDF1E6; --warn:#7A4A00; --warn-bg:#FFEFC7; --err:#B3261E;
+  --ridge:#1D5A47; --ridge-2:#A9C2B4; --snow:#FFFFFF;
+  --sh:0 1px 2px rgba(20,32,27,.05),0 6px 20px rgba(20,32,27,.06);
+  --sh-h:0 2px 6px rgba(20,32,27,.08),0 16px 40px rgba(20,32,27,.12);
+  --shade:rgba(20,32,27,.4);
+}
+[data-theme="dark"]{
+  --bg:#0E1613; --bg-2:#131E1A; --surface:#17231F; --surface-2:#1C2A25;
+  --ink:#E9F0EB; --ink-2:#A6B6AE; --line:#263731; --line-2:#34483F;
+  --pine:#8AD7B3; --pine-h:#A6E4C6; --on-pine:#0B1411; --pine-soft:#1D3A2E;
+  --sun:#F3C254; --on-sun:#14201B;
+  --ok:#9BE3BF; --ok-bg:#183A2B; --warn:#F3C969; --warn-bg:#382C11; --err:#FF9B8F;
+  --ridge:#2F6B55; --ridge-2:#1E3A30; --snow:#E9F0EB;
+  --sh:0 1px 2px rgba(0,0,0,.3),0 6px 20px rgba(0,0,0,.25);
+  --sh-h:0 2px 6px rgba(0,0,0,.35),0 16px 40px rgba(0,0,0,.4);
+  --shade:rgba(0,0,0,.55);
+}
+:root{
+  --r-s:10px; --r:16px; --r-l:24px;
+  --f-head:"Unbounded",system-ui,sans-serif; --f-body:"Onest",system-ui,-apple-system,sans-serif;
+  --z-head:40; --z-fab:60; --z-shade:65; --z-panel:70;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 var(--f-body);overflow-x:hidden}
+svg{display:block;max-width:100%}
+a{color:inherit}
+button,input,select{font:inherit;color:inherit}
+h1,h2,h3{font-family:var(--f-head);line-height:1.1;margin:0;text-wrap:balance}
+h2{font-size:clamp(26px,6.2vw,48px);font-weight:600}
+h3{font-size:17px;font-weight:600;line-height:1.25}
+p{margin:0;text-wrap:pretty}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 20px}
+@media(min-width:768px){.wrap{padding:0 32px}}
+section{padding:72px 0}
+@media(min-width:900px){section{padding:120px 0}}
+.sub{color:var(--ink-2);font-size:18px;margin-top:14px;max-width:560px}
+.skip{position:absolute;left:12px;top:-60px;z-index:100;background:var(--pine);color:var(--on-pine);padding:10px 14px;border-radius:var(--r-s)}
+.skip:focus{top:12px}
+:focus-visible{outline:3px solid var(--pine);outline-offset:3px;border-radius:8px}
+.num{font-variant-numeric:tabular-nums}
+
+.demo-bar{background:var(--sun);color:var(--on-sun);font-size:14px;font-weight:500;text-align:center;padding:8px 16px;line-height:1.35}
+
+/* шапка без blur: прокрутка остаётся плавной */
+header.top{position:sticky;top:0;z-index:var(--z-head);background:var(--bg);border-bottom:1px solid transparent;transition:border-color .2s}
+header.top.scrolled{border-color:var(--line)}
+.top .wrap{display:flex;align-items:center;gap:8px;height:68px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;min-width:0;margin-right:auto}
+.logo svg{width:38px;height:38px;flex:none}
+.logo b{font-family:var(--f-head);font-weight:600;font-size:18px;white-space:nowrap}
+nav.menu{display:none;gap:2px}
+nav.menu a{text-decoration:none;padding:10px 14px;border-radius:999px;font-weight:500;color:var(--ink-2);transition:background-color .15s,color .15s}
+@media(min-width:960px){nav.menu{display:flex}}
+.theme{width:44px;height:44px;flex:none;border-radius:50%;border:1px solid var(--line);background:var(--surface);cursor:pointer;display:grid;place-items:center;transition:transform .15s ease-out,border-color .15s}
+.theme svg{width:20px;height:20px}
+.theme .moon{display:none}
+[data-theme="dark"] .theme .sun{display:none}
+[data-theme="dark"] .theme .moon{display:block}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:14px 26px;border-radius:999px;border:0;cursor:pointer;font-weight:600;font-size:17px;text-decoration:none;white-space:nowrap;transition:transform .15s ease-out,box-shadow .15s,background-color .15s,border-color .15s,color .15s}
+.btn-main{background:var(--pine);color:var(--on-pine);box-shadow:var(--sh)}
+.btn-main:active{transform:translateY(0) scale(.98)}
+.btn-line{background:transparent;color:var(--ink);border:1.5px solid var(--line-2)}
+.btn-s{min-height:44px;padding:10px 18px;font-size:15px}
+.top .btn-s{display:none}
+@media(min-width:520px){.top .btn-s{display:inline-flex}}
+
+/* первый экран */
+.hero{padding:40px 0 64px;overflow:hidden}
+.hero-grid{display:grid;gap:40px}
+@media(min-width:960px){.hero{padding:72px 0 112px}.hero-grid{grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);align-items:center;gap:56px}}
+.place{display:inline-flex;align-items:center;gap:8px;font-size:15px;color:var(--ink-2);font-weight:500}
+.place svg{width:18px;height:18px;color:var(--pine)}
+.hero h1{font-size:clamp(30px,8.4vw,64px);font-weight:700;margin-top:18px;letter-spacing:-.02em}
+.hero .sub{font-size:clamp(17px,2.2vw,20px)}
+.hero .btn{margin-top:32px;width:100%}
+@media(min-width:520px){.hero .btn{width:auto}}
+.facts{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 0;padding:0;list-style:none}
+.facts li{font-size:15px;padding:8px 14px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink-2)}
+.facts b{color:var(--ink);font-weight:600}
+
+/* смелый элемент: горный хребет, по которому идёт маршрут из языков */
+.ridge{position:relative;margin:0;max-width:560px;width:100%;justify-self:center}
+.ridge svg{width:100%;height:auto;aspect-ratio:5/4;overflow:visible}
+.ridge .m1{fill:var(--ridge-2)}
+.ridge .m2{fill:var(--ridge)}
+.ridge .snow{fill:var(--snow)}
+.ridge .path{fill:none;stroke:var(--sun);stroke-width:4;stroke-linecap:round;stroke-dasharray:1 12}
+.ridge .stop circle{fill:var(--surface);stroke:var(--sun);stroke-width:3}
+.ridge .stop text{font:600 13px var(--f-head);fill:var(--ink);text-anchor:middle;dominant-baseline:central}
+.ridge .stop{opacity:0;transform:translateY(8px);transform-box:fill-box;animation:pop .4s ease-out forwards}
+@keyframes pop{to{opacity:1;transform:none}}
+.ridge figcaption{position:relative;margin:-28px 0 0 auto;width:fit-content;background:var(--surface);border:1px solid var(--line);box-shadow:var(--sh);border-radius:var(--r);padding:12px 16px;font-size:14px;color:var(--ink-2);max-width:230px}
+.ridge figcaption b{display:block;color:var(--ink);font-size:16px}
+
+/* подбор группы */
+.pick{background:var(--surface)}
+.step-t{display:flex;align-items:center;gap:12px;font-family:var(--f-head);font-weight:600;font-size:18px;margin:44px 0 16px}
+.step-t span{width:34px;height:34px;flex:none;border-radius:50%;background:var(--pine-soft);color:var(--pine);display:grid;place-items:center;font-size:14px}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+@media(min-width:640px){.tiles{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:1000px){.tiles{grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}}
+.tile{position:relative;cursor:pointer;text-align:left;background:var(--surface-2);border:1.5px solid var(--line);border-radius:var(--r);padding:14px;min-height:112px;display:flex;flex-direction:column;gap:6px;transition:transform .15s ease-out,box-shadow .15s,border-color .15s,background-color .15s}
+.tile .code{width:36px;height:36px;border-radius:10px;background:var(--bg-2);display:grid;place-items:center;font:600 13px var(--f-head);color:var(--pine);transition:background-color .15s,color .15s}
+.tile b{font-weight:600;font-size:16px;line-height:1.2;overflow-wrap:normal;word-break:normal;hyphens:manual}
+@media(max-width:359px){.tile{padding:12px}.tile b{font-size:14.5px}}
+.tile small{font-size:14px;color:var(--ink-2);margin-top:auto}
+.tile[aria-pressed="true"]{border-color:var(--pine);background:var(--pine-soft)}
+.tile[aria-pressed="true"] small{color:var(--ink)}
+.tile[aria-pressed="true"] .code{background:var(--pine);color:var(--on-pine)}
+.tile[aria-pressed="true"]::after{content:"";position:absolute;top:12px;right:12px;width:20px;height:20px;border-radius:50%;background:var(--pine) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5.5 10.5l3 3 6-7' fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/100% no-repeat}
+[data-theme="dark"] .tile[aria-pressed="true"]::after{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5.5 10.5l3 3 6-7' fill='none' stroke='%230B1411' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.seg{display:flex;flex-wrap:wrap;gap:8px}
+.seg button{min-height:46px;padding:10px 18px;border-radius:999px;border:1.5px solid var(--line);background:var(--surface-2);cursor:pointer;font-weight:500;font-size:16px;transition:border-color .15s,background-color .15s,color .15s}
+.seg button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.results{display:grid;gap:12px;margin-top:28px}
+@media(min-width:900px){.results{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}}
+.g{background:var(--bg);border:1px solid var(--line);border-radius:var(--r);padding:20px;display:flex;flex-direction:column;gap:8px;animation:rise .2s ease-out both;transition:transform .15s ease-out,box-shadow .15s,border-color .15s}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.g h3{overflow-wrap:anywhere;margin-top:4px}
+.g .when b{font-weight:600}
+.g .who{font-size:15px;color:var(--ink-2)}
+.g .foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:auto;padding-top:8px;flex-wrap:wrap}
+.g .pr{font-weight:700;font-size:18px}
+.g .ex{font-size:14px;color:var(--warn)}
+.badge{align-self:flex-start;font-size:14px;font-weight:600;padding:5px 11px;border-radius:999px;white-space:nowrap}
+.b-ok{background:var(--ok-bg);color:var(--ok)}
+.b-warn{background:var(--warn-bg);color:var(--warn)}
+.more{margin-top:16px}
+.empty{padding:28px;border:1.5px dashed var(--line-2);border-radius:var(--r);text-align:center;color:var(--ink-2);display:grid;gap:14px;justify-items:center}
+
+/* цены */
+.prices-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:36px}
+@media(min-width:900px){.prices-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}}
+.pc{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:18px;display:flex;flex-direction:column;gap:6px;min-width:0;transition:transform .15s ease-out,box-shadow .15s}
+.pc span{font-size:15px;color:var(--ink-2)}
+.pc b{font-family:var(--f-head);font-weight:600;font-size:clamp(18px,4.6vw,30px);line-height:1.15}
+.pc small{font-size:14px;color:var(--ink-2)}
+details.all{margin-top:16px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+details.all summary{list-style:none;cursor:pointer;padding:18px 20px;font-weight:600;display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:56px;transition:background-color .15s}
+details.all summary::-webkit-details-marker{display:none}
+details.all summary svg{width:20px;height:20px;flex:none;transition:transform .2s ease-out}
+details.all[open] summary svg{transform:rotate(180deg)}
+.plist{display:grid;padding:0 20px 8px}
+@media(min-width:700px){.plist{grid-template-columns:1fr 1fr;column-gap:40px}}
+.plist div{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-top:1px solid var(--line);font-size:16px}
+.plist div b{font-weight:600;white-space:nowrap}
+.plist em{font-style:normal;font-size:13px;color:var(--warn);display:block}
+.pay{padding:14px 20px 20px;color:var(--ink-2);font-size:15px;border-top:1px solid var(--line)}
+
+/* запись */
+.book{background:var(--bg-2)}
+.book-grid{display:grid;gap:32px}
+@media(min-width:960px){.book-grid{grid-template-columns:.85fr 1.15fr;gap:64px;align-items:center}}
+form.card{background:var(--surface);border-radius:var(--r-l);box-shadow:var(--sh);padding:22px;display:grid;gap:16px}
+@media(min-width:600px){form.card{padding:32px;grid-template-columns:1fr 1fr}.full{grid-column:1/-1}}
+.fld{display:grid;gap:6px;min-width:0}
+.fld label{font-weight:600;font-size:15px}
+.fld input,.fld select{width:100%;min-height:52px;padding:12px 14px;border-radius:var(--r-s);border:1.5px solid var(--line-2);background-color:var(--surface-2);font-size:16px;transition:border-color .15s,box-shadow .15s}
+.fld select{appearance:none;-webkit-appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 8l5 5 5-5' fill='none' stroke='%23889890' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center;background-size:20px;padding-right:40px}
+.fld input::placeholder{color:var(--ink-2);opacity:.75}
+.fld input:focus,.fld select:focus{outline:none;border-color:var(--pine);box-shadow:0 0 0 3px var(--pine-soft)}
+.err{font-size:14px;color:var(--err);display:none}
+.fld.bad input,.fld.bad select{border-color:var(--err)}
+.fld.bad .err{display:block}
+.phone{display:flex}
+.phone .code{display:flex;align-items:center;padding:0 14px;border:1.5px solid var(--line-2);border-right:0;border-radius:var(--r-s) 0 0 var(--r-s);background:var(--bg-2);font-weight:600}
+.phone input{border-radius:0 var(--r-s) var(--r-s) 0}
+form .btn{width:100%}
+
+/* что видит администратор */
+.admin-grid{display:grid;gap:32px;margin-top:40px}
+@media(min-width:900px){.admin-grid{grid-template-columns:1fr 1fr;gap:64px;align-items:center}}
+.ticket{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-l);box-shadow:var(--sh);padding:22px;max-width:520px;transition:transform .15s ease-out,box-shadow .15s}
+.ticket .th{display:flex;justify-content:space-between;align-items:center;gap:8px;font-weight:600}
+.ticket dl{display:grid;grid-template-columns:auto 1fr;gap:10px 16px;margin:18px 0 0}
+.ticket dt{color:var(--ink-2);font-size:15px}
+.ticket dd{margin:0;font-weight:600;overflow-wrap:anywhere}
+.big{font-family:var(--f-head);font-weight:600;font-size:clamp(22px,4.4vw,36px);line-height:1.2;text-wrap:balance}
+
+/* контакты */
+.cont-grid{display:grid;gap:16px;margin-top:40px}
+@media(min-width:900px){.cont-grid{grid-template-columns:1fr 1fr;gap:24px}}
+.cbox{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-l);padding:24px;display:grid;gap:18px;align-content:start}
+.cbox .it span{display:block;font-size:15px;color:var(--ink-2)}
+.cbox .it b{font-weight:600;font-size:18px}
+.map{border-radius:var(--r-l);min-height:260px;background:var(--pine-soft);position:relative;overflow:hidden;display:flex;align-items:flex-end;padding:20px;text-decoration:none;transition:transform .15s ease-out,box-shadow .15s}
+.map svg{position:absolute;inset:0;width:100%;height:100%}
+
+footer{padding:36px 0 120px;font-size:15px;color:var(--ink-2);border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between}
+footer b{color:var(--ink)}
+
+/* помощник */
+.fab{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:var(--z-fab);display:flex;align-items:center;gap:10px;min-height:56px;padding:8px 20px 8px 8px;border-radius:999px;border:0;cursor:pointer;background:var(--ink);color:var(--bg);font-weight:600;font-size:16px;box-shadow:var(--sh-h);transition:transform .15s ease-out}
+.fab .av{width:40px;height:40px;border-radius:50%;background:var(--sun);color:var(--on-sun);display:grid;place-items:center}
+.fab .dot{position:absolute;top:6px;left:38px;width:12px;height:12px;border-radius:50%;background:#E5533D;border:2px solid var(--ink);display:none}
+.fab.ping .dot{display:block}
+.bubble{position:fixed;right:16px;bottom:calc(84px + env(safe-area-inset-bottom));z-index:var(--z-fab);max-width:min(290px,calc(100vw - 32px));background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:18px 18px 4px 18px;box-shadow:var(--sh-h);padding:14px 40px 14px 16px;font-size:16px;opacity:0;transform:translateY(10px) scale(.96);transform-origin:bottom right;pointer-events:none;transition:opacity .2s ease-out,transform .2s ease-out}
+.bubble.on{opacity:1;transform:none;pointer-events:auto}
+.bubble .x{position:absolute;top:4px;right:4px;width:36px;height:36px;border:0;background:none;cursor:pointer;border-radius:50%;font-size:20px;color:var(--ink-2)}
+.bubble .go{display:inline-block;margin-top:8px;border:0;background:none;padding:0;cursor:pointer;color:var(--pine);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.panel{position:fixed;z-index:var(--z-panel);left:0;right:0;bottom:0;max-height:min(85dvh,640px);background:var(--surface);color:var(--ink);border-radius:22px 22px 0 0;box-shadow:var(--sh-h);display:flex;flex-direction:column;transform:translateY(105%);transition:transform .25s ease-out;visibility:hidden}
+.panel.on{transform:none;visibility:visible}
+@media(min-width:600px){.panel{left:auto;right:20px;bottom:20px;width:380px;border-radius:22px;border:1px solid var(--line);transform:translateY(16px) scale(.97);opacity:0;transform-origin:bottom right;transition:transform .2s ease-out,opacity .2s ease-out}.panel.on{opacity:1;transform:none}}
+.p-head{display:flex;align-items:center;gap:12px;padding:14px 16px;border-bottom:1px solid var(--line)}
+.p-head .av{width:38px;height:38px;border-radius:50%;background:var(--sun);color:var(--on-sun);display:grid;place-items:center;flex:none}
+.p-head b{font-size:16px}
+.p-head .x{margin-left:auto;width:44px;height:44px;border:0;background:var(--bg-2);border-radius:50%;cursor:pointer;font-size:22px;color:var(--ink)}
+.p-body{padding:16px;overflow-y:auto;display:flex;flex-direction:column;gap:10px;flex:1;overscroll-behavior:contain}
+.msg{max-width:88%;padding:10px 14px;border-radius:16px;font-size:16px;animation:rise .2s ease-out both;overflow-wrap:anywhere}
+.msg.bot{background:var(--bg-2);border-bottom-left-radius:4px}
+.msg.me{background:var(--pine);color:var(--on-pine);align-self:flex-end;border-bottom-right-radius:4px}
+.opts{display:flex;flex-wrap:wrap;gap:8px;padding:12px 16px calc(14px + env(safe-area-inset-bottom));border-top:1px solid var(--line)}
+.opt:disabled{opacity:.6;cursor:default}
+.opt{min-height:44px;padding:9px 16px;border-radius:999px;border:1.5px solid var(--line-2);background:var(--surface);cursor:pointer;font-size:15px;font-weight:500;transition:border-color .15s,background-color .15s}
+.shade{position:fixed;inset:0;background:var(--shade);z-index:var(--z-shade);opacity:0;pointer-events:none;transition:opacity .2s}
+.shade.on{opacity:1;pointer-events:auto}
+@media(min-width:600px){.shade{display:none}}
+
+dialog{border:0;border-radius:var(--r-l);padding:0;max-width:min(460px,calc(100vw - 24px));width:100%;box-shadow:var(--sh-h);background:var(--surface);color:var(--ink)}
+dialog::backdrop{background:var(--shade)}
+.dlg{padding:24px;display:grid;gap:14px}
+.dlg p{color:var(--ink-2);font-size:15px}
+.wa{background:var(--ok-bg);color:var(--ink);border-radius:var(--r);padding:14px;white-space:pre-wrap;font-size:15px;overflow-wrap:anywhere}
+
+.btn:active,.tile:active,.seg button:active,.opt:active,.theme:active{transform:scale(.97)}
+.fld select{color:var(--ink)}
+#admin,#contacts{content-visibility:auto;contain-intrinsic-size:auto 800px}
+.map{display:block;padding:0;min-height:300px}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.mapwrap{display:grid;gap:12px;align-content:start}
+.maplink{justify-self:start}
+.fab.hide,.bubble.hide{opacity:0;pointer-events:none;transform:translateY(12px)}
+.fab{transition:transform .15s ease-out,opacity .15s}
+.no-tr *,.no-tr *::before,.no-tr *::after{transition:none!important}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .ridge .stop{opacity:1;transform:none}
+}
+@media (hover:hover) and (pointer:fine){
+  nav.menu a:hover{background:var(--bg-2);color:var(--ink)}
+  .theme:hover{border-color:var(--pine);transform:rotate(-14deg)}
+  .btn-main:hover{background:var(--pine-h);transform:translateY(-2px);box-shadow:var(--sh-h)}
+  .btn-line:hover{border-color:var(--pine);color:var(--pine);transform:translateY(-2px)}
+  .tile:hover{transform:translateY(-3px);box-shadow:var(--sh-h);border-color:var(--line-2)}
+  .tile:hover .code{background:var(--pine);color:var(--on-pine)}
+  .seg button:hover{border-color:var(--pine)}
+  .g:hover{transform:translateY(-3px);box-shadow:var(--sh-h);border-color:var(--line-2)}
+  .pc:hover{transform:translateY(-3px);box-shadow:var(--sh-h)}
+  details.all summary:hover{background:var(--surface-2)}
+  .fld input:hover,.fld select:hover{border-color:var(--pine)}
+  .ticket:hover{transform:translateY(-3px) rotate(-.4deg);box-shadow:var(--sh-h)}
+  .fab:hover{transform:translateY(-3px)}
+  .bubble .x:hover{background:var(--bg-2)}
+  .p-head .x:hover{background:var(--line)}
+  .opt:hover{border-color:var(--pine);background:var(--pine-soft)}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Перейти к содержимому</a>
+<div class="demo-bar" role="note">Демо-концепт Tamam, расписание, цены и места примерные</div>
+
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="logo" href="#hero" aria-label="Ориенттир, в начало">
+      <svg viewBox="0 0 38 38" aria-hidden="true"><rect width="38" height="38" rx="11" fill="var(--pine)"/><path d="M6 29 15 15l5 7 4-5 8 12z" fill="var(--on-pine)"/><circle cx="28" cy="10" r="3" fill="var(--sun)"/></svg>
+      <b>Ориенттир</b>
+    </a>
+    <nav class="menu" aria-label="Разделы">
+      <a href="#pick">Группы</a><a href="#prices">Цены</a><a href="#contacts">Контакты</a>
+    </nav>
+    <button class="theme" id="theme" type="button" aria-label="Тёмная тема">
+      <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+      <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>
+    </button>
+    <a class="btn btn-main btn-s" href="#book">Записаться</a>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Владикавказ, Ватутина 58</span>
+      <h1>10 языков и подготовка к ОГЭ/ЕГЭ во Владикавказе</h1>
+      <p class="sub">Группы для детей с 6 лет, подростков и взрослых. Выберите язык и сразу увидите время и цену.</p>
+      <a class="btn btn-main" href="#pick">Подобрать группу</a>
+      <ul class="facts">
+        <li><b>4,5</b> на Яндекс Картах</li>
+        <li>Очно и онлайн</li>
+        <li>Есть лифт и парковка</li>
+      </ul>
+    </div>
+    <figure class="ridge" aria-hidden="true">
+      <svg viewBox="0 0 500 400">
+        <path class="m1" d="M0 330 70 230 120 270 200 150 260 220 330 120 400 210 450 170 500 230V400H0z"/>
+        <path class="m2" d="M0 400V350L90 260 150 300 245 175 300 235 360 160 430 250 500 210V400z"/>
+        <path class="snow" d="M245 175 268 205 257 200 247 212 236 198 226 204zM360 160 380 186 370 183 361 194 352 182 343 188z"/>
+        <path class="path" d="M40 380C110 360 120 300 170 290S240 250 250 214 330 220 362 190 430 120 460 90"/>
+        <g class="stop" style="animation-delay:.1s"><circle cx="40" cy="380" r="20"/><text x="40" y="380">Ир</text></g>
+        <g class="stop" style="animation-delay:.25s"><circle cx="170" cy="290" r="20"/><text x="170" y="290">En</text></g>
+        <g class="stop" style="animation-delay:.4s"><circle cx="250" cy="214" r="20"/><text x="250" y="214">De</text></g>
+        <g class="stop" style="animation-delay:.55s"><circle cx="362" cy="190" r="20"/><text x="362" y="190">Fr</text></g>
+        <g class="stop" style="animation-delay:.7s"><circle cx="460" cy="90" r="24"/><text x="460" y="90">ЕГЭ</text></g>
+      </svg>
+      <figcaption><b>От первого слова до экзамена</b>осетинский, английский, немецкий, французский и другие</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="pick" id="pick">
+  <div class="wrap">
+    <h2>Подберите группу</h2>
+    <p class="sub">Два шага, и вы видите дни, время и цену.</p>
+    <div class="step-t"><span>1</span>Язык</div>
+    <div class="tiles" id="tiles" role="group" aria-label="Язык или предмет"></div>
+    <div class="step-t"><span>2</span>Возраст</div>
+    <div class="seg" id="ages" role="group" aria-label="Возраст"></div>
+    <div class="results" id="results" aria-live="polite"></div>
+    <div class="more" id="more"></div>
+  </div>
+</section>
+
+<section id="prices">
+  <div class="wrap">
+    <h2>Цены в месяц</h2>
+    <p class="sub">Можно платить помесячно или сразу за 3 и 6 месяцев.</p>
+    <div class="prices-grid">
+      <div class="pc"><span>Дети 6-7 лет</span><b class="num">от 3 000 ₽</b><small>английский</small></div>
+      <div class="pc"><span>Дети 7-10 лет</span><b class="num">от 4 200 ₽</b><small>английский</small></div>
+      <div class="pc"><span>Подростки 11-14 лет</span><b class="num">от 2 500 ₽</b><small>математика, языки от 4 000 ₽</small></div>
+      <div class="pc"><span>Подростки и взрослые</span><b class="num">от 4 500 ₽</b><small>все языки</small></div>
+    </div>
+    <details class="all">
+      <summary>Цены по каждому языку<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg></summary>
+      <div class="plist" id="plist"></div>
+      <p class="pay">Тариф «Комфорт» дороже на 500-1 500 ₽, зато можно перенести два пропущенных занятия в месяц.</p>
+    </details>
+  </div>
+</section>
+
+<section class="book" id="book">
+  <div class="wrap book-grid">
+    <div>
+      <h2>Запись в группу</h2>
+      <p class="sub">Администратор напишет вам в WhatsApp и пригласит на первое занятие.</p>
+    </div>
+    <form class="card" id="form" novalidate>
+      <div class="fld" id="fName">
+        <label for="name">Ваше имя</label>
+        <input id="name" name="name" autocomplete="given-name" minlength="2" maxlength="40" required placeholder="Мадина" aria-describedby="eName">
+        <span class="err" id="eName">Напишите имя буквами, минимум 2</span>
+      </div>
+      <div class="fld" id="fPhone">
+        <label for="phone">Телефон</label>
+        <div class="phone"><span class="code" aria-hidden="true">+7</span><input id="phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="(928) 000-00-00" required aria-describedby="ePhone"></div>
+        <span class="err" id="ePhone">Нужно 10 цифр после +7</span>
+      </div>
+      <div class="fld" id="fLangSel">
+        <label for="lang">Язык</label>
+        <select id="lang" name="lang" required aria-describedby="eLang"></select>
+        <span class="err" id="eLang">Выберите язык</span>
+      </div>
+      <div class="fld" id="fAgeSel">
+        <label for="age">Возраст ученика</label>
+        <select id="age" name="age" required aria-describedby="eAge"></select>
+        <span class="err" id="eAge">Выберите возраст</span>
+      </div>
+      <div class="fld full">
+        <label for="time">Когда удобно</label>
+        <select id="time" name="time"><option>Будни, днём</option><option>Будни, вечером</option><option>Выходные</option><option>Любое время</option></select>
+      </div>
+      <div class="full"><button class="btn btn-main" type="submit">Записаться</button></div>
+    </form>
+  </div>
+</section>
+
+<section id="admin">
+  <div class="wrap">
+    <h2>Что видит администратор</h2>
+    <div class="admin-grid">
+      <article class="ticket" aria-label="Пример заявки">
+        <div class="th"><span>Новая заявка с сайта</span><span><span class="badge b-warn">Пример</span> <span class="badge b-ok">22:40</span></span></div>
+        <dl>
+          <dt>Кто</dt><dd>Мадина, мама ученика</dd>
+          <dt>Язык</dt><dd>Английский для начальной школы</dd>
+          <dt>Группа</dt><dd>Сб, Вс, 12:00-13:30</dd>
+          <dt>Возраст</dt><dd>7-10 лет</dd>
+          <dt>Телефон</dt><dd class="num">+7 (900) 000-00-00</dd>
+        </dl>
+      </article>
+      <p class="big">Вечером вопросы закрывает помощник, утром у вас готовые заявки.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contacts" style="padding-top:0">
+  <div class="wrap">
+    <h2>Как нас найти</h2>
+    <div class="cont-grid">
+      <div class="cbox">
+        <div class="it"><span>Адрес</span><b>Ватутина, 58, 5 этаж</b><span>левое крыло, есть лифт</span></div>
+        <div class="it"><span>Часы</span><b>Сегодня до 21:00</b></div>
+        <div class="it"><span>Телефон и WhatsApp</span><b><a class="num" href="tel:+79284851505">+7 928 485-15-05</a></b></div>
+        <a class="btn btn-main" href="https://wa.me/79284851505" target="_blank" rel="noopener noreferrer">Написать в WhatsApp</a>
+      </div>
+      <div class="mapwrap"><div class="map">
+        <svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="var(--surface)" stroke-width="10" opacity=".8"><path d="M-10 70h420M-10 170h420M90-10v280M250-10v280"/></g><circle cx="250" cy="170" r="14" fill="var(--pine)" stroke="var(--surface)" stroke-width="4"/></svg>
+        <iframe id="mapFrame" title="Ориенттир на Яндекс Картах: Владикавказ, Ватутина 58" src="https://yandex.ru/map-widget/v1/org/orienttir/69237700173/?z=17" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </div>
+        <a class="btn btn-line btn-s maplink" href="https://yandex.ru/maps/org/orienttir/69237700173/" target="_blank" rel="noopener noreferrer">Открыть в Яндекс Картах</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span><b>Демо-концепт Tamam</b>, расписание и цены примерные. Не официальный сайт центра.</span>
+    <a href="https://tamam-site.website.yandexcloud.net/" target="_blank" rel="noopener noreferrer">Сайт: Tamam</a>
+  </div>
+</footer>
+
+<div class="bubble" id="bubble" role="status">
+  <button class="x" type="button" id="bubX" aria-label="Скрыть подсказку">×</button>
+  <span id="bubHi">Здравствуйте!</span> Подсказать цену или подобрать группу?
+  <br><button class="go" type="button" id="bubOpen">Подобрать группу</button>
+</div>
+<button class="fab" id="fab" type="button" aria-controls="panel" aria-expanded="false">
+  <span class="av" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg></span>
+  <span class="dot" aria-hidden="true"></span>
+  Помощник
+</button>
+<div class="shade" id="shade"></div>
+<div class="panel" id="panel" role="dialog" aria-label="Помощник сайта">
+  <div class="p-head">
+    <span class="av" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg></span>
+    <b>Помощник сайта</b>
+    <button class="x" type="button" id="pX" aria-label="Закрыть помощника">×</button>
+  </div>
+  <div class="p-body" id="pBody" aria-live="polite"></div>
+  <div class="opts" id="pOpts"></div>
+</div>
+
+<dialog id="dlg" aria-labelledby="dlgT">
+  <div class="dlg">
+    <h3 id="dlgT">Заявка готова</h3>
+    <p>На сайте центра это сообщение уйдёт в WhatsApp. В демо ничего не отправляется.</p>
+    <div class="wa" id="waText"></div>
+    <button class="btn btn-main" type="button" id="dlgClose">Хорошо</button>
+  </div>
+</dialog>
+
+<script>
+(function(){
+'use strict';
+/* Данные из услуг центра на Яндекс Картах. s: свободные места, условно. ex:1 пример, ex:2 уточнить у центра. */
+var AGES=[{id:'k6',t:'6-7 лет'},{id:'k7',t:'7-10 лет'},{id:'t11',t:'11-14 лет'},{id:'ad',t:'Подростки и взрослые'}];
+var LANGS=[
+  {id:'en',t:'Английский',ic:'En'},{id:'os',t:'Осетинский',ic:'Ир'},{id:'de',t:'Немецкий',ic:'De'},{id:'fr',t:'Французский',ic:'Fr'},
+  {id:'es',t:'Испанский',ic:'Es'},{id:'it',t:'Итальянский',ic:'It'},{id:'ar',t:'Арабский',ic:'Ar'},{id:'tr',t:'Турецкий',ic:'Tr'},
+  {id:'fa',t:'Персидский',ic:'Fa'},{id:'zh',t:'Китайский',ic:'中'},{id:'exam',t:'ОГЭ и ЕГЭ',ic:'ЕГЭ'},{id:'math',t:'Математика',ic:'∑'}
+];
+var G=[
+  {l:'en',n:'Английский малышам',a:'k6',d:'Сб, Вс',h:'11:00-11:50',p:3750,s:5},
+  {l:'en',n:'Английский перед школой',a:'k6',d:'Сб, Вс',h:'13:00-13:50',p:3000,s:4},
+  {l:'en',n:'Английский для начальной школы',a:'k7',d:'Сб, Вс',h:'12:00-13:30',p:4200,s:3},
+  {l:'en',n:'Английский по уровням',a:'t11',d:'Пн-Сб',h:'с 10:00 до 19:30',p:4200,s:6},
+  {l:'en',n:'Английский B1+',a:'ad',d:'Вт, Чт',h:'17:00-18:30',p:4500,s:2},
+  {l:'en',n:'Английский с носителем',a:'ad',d:'Пн, Ср, Пт',h:'17:00-18:30',p:5000,s:3},
+  {l:'os',n:'Осетинский для подростков',a:'t11',d:'Пн, Ср, Пт',h:'15:00-16:00',p:4000,s:4},
+  {l:'os',n:'Осетинский с нуля',a:'ad',d:'Пн, Ср, Пт',h:'время уточним',p:5000,s:5},
+  {l:'de',n:'Немецкий с нуля',a:'t11',p:4000},{l:'de',n:'Немецкий с нуля',a:'ad',p:5000},
+  {l:'fr',n:'Французский с нуля',a:'t11',p:4000},{l:'fr',n:'Французский с нуля',a:'ad',p:5000},
+  {l:'es',n:'Испанский с нуля',a:'t11',p:4000},{l:'es',n:'Испанский с нуля',a:'ad',p:5000},
+  {l:'it',n:'Итальянский с нуля',a:'ad',p:5000},
+  {l:'ar',n:'Арабский с нуля',a:'ad',p:6000},
+  {l:'tr',n:'Турецкий с нуля',a:'ad',p:6000},
+  {l:'fa',n:'Персидский с нуля',a:'ad',p:6000},
+  {l:'math',n:'Математика',a:'t11',d:'Сб, Вс',h:'15:00-16:30',p:2500,s:4},
+  {l:'exam',n:'ОГЭ по английскому',a:'t11',d:'Вт, Чт',h:'16:00-17:30',p:5500,ex:1,s:4},
+  {l:'exam',n:'ЕГЭ по английскому',a:'ad',d:'Пн, Ср',h:'18:00-19:30',p:6000,ex:1,s:3},
+  {l:'zh',n:'Китайский',a:'ad',ex:2}
+];
+var $=function(s){return document.querySelector(s)};
+var esc=function(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})};
+var fmt=function(n){return n.toLocaleString('ru-RU').replace(/\s/g,'\u00a0')};
+var find=function(arr,id){for(var i=0;i<arr.length;i++)if(arr[i].id===id)return arr[i];return {t:''}};
+var plural=function(n){var m=n%10,h=n%100;return (m===1&&h!==11)?'место':(m>=2&&m<=4&&(h<12||h>14))?'места':'мест'};
+var reduce=function(){return matchMedia('(prefers-reduced-motion: reduce)').matches};
+var go=function(id){document.getElementById(id).scrollIntoView({behavior:reduce()?'auto':'smooth'})};
+function minP(l){var m=null;G.forEach(function(g){if(g.l===l&&g.p&&(m===null||g.p<m))m=g.p});return m}
+
+/* тема: по умолчанию как в системе, выбор запоминается */
+var root=document.documentElement,tb=$('#theme');
+function setLabel(){tb.setAttribute('aria-label',root.getAttribute('data-theme')==='dark'?'Включить светлую тему':'Включить тёмную тему')}
+setLabel();
+tb.addEventListener('click',function(){
+  var next=(tb.dataset.cur||root.getAttribute('data-theme'))==='dark'?'light':'dark';tb.dataset.cur=next;
+  var apply=function(){root.setAttribute('data-theme',next);setLabel();$('#themeColor').content=next==='dark'?'#0E1613':'#F3F5F0'};
+  try{localStorage.setItem('orienttir-theme',next)}catch(e){}
+  root.classList.add('no-tr');
+  if(document.startViewTransition&&!reduce()&&!document.hidden){var vt=document.startViewTransition(apply);vt.ready.catch(function(){});vt.finished.catch(function(){});vt.updateCallbackDone.catch(function(){if(root.getAttribute('data-theme')!==next)apply()})}else apply();
+  setTimeout(function(){root.classList.remove('no-tr')},300);
+});
+if(window.matchMedia){var mq=matchMedia('(prefers-color-scheme: dark)');if(mq.addEventListener)mq.addEventListener('change',function(e){var s=null;try{s=localStorage.getItem('orienttir-theme')}catch(x){}if(!s){root.setAttribute('data-theme',e.matches?'dark':'light');setLabel()}})}
+
+/* подбор: шаг 1 язык, шаг 2 возраст */
+var F={lang:'en',age:'all'},showAll=false,tiles=$('#tiles');
+LANGS.forEach(function(L){
+  var p=minP(L.id),b=document.createElement('button');
+  b.type='button';b.className='tile';b.dataset.v=L.id;
+  b.innerHTML='<span class="code" aria-hidden="true">'+esc(L.ic)+'</span><b>'+esc(L.t)+'</b><small class="num">'+(p?'от '+fmt(p)+'\u00a0₽':'уточним')+'</small>';
+  b.addEventListener('click',function(){F.lang=L.id;F.age='all';showAll=false;render()});
+  tiles.appendChild(b);
+});
+function render(){
+  [].forEach.call(tiles.children,function(t){t.setAttribute('aria-pressed',String(t.dataset.v===F.lang))});
+  var av=AGES.filter(function(a){return G.some(function(g){return g.l===F.lang&&g.a===a.id})});
+  var seg=$('#ages');seg.innerHTML='';
+  (av.length>1?[{id:'all',t:'Любой'}]:[]).concat(av).forEach(function(a){
+    var b=document.createElement('button');b.type='button';b.textContent=a.t;
+    b.setAttribute('aria-pressed',String(F.age===a.id||av.length===1));
+    b.addEventListener('click',function(){F.age=a.id;showAll=false;render()});seg.appendChild(b);
+  });
+  var list=G.filter(function(g){return g.l===F.lang&&(F.age==='all'||g.a===F.age)});
+  var box=$('#results'),more=$('#more');box.innerHTML='';more.innerHTML='';
+  if(!list.length){box.innerHTML='<div class="empty">Такой группы пока нет.<a class="btn btn-line btn-s" href="#book">Оставить заявку</a></div>';return}
+  var total=list.length;if(!showAll)list=list.slice(0,3);
+  list.forEach(function(g){
+    var st=g.ex===2?'<span class="badge b-warn">Уточняем</span>':g.s?'<span class="badge b-warn">Осталось '+g.s+' '+plural(g.s)+'</span>':'<span class="badge b-ok">Идёт набор</span>';
+    var when=g.d?'<b>'+esc(g.d)+'</b>, '+esc(g.h):'Время подберём вместе с вами';
+    var note=g.ex===1?'<p class="ex">Пример, заменим на ваши</p>':g.ex===2?'<p class="ex">Есть в отзывах, уточним у вас</p>':'';
+    var el=document.createElement('article');el.className='g';
+    el.innerHTML=st+'<h3>'+esc(g.n)+'</h3><p class="when">'+when+'</p><p class="who">'+esc(find(AGES,g.a).t)+'</p>'+note+'<div class="foot"><span class="pr num">'+(g.p?fmt(g.p)+'\u00a0₽/мес':'')+'</span><button type="button" class="btn btn-line btn-s">Записаться</button></div>';
+    el.querySelector('button').addEventListener('click',function(){prefill(g)});
+    box.appendChild(el);
+  });
+  if(total>list.length){var m=document.createElement('button');m.type='button';m.className='btn btn-line btn-s';m.textContent='Ещё '+(total-list.length);m.addEventListener('click',function(){showAll=true;render()});more.appendChild(m)}
+}
+render();
+
+$('#plist').innerHTML=LANGS.map(function(L){var p=minP(L.id);var ex=L.id==='exam'?'<em>пример, заменим на ваши</em>':L.id==='zh'?'<em>уточним у вас</em>':'';
+  return '<div><span>'+esc(L.t)+ex+'</span><b class="num">'+(p?'от '+fmt(p)+'\u00a0₽':'уточним')+'</b></div>'}).join('');
+
+/* форма */
+var ls=$('#lang'),as=$('#age'),nm=$('#name'),ph=$('#phone'),chosen=null;
+ls.innerHTML='<option value="">Выберите</option>'+LANGS.map(function(L){return '<option value="'+L.id+'">'+esc(L.t)+'</option>'}).join('');
+as.innerHTML='<option value="">Выберите</option>'+AGES.map(function(A){return '<option value="'+A.id+'">'+esc(A.t)+'</option>'}).join('');
+function prefill(g){chosen=g;ls.value=g.l;as.value=g.a;check('lang');check('age');go('book');
+  setTimeout(function(){nm.focus({preventScroll:true})},reduce()?0:500)}
+/* только цифры; лишняя 8 или 7 в начале (8 928..., 7 928...) срезается и при наборе, и при вставке.
+   Городской Владикавказа (8672...) не трогаем: после 8 идёт не 9. */
+function digits(v){var d=String(v).replace(/\D/g,'');
+  if(d.length>10&&(d[0]==='7'||d[0]==='8'))d=d.slice(d.length-10);
+  else if(d.length>=2&&(d[0]==='8'||d[0]==='7')&&d[1]==='9')d=d.slice(1);
+  return d.slice(0,10)}
+function mask(d){if(!d)return '';var o='('+d.slice(0,3);if(d.length>=3)o+=')';if(d.length>3)o+=' '+d.slice(3,6);if(d.length>6)o+='-'+d.slice(6,8);if(d.length>8)o+='-'+d.slice(8,10);return o}
+/* проверка: после ухода с поля, при ошибке на каждый ввод, при отправке всё */
+var V={
+  name:[nm,'#fName',function(){var n=nm.value.trim().replace(/\s+/g,' ');return (n.length>=2&&/^[A-Za-zА-Яа-яЁё][A-Za-zА-Яа-яЁё\s\-]*$/.test(n))?'':(n?'Имя только буквами, минимум 2':'Напишите ваше имя')}],
+  phone:[ph,'#fPhone',function(){var d=digits(ph.value);if(!d.length)return 'Напишите номер телефона';if(d.length<10){var k=10-d.length;return 'В номере не хватает '+k+' '+(k===1?'цифры':'цифр')}return /^[3489]/.test(d)?'':'Номер после +7 начинается с 9, 8, 4 или 3'}],
+  lang:[ls,'#fLangSel',function(){return ls.value?'':'Выберите язык'}],
+  age:[as,'#fAgeSel',function(){return as.value?'':'Выберите возраст'}]
+};
+function check(k){var v=V[k],msg=v[2](),box=$(v[1]);box.classList.toggle('bad',!!msg);v[0].setAttribute('aria-invalid',msg?'true':'false');if(msg)box.querySelector('.err').textContent=msg;return !msg}
+Object.keys(V).forEach(function(k){var el=V[k][0];
+  el.addEventListener('blur',function(){if(el.value)check(k)});
+  el.addEventListener(el.tagName==='SELECT'?'change':'input',function(){if($(V[k][1]).classList.contains('bad')||el.tagName==='SELECT')check(k)});
+});
+ph.addEventListener('input',function(){ph.value=mask(digits(ph.value))});
+/* вставку разбираем сами: +7 (928) 485-15-05, 8 928 485 15 05 и т.п. */
+ph.addEventListener('paste',function(e){var t=(e.clipboardData||window.clipboardData);t=t&&t.getData('text');if(!t)return;e.preventDefault();ph.value=mask(digits(t));ph.dispatchEvent(new Event('input'))});
+nm.addEventListener('input',function(){var v=nm.value.replace(/[^A-Za-zА-Яа-яЁё\s\-]/g,'');if(v!==nm.value){nm.value=v;var b=$('#fName');b.classList.add('bad');nm.setAttribute('aria-invalid','true');$('#eName').textContent='Имя пишем буквами, без цифр и знаков'}});
+$('#form').addEventListener('submit',function(e){e.preventDefault();
+  var first=null;Object.keys(V).forEach(function(k){if(!check(k)&&!first)first=V[k][0]});
+  if(first){first.focus();return}
+  var n=nm.value.trim().replace(/\s+/g,' '),d=digits(ph.value);
+  var grp=(chosen&&chosen.l===ls.value&&chosen.a===as.value)?chosen:null;
+  var text='Добрый день! Заявка с сайта.\nИмя: '+n+'\nТелефон: +7 '+mask(d)+'\nЯзык: '+find(LANGS,ls.value).t+(grp?' ('+grp.n+(grp.d?', '+grp.d+' '+grp.h:'')+')':'')+'\nВозраст: '+find(AGES,as.value).t+'\nКогда удобно: '+$('#time').value;
+  /* на сайте центра: location.href='https://wa.me/79284851505?text='+encodeURIComponent(text). В демо только показываем текст. */
+  $('#waText').textContent=text;
+  var dl=$('#dlg');if(dl.showModal)dl.showModal();else alert(text);
+});
+$('#dlgClose').addEventListener('click',function(){$('#dlg').close()});
+
+var hd=$('#top');addEventListener('scroll',function(){hd.classList.toggle('scrolled',scrollY>8)},{passive:true});
+
+/* помощник: сценарии на кнопках, не ИИ */
+var panel=$('#panel'),fab=$('#fab'),bub=$('#bubble'),shade=$('#shade'),body=$('#pBody'),opts=$('#pOpts');
+var touched=false,opened=false,started=false,pick={};
+function hello(){var h=new Date().getHours();return h>=5&&h<12?'Доброе утро!':h>=12&&h<18?'Добрый день!':h>=18&&h<23?'Добрый вечер!':'Здравствуйте!'}
+$('#bubHi').textContent=hello();
+/* звук только после первого касания: так требует политика автозапуска браузеров */
+var actx=null;
+function unlock(){if(touched)return;touched=true;try{var C=window.AudioContext||window.webkitAudioContext;if(C){actx=new C();if(actx.state==='suspended')actx.resume()}}catch(e){actx=null}}
+['pointerdown','keydown','touchstart'].forEach(function(ev){addEventListener(ev,unlock,{passive:true})});
+function beep(){if(!actx)return;try{var c=actx,t=c.currentTime,o=c.createOscillator(),g=c.createGain();o.frequency.setValueAtTime(880,t);o.frequency.exponentialRampToValueAtTime(1320,t+.12);g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(.08,t+.02);g.gain.exponentialRampToValueAtTime(.0001,t+.3);o.connect(g);g.connect(c.destination);o.start(t);o.stop(t+.32)}catch(e){}}
+function say(t,me){var m=document.createElement('div');m.className='msg '+(me?'me':'bot');m.textContent=t;body.appendChild(m);body.scrollTop=body.scrollHeight}
+var busy=false,refocus=false;
+function menu(list){opts.innerHTML='';busy=false;list.forEach(function(o){var b=document.createElement('button');b.type='button';b.className='opt';b.textContent=o[0];b.addEventListener('click',function(){if(busy)return;busy=true;refocus=true;[].forEach.call(opts.children,function(x){x.disabled=true});say(o[0],true);setTimeout(o[1],reduce()?0:200)});opts.appendChild(b)});
+  if(refocus&&opened){refocus=false;var f=opts.querySelector('button');if(f)f.focus({preventScroll:true})}}
+function back(){menu([['Подобрать группу',pickLang],['Другой вопрос',main]])}
+var MAIN=[
+  ['Подобрать группу',pickLang],
+  ['Цены',function(){say('Языки от 3 000 ₽ в месяц, математика от 2 500 ₽. Можно платить помесячно или за 3 и 6 месяцев.');back()}],
+  ['С какого возраста',function(){say('Английский с 6 лет. С 11 лет: осетинский, немецкий, французский, испанский и математика. Остальные языки для подростков постарше и взрослых.');back()}],
+  ['Пробное занятие',function(){say('Про пробное занятие точно скажет администратор, я передам ему вопрос. Можно сразу оставить заявку, это ни к чему не обязывает.');menu([['Оставить заявку',function(){closeP();go('book')}],['Другой вопрос',main]])}],
+  ['Адрес',function(){say('Ватутина, 58, левое крыло, 5 этаж. Есть лифт и парковка. Сегодня до 21:00.');back()}],
+  ['Другое',function(){say('Сложные вопросы передаю администратору: напишите в WhatsApp +7 928 485-15-05, вам ответят утром.');back()}]
+];
+function main(){say('Чем помочь?');menu(MAIN)}
+function pickLang(){say('Какой язык?');menu(LANGS.filter(function(L){return L.id!=='zh'}).map(function(L){return [L.t,function(){pick.l=L.id;pickAge()}]}))}
+function pickAge(){var av=AGES.filter(function(a){return G.some(function(g){return g.l===pick.l&&g.a===a.id})});
+  say('Сколько лет ученику?');menu(av.map(function(a){return [a.t,function(){pick.a=a.id;showPick()}]}))}
+function showPick(){var gs=G.filter(function(g){return g.l===pick.l&&g.a===pick.a});
+  gs.forEach(function(g){say(g.n+': '+(g.d?g.d+', '+g.h:'идёт набор, время подберём')+(g.p?'. '+fmt(g.p)+'\u00a0₽ в месяц':'')+(g.ex===1?' (пример)':''))});
+  menu([['Записаться',function(){closeP();prefill(gs[0])}],['Другой язык',pickLang],['В начало',main]])}
+function openP(){if(opened)return;opened=true;bub.classList.remove('on');fab.classList.remove('ping');panel.classList.add('on');shade.classList.add('on');fab.setAttribute('aria-expanded','true');
+  if(!started){started=true;say(hello()+' Я помощник сайта, не человек. Отвечаю на частые вопросы, сложное передаю администратору.');main()}
+  setTimeout(function(){var b=opts.querySelector('button');if(b)b.focus({preventScroll:true})},60)}
+function closeP(){if(!opened)return;opened=false;panel.classList.remove('on');shade.classList.remove('on');fab.setAttribute('aria-expanded','false');fab.focus({preventScroll:true})}
+fab.addEventListener('click',function(){opened?closeP():openP()});
+$('#pX').addEventListener('click',closeP);shade.addEventListener('click',closeP);
+$('#bubOpen').addEventListener('click',function(){openP();say('Подобрать группу',true);pickLang()});
+$('#bubX').addEventListener('click',function(){bub.classList.remove('on')});
+addEventListener('keydown',function(e){if(e.key==='Escape'&&opened)closeP()});
+/* подсказка через 7 с; пока человек заполняет форму, ждём и не перекрываем её */
+var dismissed=false;$('#bubX').addEventListener('click',function(){dismissed=true});
+function nudge(){if(opened||dismissed||started)return;var a=document.activeElement;if(a&&a.closest&&a.closest('form')){setTimeout(nudge,4000);return}bub.classList.add('on');fab.classList.add('ping');beep()}
+setTimeout(nudge,7000);
+/* на телефоне кнопка помощника не закрывает форму: прячем, пока форма на экране или в фокусе */
+var formIn=false,formFocus=false,fm=$('#form');
+function fabVis(){var h=innerWidth<600&&(formIn||formFocus);fab.classList.toggle('hide',h);bub.classList.toggle('hide',h);fab.tabIndex=h?-1:0}
+fm.addEventListener('focusin',function(){formFocus=true;bub.classList.remove('on');fabVis()});
+fm.addEventListener('focusout',function(){setTimeout(function(){formFocus=fm.contains(document.activeElement);fabVis()},0)});
+function formCheck(){var r=fm.getBoundingClientRect();formIn=r.top<innerHeight-60&&r.bottom>60;fabVis()}
+addEventListener('scroll',formCheck,{passive:true});addEventListener('resize',formCheck,{passive:true});formCheck();
+/* карта: iframe с loading="lazy", браузер грузит его только рядом с экраном; под картой всегда есть ссылка на Яндекс Карты */
+})();
+</script>
+</body>
+</html>
