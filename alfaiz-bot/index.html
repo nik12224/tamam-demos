@@ -1,0 +1,622 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0B1E3A">
+<title>Бот записи для школы Корана ALFAIZ · демо Tamam</title>
+<meta name="description" content="Как бот в WhatsApp сам отвечает ученикам школы ALFAIZ и записывает их, а владельцу приходит готовая заявка. Демо-концепт Tamam.">
+<meta property="og:title" content="Бот записи для школы Корана ALFAIZ">
+<meta property="og:description" content="Ученик выбирает группу в чате, а владельцу приходит готовая заявка. Демо-концепт Tamam.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tamam">
+<meta property="og:url" content="https://tamam-demos.website.yandexcloud.net/alfaiz-bot/">
+<meta property="og:image" content="https://tamam-demos.website.yandexcloud.net/alfaiz-bot/og.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://tamam-demos.website.yandexcloud.net/alfaiz-bot/og.jpg">
+<style>
+:root{
+  --navy:#0B1E3A; --navy2:#0C2D57; --teal:#14B8C4;
+  --wa:#075E54; --wa-dark:#054b43; --wa-green:#25D366;
+  --bg:#efeae2; --in:#ffffff; --out:#d9fdd3; --ink:#111b21; --muted:#667781;
+  --err:#c0392b; --gold:#e9c46a;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{
+  font:16px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  color:var(--ink);background:#0B1E3A;
+  background:radial-gradient(1200px 600px at 50% -10%,#14407a 0%,#0B1E3A 60%);
+  display:flex;align-items:center;justify-content:center;
+  -webkit-text-size-adjust:100%;
+}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none;-webkit-tap-highlight-color:transparent}
+input{font:inherit}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+
+/* рамка телефона */
+.phone{
+  width:100%;height:100dvh;display:flex;flex-direction:column;background:var(--bg);overflow:hidden;position:relative;
+}
+@media (min-width:560px){
+  .phone{width:400px;height:min(820px,calc(100dvh - 32px));border-radius:42px;border:10px solid #050d1a;
+    box-shadow:0 30px 80px rgba(0,0,0,.55),0 0 0 2px #1d3558}
+}
+
+/* переключатель Ученик / Владелец */
+.switch{background:var(--navy);padding:8px 10px;display:flex;gap:6px;align-items:center;flex:none;
+  padding-top:max(8px,env(safe-area-inset-top))}
+.tab{flex:1;min-height:44px;border-radius:12px;color:#b9c6d8;font-weight:600;font-size:15px;
+  display:flex;align-items:center;justify-content:center;gap:8px;
+  transition:background .2s,color .2s,transform .15s}
+.tab:hover{background:rgba(255,255,255,.08);color:#fff}
+.tab:active{transform:scale(.97)}
+.tab[aria-selected="true"]{background:var(--teal);color:#06222a}
+.badge{min-width:20px;height:20px;border-radius:10px;background:#ff5a4f;color:#fff;font-size:12px;font-weight:700;
+  display:none;align-items:center;justify-content:center;padding:0 6px}
+.badge.on{display:inline-flex;animation:pop .35s ease}
+
+.views{flex:1;position:relative;min-height:0}
+.view{position:absolute;inset:0;display:none;flex-direction:column;min-height:0}
+.view.on{display:flex}
+
+/* шапка WhatsApp */
+.wa-head{background:var(--wa);color:#fff;display:flex;align-items:center;gap:10px;padding:8px 8px 8px 12px;flex:none}
+.logo{width:42px;height:42px;border-radius:50%;background:#0B1E3A;border:2px solid var(--gold);color:var(--gold);
+  display:flex;align-items:center;justify-content:center;font-weight:800;font-size:15px;letter-spacing:.5px;flex:none}
+.wa-title{flex:1;min-width:0}
+.wa-title b{display:block;font-size:16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.wa-title span{display:flex;align-items:center;gap:6px;font-size:13px;color:#cdeee8}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--wa-green);flex:none}
+.icon-btn{width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+  transition:background .2s,transform .15s}
+.icon-btn:hover{background:rgba(255,255,255,.16)}
+.icon-btn:active{transform:scale(.92)}
+.icon-btn svg{width:22px;height:22px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+/* чат */
+.chat{flex:1;overflow-y:auto;padding:14px 10px 8px;display:flex;flex-direction:column;gap:6px;min-height:0;
+  background-color:var(--bg);
+  background-image:radial-gradient(rgba(7,94,84,.07) 1.2px,transparent 1.3px);background-size:22px 22px;
+  overscroll-behavior:contain}
+.day{align-self:center;background:#e1f2fb;color:#54656f;font-size:12px;padding:4px 10px;border-radius:8px;margin-bottom:4px}
+.msg{max-width:84%;padding:7px 10px 5px;border-radius:10px;box-shadow:0 1px 1px rgba(0,0,0,.12);
+  white-space:pre-line;word-wrap:break-word;overflow-wrap:anywhere;animation:rise .28s ease both}
+.msg.in{align-self:flex-start;background:var(--in);border-top-left-radius:2px}
+.msg.out{align-self:flex-end;background:var(--out);border-top-right-radius:2px}
+.msg .t{display:block;text-align:right;font-size:11px;color:var(--muted);margin-top:2px;white-space:normal}
+.msg.out .t i{font-style:normal;color:#53bdeb;margin-left:3px}
+.note{display:block;margin-top:6px;font-size:12px;color:var(--muted);font-style:italic;white-space:normal}
+.card{margin-top:2px;min-width:210px;white-space:normal}
+.card h4{font-size:15px;margin-bottom:6px;color:var(--wa)}
+.card dl{display:grid;grid-template-columns:auto 1fr;gap:3px 12px;font-size:14px}
+.card dt{color:var(--muted)}
+.card dd{font-weight:600;text-align:right}
+.typing{align-self:flex-start;background:var(--in);padding:11px 14px;border-radius:10px;border-top-left-radius:2px;
+  box-shadow:0 1px 1px rgba(0,0,0,.12);display:flex;gap:4px;animation:rise .25s ease both}
+.typing i{width:7px;height:7px;border-radius:50%;background:#9aa6ad;animation:blink 1.1s infinite}
+.typing i:nth-child(2){animation-delay:.18s}
+.typing i:nth-child(3){animation-delay:.36s}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* низ: быстрые ответы и поле */
+.bottom{flex:none;background:#f0f2f5;border-top:1px solid #dfe3e6;padding-bottom:env(safe-area-inset-bottom)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;padding:10px 10px 4px;max-height:34vh;overflow-y:auto}
+.chips:empty{display:none}
+.chip{min-height:44px;padding:8px 14px;border-radius:22px;background:#fff;color:var(--wa);font-weight:600;font-size:15px;
+  border:1.5px solid var(--wa);text-align:left;
+  transition:background .2s,color .2s,transform .15s,box-shadow .2s;animation:rise .25s ease both}
+.chip:hover{background:var(--wa);color:#fff;box-shadow:0 4px 10px rgba(7,94,84,.25);transform:translateY(-1px)}
+.chip:active{transform:scale(.96)}
+.chip.ghost{border-color:#aab7bd;color:#44545c}
+.chip.ghost:hover{background:#44545c;color:#fff}
+.chip:disabled,.ask:disabled{opacity:.45;pointer-events:none}
+.row{display:flex;align-items:center;gap:8px;padding:6px 10px 10px}
+.ask{min-height:44px;padding:0 14px;border-radius:22px;background:#e3f6f4;color:var(--wa);font-weight:700;font-size:14px;
+  display:flex;align-items:center;gap:6px;flex:none;transition:background .2s,transform .15s,box-shadow .2s}
+.ask:hover{background:#cdeeea;box-shadow:0 3px 8px rgba(7,94,84,.18)}
+.ask:active{transform:scale(.95)}
+.ask svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.field{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.field input{width:100%;min-height:44px;border-radius:22px;border:1.5px solid transparent;background:#fff;padding:0 16px;font-size:16px;
+  transition:border-color .2s,box-shadow .2s}
+.field input:hover{border-color:#b7c5cb}
+.field input:focus{border-color:var(--wa);outline:none;box-shadow:0 0 0 3px rgba(7,94,84,.18)}
+.field input.bad{border-color:var(--err)}
+.field input:disabled{background:#e6e9eb}
+.row.nofield .field,.row.nofield .send{display:none}
+.row.nofield .ask{flex:1;justify-content:center}
+.err{font-size:12.5px;color:var(--err);padding:0 14px;min-height:0}
+.send{width:44px;height:44px;border-radius:50%;background:var(--wa);display:flex;align-items:center;justify-content:center;flex:none;
+  transition:background .2s,transform .15s,box-shadow .2s}
+.send:hover{background:var(--wa-dark);box-shadow:0 4px 10px rgba(7,94,84,.35)}
+.send:active{transform:scale(.92)}
+.send:disabled{opacity:.45;pointer-events:none}
+.send svg{width:20px;height:20px;fill:#fff}
+
+/* вид владельца */
+.owner{background:#f4f6f9;overflow-y:auto;min-height:0;flex:1;padding:14px}
+.owner h2{font-size:18px;color:var(--navy);margin-bottom:2px}
+.owner .sub{color:#51627a;font-size:14px;margin-bottom:12px}
+.lead{background:#fff;border-radius:16px;padding:14px;margin-bottom:12px;box-shadow:0 2px 10px rgba(11,30,58,.1);
+  border-left:5px solid var(--teal);animation:rise .3s ease both}
+.lead.sample{border-left-color:#b7c3d4;background:#fafbfd}
+.lead-top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px}
+.tag{font-size:12px;font-weight:700;padding:3px 10px;border-radius:12px;background:#d6f6f8;color:#0a6a72}
+.tag.s{background:#e7ebf2;color:#51627a}
+.lead-time{font-size:12.5px;color:#51627a;text-align:right}
+.lead dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;font-size:15px}
+.lead dt{color:#6b7b91}
+.lead dd{font-weight:600;color:var(--navy);text-align:right;overflow-wrap:anywhere}
+.lead-act{display:flex;gap:8px;margin-top:12px}
+.btn{flex:1;min-height:44px;border-radius:12px;font-weight:700;font-size:15px;display:flex;align-items:center;justify-content:center;
+  text-decoration:none;transition:background .2s,transform .15s,box-shadow .2s}
+.btn:active{transform:scale(.97)}
+.btn.wa{background:var(--wa);color:#fff}
+.btn.wa:hover{background:var(--wa-dark);box-shadow:0 4px 10px rgba(7,94,84,.3)}
+.btn.tel{background:#e8eef7;color:var(--navy)}
+.btn.tel:hover{background:#d6e1f1}
+.capt{background:var(--navy);color:#dbe7f5;border-radius:14px;padding:12px 14px;font-size:14.5px;margin-top:4px}
+.capt b{color:var(--teal)}
+
+.foot{flex:none;background:var(--navy);color:#9db0c8;font-size:12px;text-align:center;padding:7px 10px;
+  padding-bottom:max(7px,env(safe-area-inset-bottom))}
+
+@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes pop{0%{transform:scale(.4)}70%{transform:scale(1.2)}100%{transform:scale(1)}}
+@keyframes blink{0%,60%,100%{opacity:.3;transform:none}30%{opacity:1;transform:translateY(-3px)}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+</head>
+<body>
+<main class="phone">
+  <div class="switch" role="tablist" aria-label="Режим просмотра">
+    <button class="tab" role="tab" id="tab-student" aria-selected="true" aria-controls="v-student">Ученик</button>
+    <button class="tab" role="tab" id="tab-owner" aria-selected="false" aria-controls="v-owner">Владелец <span class="badge" id="badge">0</span></button>
+  </div>
+
+  <div class="views">
+    <!-- ЭКРАН 1: чат -->
+    <section class="view on" id="v-student" role="tabpanel" aria-labelledby="tab-student">
+      <div class="wa-head">
+        <div class="logo" aria-hidden="true">AF</div>
+        <div class="wa-title"><b>ALFAIZ | Школа Корана</b><span><i class="dot"></i>бот онлайн</span></div>
+        <button class="icon-btn" id="snd" aria-pressed="false" aria-label="Звук сообщений включён" title="Звук">
+          <svg viewBox="0 0 24 24" id="snd-ico"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16.5 8.5a5 5 0 0 1 0 7"/><path d="M19 6a8.5 8.5 0 0 1 0 12"/></svg>
+        </button>
+        <button class="icon-btn" id="restart" aria-label="Начать заново" title="Начать заново">
+          <svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg>
+        </button>
+      </div>
+      <div class="chat" id="chat" role="log" aria-live="polite" aria-label="Переписка с ботом"></div>
+      <div class="bottom">
+        <div class="chips" id="chips"></div>
+        <div class="row nofield" id="row">
+          <button class="ask" id="ask" type="button">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 .9-1 1.7"/><path d="M12 17h.01"/></svg>
+            Задать вопрос
+          </button>
+          <form class="field" id="form" autocomplete="off" novalidate>
+            <label class="sr" for="inp">Сообщение</label>
+            <input id="inp" type="text" maxlength="200" placeholder="Сообщение" enterkeyhint="send">
+          </form>
+          <button class="send" id="send" type="submit" form="form" aria-label="Отправить">
+            <svg viewBox="0 0 24 24"><path d="M3 20.5v-6.7l9-1.8-9-1.8V3.5L22 12 3 20.5z"/></svg>
+          </button>
+        </div>
+        <div class="err" id="err" role="alert"></div>
+      </div>
+    </section>
+
+    <!-- ЭКРАН 2: владелец -->
+    <section class="view" id="v-owner" role="tabpanel" aria-labelledby="tab-owner">
+      <div class="owner">
+        <h2>Новые заявки</h2>
+        <p class="sub" id="owner-sub"></p>
+        <div id="leads"></div>
+        <div class="capt"><b>Вам не нужно переписываться с каждым:</b> приходит готовая заявка. Остаётся позвонить или написать и подтвердить.</div>
+      </div>
+    </section>
+  </div>
+  <div class="foot">Демо-концепт Tamam, цены и расписание примерные</div>
+</main>
+
+<script>
+(function(){
+'use strict';
+var $ = function(s){return document.querySelector(s)};
+var chat=$('#chat'), chips=$('#chips'), form=$('#form'), inp=$('#inp'), errEl=$('#err'),
+    askBtn=$('#ask'), sendBtn=$('#send');
+var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* ---------- данные (пример, заменим на данные школы) ---------- */
+var WHO = {
+  m:  {label:'Мужчина',           name:'Мужчины',          child:false},
+  w:  {label:'Женщина',           name:'Женщины',          child:false},
+  c1: {label:'Ребёнок, 6-9 лет',  name:'Дети 6-9 лет',     child:true},
+  c2: {label:'Ребёнок, 10-14 лет',name:'Дети 10-14 лет',   child:true}
+};
+var DIR = {
+  zero:   {label:'Таджвид с нуля',        short:'Таджвид с нуля'},
+  tashih: {label:'Тасхих (исправление ошибок)', short:'Тасхих'},
+  adv:    {label:'Углублённый таджвид',   short:'Углублённый таджвид'}
+};
+var PRICE = {
+  m:{zero:3000,tashih:3500,adv:4000}, w:{zero:3000,tashih:3500,adv:4000},
+  c1:{zero:2500,tashih:3000},         c2:{zero:2500,tashih:3000}
+};
+var SLOTS = {
+  m:['Пн, Ср, Пт · 19:00','Пн, Ср, Пт · 20:30','Сб, Вс · 10:00'],
+  w:['Вт, Чт · 11:00','Вт, Чт · 17:00','Сб · 12:00'],
+  c1:['Пн, Ср · 16:00','Пн, Ср · 17:30','Сб · 11:00'],
+  c2:['Вт, Чт · 16:00','Вт, Чт · 17:30','Вс · 11:00']
+};
+var FAQ = [
+  {q:'Где вы находитесь?', k:/где|адрес|наход|добрат|как найти/i,
+   a:'Мы в городе Магас. Точный адрес и как добраться администратор пришлёт сразу после записи.'},
+  {q:'Есть ли преподаватель-женщина?', k:/женщин|девоч|преподавател[ьи]-?женщ|педагог/i,
+   a:'Да, женские группы и группы для девочек ведёт преподаватель-женщина. Мужчины в них не занимаются.'},
+  {q:'Что взять с собой?', k:/взять|принести|с собой|нужно ли/i,
+   a:'Мусхаф (Коран), тетрадь и ручку. Остальное подскажет преподаватель на первом занятии.'},
+  {q:'Есть ли пробное занятие?', k:/проб|бесплатн|первое занят/i,
+   a:'Да, первое занятие пробное. Приходите, посмотрите формат, потом решите, оставаться ли в группе.'},
+  {q:'Как оплатить?', k:/оплат|платить|стоимост|сколько стоит|цена|цены|реквизит/i,
+   a:'Оплата за месяц. Администратор пришлёт реквизиты после подтверждения записи, оплатить можно переводом или на месте.'}
+];
+var ADMIN = 'Хороший вопрос. Передал вопрос администратору, он ответит здесь же.';
+
+/* ---------- состояние ---------- */
+var S, run = 0, busy = false, mode = 'choice', faqOpen = false, leads = [];
+function reset(){ S = {step:null, who:null, dir:null, slot:null, name:null, phone:null}; }
+reset();
+
+/* ---------- звук ---------- */
+var actx = null, muted = false;
+function unlock(){
+  try{
+    if(!actx){ var C = window.AudioContext || window.webkitAudioContext; if(C) actx = new C(); }
+    if(actx && actx.state === 'suspended') actx.resume();
+  }catch(e){}
+}
+function ding(){
+  if(muted || !actx || actx.state !== 'running') return;
+  try{
+    var t = actx.currentTime;
+    [[880,0],[1175,.09]].forEach(function(n){
+      var o = actx.createOscillator(), g = actx.createGain();
+      o.type='sine'; o.frequency.value=n[0];
+      g.gain.setValueAtTime(0.0001,t+n[1]);
+      g.gain.exponentialRampToValueAtTime(0.18,t+n[1]+0.015);
+      g.gain.exponentialRampToValueAtTime(0.0001,t+n[1]+0.16);
+      o.connect(g); g.connect(actx.destination);
+      o.start(t+n[1]); o.stop(t+n[1]+0.18);
+    });
+  }catch(e){}
+}
+document.addEventListener('pointerdown', unlock, {once:true});
+document.addEventListener('keydown', unlock, {once:true});
+
+/* ---------- помощники ---------- */
+function sleep(ms){ return new Promise(function(r){ setTimeout(r, ms); }); }
+function clock(d){ d = d || new Date(); return ('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2); }
+function el(tag, cls, text){ var e = document.createElement(tag); if(cls) e.className = cls; if(text != null) e.textContent = text; return e; }
+function toBottom(){ chat.scrollTo({top: chat.scrollHeight, behavior: reduce ? 'auto' : 'smooth'}); }
+function setBusy(v){ busy = v; askBtn.disabled = v; sendBtn.disabled = v; inp.disabled = v;
+  Array.prototype.forEach.call(chips.querySelectorAll('button'), function(b){ b.disabled = v; }); }
+function showErr(t){ errEl.textContent = t || ''; inp.classList.toggle('bad', !!t); }
+function fmtMoney(n){ return String(n).replace(/\B(?=(\d{3})+$)/g,'\u00a0') + '\u00a0₽'; }
+
+function bubble(kind, content, opts){
+  opts = opts || {};
+  var m = el('div','msg '+kind);
+  if(typeof content === 'string') m.appendChild(document.createTextNode(content));
+  else m.appendChild(content);
+  if(opts.note) m.appendChild(el('span','note',opts.note));
+  var t = el('span','t', clock());
+  if(kind === 'out'){ var c = el('i','','✓✓'); t.appendChild(c); }
+  m.appendChild(t);
+  chat.appendChild(m); toBottom();
+  return m;
+}
+function userSay(text){ bubble('out', text); }
+
+/* бот печатает, потом пишет. false = диалог сброшен, прерываемся */
+async function say(content, opts){
+  opts = opts || {};
+  var my = run;
+  setBusy(true); chips.textContent = '';
+  var ty = el('div','typing'); ty.setAttribute('aria-label','Бот печатает…');
+  ty.appendChild(el('i')); ty.appendChild(el('i')); ty.appendChild(el('i'));
+  chat.appendChild(ty); toBottom();
+  var len = typeof content === 'string' ? content.length : 60;
+  await sleep(opts.fast ? 450 : Math.min(1500, 650 + len * 9));
+  if(my !== run) return false;
+  ty.remove();
+  bubble('in', content, opts);
+  ding();
+  await sleep(120);
+  if(my !== run) return false;
+  setBusy(false);
+  return true;
+}
+
+function setChips(list){
+  chips.textContent = '';
+  list.forEach(function(c){
+    var b = el('button','chip'+(c.ghost?' ghost':''), c.label);
+    b.type = 'button';
+    b.addEventListener('click', function(){ if(busy) return; unlock(); userSay(c.label); c.go(); });
+    chips.appendChild(b);
+  });
+}
+function setMode(m){
+  mode = m; showErr('');
+  $('#row').classList.toggle('nofield', m === 'choice');
+  inp.value = '';
+  if(m === 'name'){
+    inp.placeholder = WHO[S.who] && WHO[S.who].child ? 'Имя ученика' : 'Ваше имя';
+    inp.inputMode = 'text'; inp.autocomplete = 'name'; inp.maxLength = 40;
+  }else if(m === 'phone'){
+    inp.placeholder = '+7 (___) ___-__-__';
+    inp.inputMode = 'tel'; inp.autocomplete = 'tel'; inp.maxLength = 18;
+    inp.value = '+7 ';
+  }else{
+    inp.placeholder = 'Сообщение';
+    inp.inputMode = 'text'; inp.autocomplete = 'off'; inp.maxLength = 200;
+  }
+}
+
+/* ---------- шаги записи ---------- */
+async function stepWho(again){
+  S.step = 'who'; faqOpen = false; setMode('choice');
+  if(!await say(again ? 'Продолжим запись. Кто будет учиться?' : 'Кто будет учиться?')) return;
+  setChips([
+    {label:'Мужчина', go:function(){ pickWho('m'); }},
+    {label:'Женщина', go:function(){ pickWho('w'); }},
+    {label:'Ребёнок', go:function(){ pickWho('c'); }}
+  ]);
+}
+async function pickWho(k){
+  if(k === 'c'){ S.who = null; return stepAge(); }
+  S.who = k; return stepDir();
+}
+async function stepAge(again){
+  S.step = 'age'; faqOpen = false; setMode('choice');
+  if(!await say(again ? 'Продолжим запись. Сколько лет ребёнку?' : 'Сколько лет ребёнку?')) return;
+  setChips([
+    {label:'6-9 лет',   go:function(){ S.who='c1'; stepDir(); }},
+    {label:'10-14 лет', go:function(){ S.who='c2'; stepDir(); }},
+    {label:'Младше 6 лет', go:tooYoung}
+  ]);
+}
+async function tooYoung(){
+  S.step = 'young'; faqOpen = false;
+  if(!await say('Спасибо, что обратились! Мы берём детей с 6 лет. Как только ребёнку исполнится 6, будем рады видеть его в группе.\n\nМожно записать другого ученика или задать вопрос.')) return;
+  setChips([{label:'Записать другого ученика', go:function(){ stepWho(); }}]);
+}
+async function stepDir(again){
+  S.step = 'dir'; faqOpen = false; setMode('choice');
+  var child = WHO[S.who].child;
+  if(!await say(again ? 'Продолжим запись. Что хотите изучать?' : 'Что хотите изучать?')) return;
+  var l = [
+    {label:DIR.zero.label,   go:function(){ pickDir('zero'); }},
+    {label:DIR.tashih.label, go:function(){ pickDir('tashih'); }}
+  ];
+  if(!child) l.push({label:DIR.adv.label, go:function(){ pickDir('adv'); }});
+  setChips(l);
+}
+async function pickDir(d){
+  S.dir = d; S.step = 'group';
+  var w = WHO[S.who];
+  var card = el('div','card');
+  card.appendChild(el('h4','','Подходящая группа'));
+  var dl = el('dl');
+  [['Для кого', w.name],['Направление', DIR[d].short],['Занятие','60 минут'],
+   ['Формат','очно, г. Магас'],['Цена',fmtMoney(PRICE[S.who][d]) + ' в месяц']]
+  .forEach(function(r){ dl.appendChild(el('dt','',r[0])); dl.appendChild(el('dd','',r[1])); });
+  card.appendChild(dl);
+  if(!await say('Подобрал для вас группу:', {fast:true})) return;
+  if(!await say(card, {note:'Цена и формат: пример, заменим на ваши', fast:true})) return;
+  stepTime();
+}
+async function stepTime(again){
+  S.step = 'time'; faqOpen = false; setMode('choice');
+  if(!await say(again ? 'Продолжим запись. Какое время удобно?' : 'Какое время вам удобно?\n(расписание пример, заменим на ваше)')) return;
+  setChips(SLOTS[S.who].map(function(s){ return {label:s, go:function(){ S.slot = s; stepName(); }}; }));
+}
+async function stepName(again){
+  S.step = 'name'; faqOpen = false;
+  var child = WHO[S.who].child;
+  if(!await say(again ? 'Продолжим запись. ' + (child ? 'Как зовут ученика?' : 'Как вас зовут?')
+                       : (child ? 'Как зовут ученика? Напишите имя в поле ниже.' : 'Как вас зовут? Напишите имя в поле ниже.'))) return;
+  setMode('name'); inp.focus({preventScroll:true});
+}
+async function stepPhone(again){
+  S.step = 'phone'; faqOpen = false;
+  var child = WHO[S.who].child;
+  if(!await say(again ? 'Продолжим запись. Номер телефона?' :
+      (child ? 'Приятно познакомиться, ' + S.name + '. Оставьте номер телефона родителя, администратор свяжется для подтверждения.'
+             : 'Приятно познакомиться, ' + S.name + '. Оставьте номер телефона, администратор свяжется для подтверждения.'))) return;
+  setMode('phone'); inp.focus({preventScroll:true});
+  var l = inp.value.length; inp.setSelectionRange(l,l);
+}
+async function finish(){
+  S.step = 'done'; setMode('choice');
+  var child = WHO[S.who].child;
+  var rec = {
+    who: WHO[S.who].label, dir: DIR[S.dir].short, group: WHO[S.who].name + ', ' + DIR[S.dir].short,
+    slot: S.slot, name: S.name, phone: S.phone,
+    at: new Date().toLocaleString('ru-RU',{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'})
+  };
+  var m1 = (child ? 'Записал ' + S.name : 'Записал вас, ' + S.name) + '. С вами свяжутся для подтверждения.';
+  if(!await say(m1)) return;
+  leads.unshift(rec); renderLeads();
+  var card = el('div','card'); card.appendChild(el('h4','','Ваша заявка'));
+  var dl = el('dl');
+  [['Группа',rec.group],['Время',rec.slot],['Имя',rec.name],['Телефон',rec.phone]]
+  .forEach(function(r){ dl.appendChild(el('dt','',r[0])); dl.appendChild(el('dd','',r[1])); });
+  card.appendChild(dl);
+  if(!await say(card,{fast:true})) return;
+  setChips([
+    {label:'Записать ещё одного ученика', go:function(){ reset(); stepWho(); }},
+    {label:'Что видит владелец', ghost:true, go:function(){ showTab('owner'); }}
+  ]);
+}
+
+/* ---------- вопросы ---------- */
+function faqChips(){
+  var l = FAQ.map(function(f){ return {label:f.q, ghost:false, go:function(){ answerFaq(f); }}; });
+  l.push({label:'Другой вопрос', ghost:true, go:otherQ});
+  if(S.step && S.step !== 'done' && S.step !== 'young') l.push({label:'Вернуться к записи', ghost:true, go:resume});
+  else l.push({label:'Начать запись', ghost:true, go:function(){ reset(); stepWho(); }});
+  return l;
+}
+async function openFaq(){
+  if(busy) return; unlock();
+  userSay('Задать вопрос');
+  faqOpen = true; setMode('choice');
+  if(!await say('Выберите вопрос из списка.', {fast:true})) return;
+  setChips(faqChips());
+}
+async function answerFaq(f){
+  if(!await say(f.a, {note:'Пример ответа, заменим на ваш'})) return;
+  setChips(faqChips());
+}
+async function otherQ(){
+  if(!await say(ADMIN)) return;
+  setChips(faqChips());
+}
+function resume(quiet){
+  faqOpen = false;
+  var f = {who:stepWho, age:stepAge, dir:stepDir, time:stepTime, name:stepName, phone:stepPhone}[S.step];
+  if(f) f(true); else { reset(); stepWho(); }
+}
+
+/* ---------- поле ввода ---------- */
+function digitsOf(v){
+  var rest = v.indexOf('+7') === 0 ? v.slice(2) : v;
+  var d = rest.replace(/\D/g,'');
+  if(d.length > 10 && /^[78]/.test(d)) d = d.slice(1);
+  return d.slice(0,10);
+}
+function fmtPhone(d){
+  if(!d) return '+7 ';
+  var s = '+7 (' + d.slice(0,3);
+  if(d.length > 3) s += ') ' + d.slice(3,6);
+  if(d.length > 6) s += '-' + d.slice(6,8);
+  if(d.length > 8) s += '-' + d.slice(8,10);
+  return s;
+}
+inp.addEventListener('input', function(){
+  if(mode === 'name'){
+    var v = inp.value.replace(/[^\p{L}\s'’-]/gu,'');
+    if(v !== inp.value) inp.value = v;
+  }else if(mode === 'phone'){
+    inp.value = fmtPhone(digitsOf(inp.value));
+    var l = inp.value.length; inp.setSelectionRange(l,l);
+  }
+  if(errEl.textContent) showErr('');
+});
+inp.addEventListener('focus', function(){ if(mode==='phone'){ var l = inp.value.length; inp.setSelectionRange(l,l); } });
+inp.addEventListener('keydown', function(e){
+  if(mode === 'phone' && (e.key === 'Backspace') && inp.value.length <= 3){ e.preventDefault(); }
+});
+
+form.addEventListener('submit', function(e){
+  e.preventDefault(); if(busy) return; unlock();
+  var raw = inp.value;
+  if(mode === 'name'){
+    var n = raw.replace(/\s+/g,' ').trim();
+    if(!/^\p{L}[\p{L} '’-]{1,39}$/u.test(n)){ showErr('Напишите имя буквами, от 2 символов'); return; }
+    S.name = n.charAt(0).toUpperCase() + n.slice(1);
+    userSay(S.name); inp.value = ''; stepPhone(); return;
+  }
+  if(mode === 'phone'){
+    var d = digitsOf(raw);
+    if(d.length !== 10){ showErr('Введите 10 цифр номера после +7'); return; }
+    S.phone = fmtPhone(d);
+    userSay(S.phone); inp.value = ''; finish(); return;
+  }
+});
+
+askBtn.addEventListener('click', openFaq);
+
+/* ---------- старт и перезапуск ---------- */
+async function start(){
+  var my = run;
+  chat.textContent = '';
+  chat.appendChild(el('div','day','Сегодня'));
+  reset(); faqOpen = false; setMode('choice');
+  if(!await say('Ас-Саляму Алейкум! Я помощник школы ALFAIZ. Помогу выбрать группу и записаться.')) return;
+  await stepWho();
+}
+$('#restart').addEventListener('click', function(){ run++; busy = false; chips.textContent=''; setBusy(false); start(); });
+$('#snd').addEventListener('click', function(){
+  muted = !muted; unlock();
+  var b = $('#snd'); b.setAttribute('aria-pressed', muted ? 'true' : 'false');
+  b.setAttribute('aria-label', muted ? 'Звук сообщений выключен' : 'Звук сообщений включён');
+  $('#snd-ico').innerHTML = muted
+    ? '<path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M17 9l5 6M22 9l-5 6"/>'
+    : '<path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16.5 8.5a5 5 0 0 1 0 7"/><path d="M19 6a8.5 8.5 0 0 1 0 12"/>';
+  if(!muted) ding();
+});
+
+/* ---------- вкладки и вид владельца ---------- */
+function showTab(which){
+  var own = which === 'owner';
+  $('#tab-student').setAttribute('aria-selected', own ? 'false' : 'true');
+  $('#tab-owner').setAttribute('aria-selected', own ? 'true' : 'false');
+  $('#v-student').classList.toggle('on', !own);
+  $('#v-owner').classList.toggle('on', own);
+  if(own){ $('#badge').classList.remove('on'); seen = leads.length; }
+  else toBottom();
+}
+var seen = 0;
+$('#tab-student').addEventListener('click', function(){ showTab('student'); });
+$('#tab-owner').addEventListener('click', function(){ showTab('owner'); });
+
+function leadCard(r, sample){
+  var c = el('article','lead'+(sample?' sample':''));
+  var top = el('div','lead-top');
+  top.appendChild(el('span','tag'+(sample?' s':''), sample ? 'Пример заявки' : 'Новая заявка'));
+  top.appendChild(el('span','lead-time', sample ? 'так она будет выглядеть' : ''));
+  c.appendChild(top);
+  var dl = el('dl');
+  [['Кто', r.who],['Направление', r.dir],['Группа', r.group],['Время', r.slot],['Имя', r.name],['Телефон', r.phone],['Заявка', r.at]]
+  .forEach(function(x){ dl.appendChild(el('dt','',x[0])); dl.appendChild(el('dd','',x[1])); });
+  c.appendChild(dl);
+  if(!sample){
+    var act = el('div','lead-act'), dg = r.phone.replace(/\D/g,'');
+    var wa = el('a','btn wa','WhatsApp'); wa.href = 'https://wa.me/' + dg; wa.target='_blank'; wa.rel='noopener noreferrer';
+    var tel = el('a','btn tel','Позвонить'); tel.href = 'tel:+' + dg;
+    act.appendChild(wa); act.appendChild(tel); c.appendChild(act);
+  }
+  return c;
+}
+function renderLeads(){
+  var box = $('#leads'); box.textContent = '';
+  if(!leads.length){
+    $('#owner-sub').textContent = 'Пока пусто. Пройдите запись во вкладке «Ученик», и ваша заявка появится здесь. Пока показываем пример.';
+    var d = new Date();
+    box.appendChild(leadCard({who:'Мужчина', dir:'Таджвид с нуля', group:'Мужчины, Таджвид с нуля', slot:'Пн, Ср, Пт · 19:00',
+      name:'Магомед', phone:'+7 (900) 000-00-00',
+      at: d.toLocaleString('ru-RU',{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'})}, true));
+  }else{
+    $('#owner-sub').textContent = 'Всего заявок: ' + leads.length + '. Самая свежая сверху.';
+    leads.forEach(function(r){ box.appendChild(leadCard(r,false)); });
+  }
+  var b = $('#badge'), unseen = leads.length - seen;
+  if(unseen > 0 && !$('#v-owner').classList.contains('on')){ b.textContent = unseen; b.classList.remove('on'); void b.offsetWidth; b.classList.add('on'); }
+}
+renderLeads();
+start();
+})();
+</script>
+</body>
+</html>
