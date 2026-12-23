@@ -1,0 +1,136 @@
+<!DOCTYPE html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Предложение: бот для школы ALFAIZ</title>
+<meta name="description" content="Три варианта бота: частые вопросы кнопками и готовые заявки админу."><meta name="robots" content="noindex,nofollow"><meta property="og:type" content="website"><meta property="og:site_name" content="Tamam"><meta property="og:title" content="Предложение: бот для школы ALFAIZ"><meta property="og:description" content="Три варианта бота: частые вопросы кнопками и готовые заявки админу."><meta property="og:image" content="https://tamam-demos.website.yandexcloud.net/teklif-alfaiz/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:url" content="https://tamam-demos.website.yandexcloud.net/teklif-alfaiz/"><meta name="twitter:card" content="summary_large_image">
+<style>
+:root{--bg:#0B1E3A;--card:rgba(255,255,255,.04);--ink:#F1F6FC;--mut:#A7B6CC;--dim:#93A4BD;--ac:#3FDDE8;--line:rgba(241,246,252,.12);--ok:#3DD68C;--wa:#25D366;--r:18px;--f:"Inter Tight",system-ui,sans-serif;--mono:"JetBrains Mono",monospace;--ease:cubic-bezier(.2,.8,.2,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:var(--f);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:940px;margin:0 auto;padding:0 20px}
+.eb{font-family:var(--mono);font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--ac);display:inline-flex;gap:10px;align-items:center}
+.eb::before{content:"";width:20px;height:1px;background:var(--ac)}
+h1{font-size:clamp(32px,5.5vw,54px);line-height:1.06;letter-spacing:-.03em;margin:14px 0 14px}
+h2{font-size:clamp(26px,4vw,36px);line-height:1.12;letter-spacing:-.02em;margin:12px 0}
+.lead{color:var(--mut);max-width:660px}
+section{padding:52px 0;border-top:1px solid var(--line)}
+header{padding:40px 0 48px}
+.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:30px;color:var(--dim);font-size:14px}
+.top b{color:var(--ink);font-size:18px;letter-spacing:-.01em}
+.meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-top:24px}
+.meta div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;font-size:15px}
+.meta span{display:block;color:var(--dim);font-size:13px}
+.pains{display:grid;gap:12px;margin-top:24px}
+.pain{display:flex;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.pain i{flex:none;font-style:normal;font-family:var(--mono);color:var(--ac);font-size:14px;padding-top:2px}
+.pain p{color:var(--mut)}
+.pain b{color:var(--ink);display:block}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:24px}
+.feat div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+.feat b{display:block}
+.feat span{color:var(--dim);font-size:15px}
+.pk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:26px;align-items:stretch}
+.p{position:relative;text-align:left;font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px 18px 22px;cursor:pointer;display:flex;flex-direction:column;transition:transform .3s var(--ease),border-color .3s,background .3s,box-shadow .3s}
+.p:hover{transform:translateY(-5px);border-color:rgba(63,221,232,.45);box-shadow:0 14px 40px rgba(0,0,0,.25)}
+.p:focus-visible{outline:2px solid var(--ac);outline-offset:3px}
+.p.on{border-color:var(--ac);background:rgba(63,221,232,.07)}
+.p .nm{font-size:20px;font-weight:600}
+.p .old{color:var(--dim);text-decoration:line-through;font-size:15px;margin-top:10px;min-height:24px}
+.p .pr{font-size:34px;font-weight:700;letter-spacing:-.03em;line-height:1.1}
+.p .sv{display:inline-block;margin-top:8px;background:rgba(61,214,140,.15);color:var(--ok);font-size:13px;font-weight:600;padding:3px 10px;border-radius:99px;align-self:flex-start;min-height:24px}
+.p .sv.no{background:transparent;color:var(--dim);font-weight:500;padding-left:0}
+.p ul{list-style:none;margin-top:14px;display:grid;gap:7px;font-size:15px;color:var(--mut)}
+.p li{padding-left:20px;position:relative}
+.p li::before{content:"";position:absolute;left:2px;top:9px;width:8px;height:8px;border-radius:50%;background:var(--ac);opacity:.7}
+.p li.plus{color:var(--ink)}
+.p .chk{margin-top:auto;padding-top:16px;font-size:14px;color:var(--dim)}
+.p.on .chk{color:var(--ac);font-weight:600}
+.badge{position:absolute;top:-12px;right:16px;background:var(--ac);color:#04222a;font-size:12.5px;font-weight:700;padding:4px 12px;border-radius:99px}
+.note{color:var(--dim);font-size:14px;margin-top:16px}
+.pay{margin-top:22px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px}
+.pay h3{font-size:19px;margin-bottom:4px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:16px}
+.steps div{border:1px solid var(--line);border-radius:14px;padding:14px}
+.steps span{display:block;color:var(--dim);font-size:13.5px}
+.steps b{font-size:22px;letter-spacing:-.02em;font-variant-numeric:tabular-nums;transition:color .3s}
+.cost{margin-top:16px;color:var(--mut);font-size:15px}
+.terms{display:grid;gap:10px;margin-top:20px}
+.terms div{display:flex;gap:12px;color:var(--mut)}
+.terms div::before{content:"";flex:none;width:6px;height:6px;border-radius:50%;background:var(--ac);margin-top:11px}
+.cta{text-align:center;padding:54px 0 16px}
+.cta .lead{margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;margin-top:24px;padding:16px 28px;border-radius:14px;font-weight:600;font-size:17px;text-decoration:none;background:var(--wa);color:#06260F;transition:transform .25s var(--ease),box-shadow .25s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(37,211,102,.28)}
+.btn:active{transform:scale(.98)}
+footer{color:var(--dim);font-size:13.5px;padding:30px 0 44px}
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:760px){.pk{grid-template-columns:1fr}.steps{grid-template-columns:1fr}body{font-size:16px}.p .pr{font-size:30px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+
+.flow{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:18px;margin-top:24px;align-items:start}
+.chat,.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px}
+.chat>*{max-width:86%;border-radius:14px;padding:10px 13px;font-size:15.5px;line-height:1.45;margin-top:8px;width:fit-content}
+.cap{font-size:14px;color:var(--dim);background:none!important;padding:0!important;margin:0 0 4px!important;max-width:none!important}
+.b{background:rgba(255,255,255,.08)}.u{background:#1f6f5c;margin-left:auto}
+.k{display:flex;flex-wrap:wrap;gap:6px;padding:0!important;max-width:none!important}.k span{border:1px solid rgba(63,221,232,.5);color:var(--ac);border-radius:10px;padding:7px 11px;font-size:14.5px}
+.card dl{display:grid;gap:9px;margin-top:10px}.card dt{color:var(--dim);font-size:13.5px}.card dd{font-size:16px}
+.card h3{font-size:18px}
+.need{display:none}.need.on{display:block}
+.mon{margin-top:12px;font-size:15px;color:var(--mut)}.mon b{color:var(--ink)}
+@media(max-width:900px){.pk{grid-template-columns:minmax(0,1fr)}}
+.demo{display:inline-block;margin-top:14px;color:var(--ac);text-decoration:underline;text-underline-offset:4px;padding:8px 0}
+@media(max-width:760px){.flow{grid-template-columns:minmax(0,1fr)}section{padding:40px 0}}
+</style><noscript><style>.reveal{opacity:1;transform:none}</style></noscript></head><body><div class="wrap">
+<header class="reveal"><div class="top"><b>Tamam</b><span>Предложение · 23.12.2026</span></div>
+<div class="eb">Коммерческое предложение</div><h1>Бот для школы ALFAIZ</h1>
+<p class="lead">Человек нажимает кнопки и сразу видит цены, расписание и адрес. Если хочет записаться, бот задаёт ваши вопросы, и админу приходит готовая заявка.</p>
+<div class="meta"><div><span>Для</span>Школа Корана ALFAIZ</div><div><span>От</span>Заур, Tamam</div><div><span>Действует</span>до 10.01.2027</div></div></header>
+
+<section class="reveal"><div class="eb">Как это работает</div><h2>От сообщения до заявки</h2>
+<div class="flow"><div class="chat"><p class="cap">Пример переписки, данные вымышленные</p>
+<p class="b">Ас-Саляму Алейкум! Это бот школы ALFAIZ. Что вас интересует?</p>
+<div class="k"><span>Цены</span><span>Расписание</span><span>Возраст</span><span>Адрес</span><span>Записаться</span><span>Позвать админа</span></div>
+<p class="u">Записаться</p><p class="b">Как зовут ребёнка и сколько ему лет?</p><p class="u">Ахмад, 9 лет</p><p class="b">Был ли опыт изучения Корана?</p><p class="u">Да, год</p></div>
+<div class="card"><p class="cap">Что приходит админу</p><h3>Новая заявка</h3><dl>
+<div><dt>Ребёнок</dt><dd>Ахмад, 9 лет</dd></div><div><dt>Родитель</dt><dd>ФИО родителя</dd></div><div><dt>Телефон</dt><dd>+7 900 000-00-00</dd></div><div><dt>Email для «Твой Класс»</dt><dd>example@mail.ru</dd></div><div><dt>Опыт изучения Корана</dt><dd>Да, год</dd></div></dl></div></div>
+<p class="note">Внешний вид кнопок зависит от варианта. В группу ученика записывает админ, как и сейчас. Если у человека жалоба, вопрос об оплате или бот его не понял, он зовёт админа.</p></section>
+
+<section class="reveal"><div class="eb">Что входит</div><h2>Во всех вариантах</h2><div class="feat">
+<div><b>Частые вопросы кнопками</b><span>Цены, расписание, возраст, места, адрес, оплата</span></div>
+<div><b>Анкета нового ученика</b><span>Ваши вопросы, по одному, с проверкой телефона и почты</span></div>
+<div><b>Заявка админу</b><span>Все ответы одним сообщением, ничего не надо выписывать</span></div>
+<div><b>Согласие родителя</b><span>Бот спросит его до анкеты: данные детей нужно собирать по закону</span></div>
+<div><b>Показ до запуска</b><span>Вы проверяете бота, тексты и кнопки правим вместе</span></div>
+<div><b>14 дней на правки</b><span>После запуска. Ошибки исправляю бесплатно всегда</span></div></div></section>
+
+<section class="reveal" id="packs"><div class="eb">Варианты</div><h2>Где будет работать бот</h2>
+<p class="lead">Нажмите на вариант: ниже появятся оплата и то, что понадобится от вас.</p>
+<div class="pk" role="radiogroup" aria-label="Варианты">
+<button class="p on" type="button" role="radio" aria-checked="true"><span class="badge">Советую</span><span class="nm">Бот по ссылке</span><span class="pr" style="margin-top:12px">15 000 ₽</span>
+<ul><li>Чат открывается в обычном браузере, ничего скачивать не надо, VPN не нужен</li><li>Ссылка стоит в автоответе WhatsApp и в шапке Instagram</li><li>После анкеты у человека открывается WhatsApp с готовой заявкой, он нажимает «Отправить»</li><li>Для тех, у кого WhatsApp не открывается, есть кнопка звонка</li></ul>
+<span class="mon"><b>Каждый месяц:</b> только хостинг и адрес страницы.</span><span class="chk">Выбрано</span></button>
+<button class="p" type="button" role="radio" aria-checked="false"><span class="nm">Телеграм и MAX</span><span class="pr" style="margin-top:12px">20 000 ₽</span>
+<ul><li>Два бота за одну цену: оба умеют одно и то же</li><li>Заявка приходит админу сама, человеку не нужно ничего пересылать</li><li>Человек выбирает, где ему удобнее</li><li>В WhatsApp стоит автоответ с двумя ссылками</li></ul>
+<span class="mon"><b>Каждый месяц:</b> сервер для ботов. За сами Телеграм и MAX платить не нужно. Телеграм в России работает с перебоями, MAX работает.</span><span class="chk">Выбрать</span></button>
+<button class="p" type="button" role="radio" aria-checked="false"><span class="nm">Бот в WhatsApp</span><span class="pr" style="margin-top:12px">25 000 ₽</span>
+<ul><li>Отвечает прямо в переписке, переходить никуда не надо</li><li>Ваш номер остаётся: админ тоже может отвечать с телефона</li><li>Заявка приходит админу сама</li><li>Входит простая страница школы: без сайта Meta может отказать</li></ul>
+<span class="mon"><b>Каждый месяц:</b> сервер и около 6 000 ₽ сервису подключения. 1 000 ответов бота в месяц бесплатно, дальше примерно 0,05 $ за сообщение. В России WhatsApp открывается только через VPN.</span><span class="chk">Выбрать</span></button>
+</div>
+<div class="pay"><h3 id="payH"></h3><p class="note" style="margin-top:0">Начинаю после предоплаты. Вторую часть платите, когда проверили бота, до запуска.</p>
+<div class="steps"><div><span>Бронь (по желанию)</span><b>2 000 ₽</b></div><div><span>Предоплата 50%</span><b id="s1"></b></div><div><span>После проверки 50%</span><b id="s2"></b></div></div>
+<p class="cost">Бронь входит в предоплату. Ежемесячные платежи идут сервисам напрямую от вас, не мне. Точные суммы за хостинг, сервер и адрес страницы назову до старта.</p>
+<div class="need on"><h3 style="margin-top:20px">Что понадобится от вас</h3><div class="terms"><div>Цены, расписание, адреса и список групп, куда идёт запись.</div><div>Поставить ссылку в автоответ WhatsApp Business и в шапку Instagram, подскажу как.</div></div><a class="demo" href="https://tamam-demos.website.yandexcloud.net/alfaiz-bot/" target="_blank" rel="noopener">Посмотреть пример такого бота</a></div>
+<div class="need"><h3 style="margin-top:20px">Что понадобится от вас</h3><div class="terms"><div>Для MAX: оформить бота на ваше ИП через Госуслуги, подскажу по шагам. Потом бота проверяет сам MAX.</div><div>Для Телеграма: только номер, на который заведём бота.</div><div>Цены, расписание, адреса и список групп, куда идёт запись.</div></div></div>
+<div class="need"><h3 style="margin-top:20px">Что понадобится от вас</h3><div class="terms"><div>Данные ИП и доступ к бизнес-аккаунту Meta. Если его нет, создадим вместе.</div><div>Номер, который работает в WhatsApp Business больше трёх месяцев. Его проверит Meta: если не пропустит, понадобится отдельный номер.</div><div>Цены, расписание, адреса и список групп, куда идёт запись.</div></div></div></div></section>
+
+<section class="reveal"><div class="eb">Сроки</div><h2>Когда будет готово</h2><div class="terms">
+<div>Бот по ссылке: цель показать вам готового до 10 января, если на этой неделе получу предоплату и материалы.</div>
+<div>Телеграм и MAX: дольше, потому что ботов два и бота в MAX проверяет сама площадка. Срок назову, когда выберете вариант.</div>
+<div>WhatsApp: запуск зависит от проверки сервиса и Meta, в праздники это может затянуться. Точное число не обещаю.</div>
+<div>Новое сверх этого списка, например напоминания об оплате, можно добавить потом, посчитаем отдельно.</div></div></section>
+
+<div class="cta reveal"><div class="eb">Следующий шаг</div><h2>Какой вариант вам ближе?</h2><p class="lead">Нажмите кнопку: в WhatsApp откроется готовое сообщение, останется отправить.</p><a class="btn" id="wa" href="https://wa.me/79026274705" target="_blank" rel="noopener"></a></div>
+<footer>Предложение действует до 10.01.2027. Цены сервисов подключения на 23.12.2026, они могут их менять. WhatsApp принадлежит компании Meta, она признана экстремистской и запрещена в России. Подготовил Заур, Tamam · <span style="white-space:nowrap">+7 902 627-47-05</span></footer></div><script>(function(){var P=[["Бот по ссылке",15000],["Телеграм и MAX, два бота",20000],["Бот в WhatsApp",25000]],f=function(n){return n.toLocaleString("ru-RU").replace(/\u00a0/g," ")+" ₽"},$=function(i){return document.getElementById(i)},c=[].slice.call(document.querySelectorAll(".p")),n=document.querySelectorAll(".need");
+function pick(i,fo){c.forEach(function(e,k){var o=k===i;e.classList.toggle("on",o);e.setAttribute("aria-checked",o);e.tabIndex=o?0:-1;e.querySelector(".chk").textContent=o?"Выбрано":"Выбрать";n[k].classList.toggle("on",o)});if(fo)c[i].focus();
+$("payH").textContent="Оплата: "+P[i][0];$("s1").textContent=$("s2").textContent=f(P[i][1]/2);$("wa").textContent="Выбрать этот вариант в WhatsApp";$("wa").href="https://wa.me/79026274705?text="+encodeURIComponent("Ас-Саляму Алейкум, Заур! Выбираем: "+P[i][0]+" ("+f(P[i][1])+") для ALFAIZ.")}
+c.forEach(function(e,k){e.onclick=function(){pick(k)};e.onkeydown=function(v){if(/^Arrow/.test(v.key)){v.preventDefault();pick((k+(/Right|Down/.test(v.key)?1:P.length-1))%P.length,1)}}});pick(0);
+if(!("IntersectionObserver" in window))return document.querySelectorAll(".reveal").forEach(function(e){e.classList.add("in")});
+var o=new IntersectionObserver(function(s){s.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");o.unobserve(e.target)}})},{threshold:.05});document.querySelectorAll(".reveal").forEach(function(e){o.observe(e)})})();</script></body></html>
