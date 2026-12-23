@@ -189,7 +189,7 @@ h1{font-size:min(clamp(2.05rem,9.2vw,3.7rem),14.5vw)}
 .subj svg{width:100%;height:auto;padding:10px;background:var(--wall);border-radius:12px}
 .subj p,.tutor p{margin-top:6px}
 .tutor{background:var(--wall);border-radius:18px;padding:26px 24px 0;overflow:hidden;display:flex;flex-direction:column}
-.tutor .ask{margin-top:16px;background:var(--wall)}
+
 .tutor svg{width:min(70%,230px);height:auto;margin:22px auto 0}
 .tutor::after{content:"";height:34px;margin-inline:-24px;background:var(--floor);border-top:6px solid #fff}
 /* стоимость */
@@ -235,7 +235,7 @@ form .btn{width:100%}
 .steps li{overflow-wrap:anywhere}
 .steps li::before{content:counter(s);display:grid;place-items:center;height:52px;border-radius:8px;background:var(--rod-red);box-shadow:inset -6px 0 0 #a82b20;color:#fff;font-weight:700;font-size:1.3rem}
 .steps li:nth-child(even)::before{background:var(--rod-blue);box-shadow:inset -6px 0 0 #1b468d}
-.after h3{margin-bottom:18px}.after .ask{margin-top:22px}
+.after h3{margin-bottom:18px}
 /* дорога */
 .road{list-style:none;display:grid;margin-top:26px}
 .road li{position:relative;display:grid;grid-template-columns:84px minmax(0,1fr);gap:18px;align-items:center;padding-bottom:26px}
@@ -251,7 +251,7 @@ form .btn{width:100%}
 .faq summary::-webkit-details-marker{display:none}
 .faq details[open] .chev{transform:rotate(180deg)}.faq .chev{transform:none}
 @media (hover:hover){.faq summary:hover{background:var(--wall)}}
-.faq .a{padding:0 6px 22px;max-width:40em}.faq .a .ask{margin-top:12px;display:inline-block}
+.faq .a{padding:0 6px 22px;max-width:40em}
 @media (prefers-reduced-motion:no-preference){.faq details[open] .a{animation:drop .28s var(--ease) both}}
 @keyframes drop{from{opacity:0;transform:translateY(-8px)}}
 /* подвал */
@@ -396,14 +396,14 @@ footer .link,footer a{font-weight:700;text-decoration:underline;text-underline-o
 <dl class="wrap facts"><div><dt>Возраст</dt><dd>4-6 лет</dd></div><div><dt>Дни</dt><dd>Пн-пт</dd></div><div><dt>Время</dt><dd>10:00-18:00</dd></div><div><dt>Метро</dt><dd>Бутырская</dd></div></dl>
 <section class="wrap day" id="day" aria-labelledby="dayT">
   <div class="dayhead"><h2 id="dayT">Один день в группе</h2>
-  <p class="ask">Для общины: распорядок и занятия примерные, заменим на ваши.</p>
+  <p class="ask">Это пример распорядка. Пришлите свой, и мы заменим.</p>
   <a class="back" href="#shelf">Вернуться к полке</a></div>
   <ol class="hours">
     <li class="hour" id="h10" style="--i:0">
       <h3><button type="button" aria-expanded="false" aria-controls="p10"><time datetime="10:00" aria-label="10:00">10</time><span>Завтрак</span><svg class="chev" viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="m5 7.5 5 5 5-5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></h3>
       <div class="panel" id="p10">
         <svg class="scene" viewBox="0 0 480 280" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><use href="#table"/><path class="sun" d="M60 156h92l46 124h-118z" fill="url(#ray)"/><g class="thing"><use href="#breakfast" x="130" y="34" width="220" height="179"/></g></svg>
-        <div class="text"><p>Ребята приходят, моют руки и завтракают.</p><p class="ask">Уточним у общины: меню и что делать при аллергии.</p><div class="acts"><button class="btn next" type="button">Дальше, 11:00</button></div></div>
+        <div class="text"><p>Ребята приходят, моют руки и завтракают.</p><div class="acts"><button class="btn next" type="button">Дальше, 11:00</button></div></div>
       </div>
     </li>
     <li class="hour on" id="h11" style="--i:1">
@@ -431,7 +431,7 @@ footer .link,footer a{font-weight:700;text-decoration:underline;text-underline-o
       <h3><button type="button" aria-expanded="false" aria-controls="p14"><time datetime="14:00" aria-label="14:00">14</time><span>Тихое время</span><svg class="chev" viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="m5 7.5 5 5 5-5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></h3>
       <div class="panel" id="p14">
         <svg class="scene" viewBox="0 0 480 280" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><use href="#mat"/><path class="sun" d="M228 156h92l46 124h-118z" fill="url(#ray)"/><g class="thing"><use href="#rest" x="130" y="56" width="220" height="179"/></g></svg>
-        <div class="text"><p>Отдых или прогулка.</p><p class="ask">Уточним у общины: сон, прогулка, полдник и что взять с собой.</p><div class="acts"><button class="btn ghost prev" type="button">Назад</button><button class="btn next" type="button">Дальше, 15:00</button></div></div>
+        <div class="text"><p>Отдых или прогулка.</p><div class="acts"><button class="btn ghost prev" type="button">Назад</button><button class="btn next" type="button">Дальше, 15:00</button></div></div>
       </div>
     </li>
     <li class="hour" id="h15" style="--i:5">
@@ -445,14 +445,14 @@ footer .link,footer a{font-weight:700;text-decoration:underline;text-underline-o
       <h3><button type="button" aria-expanded="false" aria-controls="p16"><time datetime="16:00" aria-label="16:00">16</time><span>Коран, намаз, адабы</span><svg class="chev" viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="m5 7.5 5 5 5-5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></h3>
       <div class="panel" id="p16">
         <svg class="scene" viewBox="0 0 480 280" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><use href="#table"/><path class="sun" d="M312 156h92l46 124h-118z" fill="url(#ray)"/><g class="still"><use href="#quran" x="150" y="59.5" width="180" height="146.25"/></g></svg>
-        <div class="text"><p>Занимаются Кораном, учатся намазу и адабам.</p><p class="ask">Уточним у общины: время намаза в течение дня.</p><div class="acts"><button class="btn ghost prev" type="button">Назад</button><button class="btn next" type="button">Дальше, 17:00</button></div></div>
+        <div class="text"><p>Занимаются Кораном, учатся намазу и адабам.</p><div class="acts"><button class="btn ghost prev" type="button">Назад</button><button class="btn next" type="button">Дальше, 17:00</button></div></div>
       </div>
     </li>
     <li class="hour" id="h17" style="--i:7">
       <h3><button type="button" aria-expanded="false" aria-controls="p17"><time datetime="17:00" aria-label="17:00">17</time><span>Свободные занятия</span><svg class="chev" viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="m5 7.5 5 5 5-5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></h3>
       <div class="panel" id="p17">
         <svg class="scene" viewBox="0 0 480 280" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><use href="#mat"/><path class="sun" d="M354 156h92l46 124h-118z" fill="url(#ray)"/><g class="thing"><use href="#tower" x="150" y="82" width="180" height="146.25"/></g></svg>
-        <div class="text"><p>Ребёнок сам выбирает с полки, чем заняться, а потом убирает на место.</p><p class="ask">Уточним у общины: кто может забрать ребёнка.</p><div class="acts"><button class="btn ghost prev" type="button">Назад</button><button class="btn next" type="button">Дальше, 18:00</button></div></div>
+        <div class="text"><p>Ребёнок сам выбирает с полки, чем заняться, а потом убирает на место.</p><div class="acts"><button class="btn ghost prev" type="button">Назад</button><button class="btn next" type="button">Дальше, 18:00</button></div></div>
       </div>
     </li>
     <li class="done" id="h18">
@@ -472,7 +472,6 @@ footer .link,footer a{font-weight:700;text-decoration:underline;text-underline-o
     </ul>
     <div class="tutor"><h3>Кто ведёт группу</h3>
       <p>Педагог с высшим образованием. Работает по методике Монтессори: ребёнок сам берёт предмет с полки, занимается с ним и ставит на место.</p>
-      <p class="ask">Уточним у общины: как зовут педагога, опыт и фото.</p>
       <svg viewBox="0 0 160 126" aria-hidden="true"><use width="160" height="130" href="#tower"/></svg></div>
   </div>
 </section>
@@ -505,18 +504,17 @@ footer .link,footer a{font-weight:700;text-decoration:underline;text-underline-o
       <button class="btn ghost" type="button" id="again">Исправить данные</button></div>
     </div>
     <div class="after"><h3>Что будет после заявки</h3>
-      <ol class="steps"><li>Администратор свяжется с вами в удобное для вас время.</li><li>Расскажет про группу и стоимость.</li><li>Вы договоритесь о первом дне.</li></ol>
-      <p class="ask">Уточним у общины: порядок приёма и какие нужны документы.</p></div>
+      <ol class="steps"><li>Администратор свяжется с вами в удобное для вас время.</li><li>Расскажет про группу, стоимость и документы.</li><li>Вы договоритесь о первом дне.</li></ol></div>
   </div>
 </div></section>
 <section class="wrap sec way" id="way" aria-labelledby="wayT">
   <h2 id="wayT">Как добраться</h2>
   <ol class="road"><li><svg viewBox="0 0 100 100" aria-hidden="true"><rect x="4" y="4" width="92" height="92" rx="14" fill="#c8372a"/><path d="M22 72 38 28l12 26 12-26 16 44" fill="none" stroke="#fff" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/></svg><div><b>Метро Бутырская</b>Выходите через выход 3.</div></li><li><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M44 50h12v46H44z" fill="#a8702f"/><path d="M8 14h66l18 18-18 18H8z" fill="#2459b0"/><path d="M20 26h40M20 38h28" stroke="#fff" stroke-width="5" stroke-linecap="round"/></svg><div><b>Огородный проезд, 5</b>Идите к строению 4.</div></li><li><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M8 40h20v56H8z" fill="#2f8f3c"/><path d="M12 48h12v14H12z" fill="#fff"/><path d="M4 32h28v9H4z" fill="#1f6b2b"/><path d="M28 60h68v11H28z" fill="#e6b877"/><path d="M28 60h14v11H28zM56 60h14v11H56zM84 60h12v11H84z" fill="#c8372a"/><path d="M84 71h7v25h-7z" fill="#a8702f"/></svg><div><b>КПП 3</b>Вход на территорию здесь.</div></li><li><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M10 24h64v72H10z" fill="#e6b877"/><path d="M74 24h16v72H74z" fill="#c48f4b"/><path d="M6 14h88v12H6z" fill="#a8702f"/><path d="M20 36h12v12H20zM52 36h12v12H52zM20 58h12v12H20zM52 58h12v12H52z" fill="#fff"/><path d="M36 74h12v22H36z" fill="#17306b"/></svg><div><b>Здание «Помэнерго»</b>Группа находится здесь.</div></li></ol>
-  <div class="acts"><a class="btn ghost" id="map" target="_blank" rel="noopener noreferrer" href="https://yandex.ru/maps/?rtext=~55.808999%2C37.605715&amp;rtt=mt">Построить маршрут</a><p class="ask">Уточним у общины: нужен ли пропуск и где встречают детей.</p></div>
+  <div class="acts"><a class="btn ghost" id="map" target="_blank" rel="noopener noreferrer" href="https://yandex.ru/maps/?rtext=~55.808999%2C37.605715&amp;rtt=mt">Построить маршрут</a><p>Как пройти через КПП, подскажет администратор.</p></div>
 </section>
 <section class="wrap sec faq" id="faq" aria-labelledby="faqT"><div class="cols">
   <div class="side"><h2 id="faqT">Частые вопросы</h2><p>Не нашли ответ? <button class="link" type="button" data-open="wa">Напишите администратору</button></p></div>
-  <div class="list"><details><summary>Можно ли прийти посмотреть группу?<svg class="chev" viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="m5 7.5 5 5 5-5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><div class="a"><p>Напишите администратору: он скажет, можно ли прийти и когда.</p><p class="ask">Уточним у общины: дни и часы для знакомства.</p></div></details><details><summary>Сколько стоит?<svg class="chev" viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="m5 7.5 5 5 5-5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><div class="a"><p>Стоимость подскажет администратор по телефону или в WhatsApp.</p></div></details><details><summary>Чем кормят?<svg class="chev" viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="m5 7.5 5 5 5-5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><div class="a"><p>В группе завтрак и обед.</p><p class="ask">Уточним у общины: меню, полдник и что делать при аллергии.</p></div></details><details><summary>До скольки нужно забрать ребёнка?<svg class="chev" viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="m5 7.5 5 5 5-5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><div class="a"><p>До 18:00.</p><p class="ask">Уточним у общины: кто может забрать ребёнка и что делать, если опаздываете.</p></div></details><details><summary>Сколько детей в группе?<svg class="chev" viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="m5 7.5 5 5 5-5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><div class="a"><p>Ответ появится здесь после уточнения.</p><p class="ask">Уточним у общины: сколько детей и сколько взрослых.</p></div></details><details><summary>Когда дети читают намаз?<svg class="chev" viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="m5 7.5 5 5 5-5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><div class="a"><p>Намазу учат в группе. Время намаза в распорядок впишем вместе с общиной.</p><p class="ask">Уточним у общины: время намаза по часам.</p></div></details><details><summary>Что взять с собой?<svg class="chev" viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="m5 7.5 5 5 5-5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><div class="a"><p>Список появится здесь после уточнения.</p><p class="ask">Уточним у общины: сменная одежда, обувь, вещи для отдыха.</p></div></details></div>
+  <div class="list"><details><summary>Можно ли прийти посмотреть группу?<svg class="chev" viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="m5 7.5 5 5 5-5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><div class="a"><p>Напишите администратору: он скажет, можно ли прийти и когда.</p></div></details><details><summary>Сколько стоит?<svg class="chev" viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="m5 7.5 5 5 5-5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><div class="a"><p>Стоимость подскажет администратор по телефону или в WhatsApp.</p></div></details><details><summary>Чем кормят?<svg class="chev" viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="m5 7.5 5 5 5-5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><div class="a"><p>В группе завтрак и обед. Про меню и аллергию спросите у администратора.</p></div></details><details><summary>До скольки нужно забрать ребёнка?<svg class="chev" viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="m5 7.5 5 5 5-5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><div class="a"><p>До 18:00. Кто ещё может забрать ребёнка, подскажет администратор.</p></div></details><details><summary>Сколько детей в группе?<svg class="chev" viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="m5 7.5 5 5 5-5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><div class="a"><p>Подскажет администратор, напишите ему.</p></div></details><details><summary>Когда дети читают намаз?<svg class="chev" viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="m5 7.5 5 5 5-5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><div class="a"><p>Намазу учат в группе. Время намаза подскажет администратор.</p></div></details><details><summary>Что взять с собой?<svg class="chev" viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="m5 7.5 5 5 5-5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><div class="a"><p>Список вещей подскажет администратор.</p></div></details></div>
 </div></section>
 </main>
 <footer><div class="wrap"><span>Демо-концепт Tamam, часть данных примерная.</span><button class="link" type="button" data-policy>Политика конфиденциальности</button><a href="https://tamam-site.website.yandexcloud.net/" target="_blank" rel="noopener noreferrer">Сайт: Tamam</a></div></footer>
